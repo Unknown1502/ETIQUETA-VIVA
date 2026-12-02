@@ -1,0 +1,173 @@
+{
+  "builtAt": "2026-01-01T00:00:00+00:00",
+  "contentHash": "f8a4813ed3bc19d4324daccdc4d79d4705cb6bb0e48de35b0a277981183e80ef",
+  "coverage": {
+    "ambiguous": {
+      "count": 0,
+      "percentOfStatements": 0.0
+    },
+    "awaitingReview": {
+      "count": 1,
+      "percentOfStatements": 20.0
+    },
+    "guideExact": {
+      "count": 1,
+      "percentOfStatements": 20.0
+    },
+    "humanReviewed": {
+      "count": 1,
+      "percentOfStatements": 20.0
+    },
+    "note": "Counts are per source and are not summed into one percentage.",
+    "officialLabelTranslation": {
+      "count": 1,
+      "percentOfStatements": 20.0
+    },
+    "rejected": {
+      "count": 0,
+      "percentOfStatements": 0.0
+    },
+    "staleVersion": {
+      "count": 0,
+      "percentOfStatements": 0.0
+    },
+    "statements": 5,
+    "template": {
+      "count": 0,
+      "percentOfStatements": 0.0
+    },
+    "untranslated": {
+      "count": 1,
+      "percentOfStatements": 20.0
+    }
+  },
+  "guide": {
+    "edition": "STGPL-2e-2024-12"
+  },
+  "label": {
+    "complete": true,
+    "labelFileId": "061842-00055-20250729",
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "url": "https://example.invalid/x.pdf"
+  },
+  "product": {
+    "name": "SYNTHETIC PRODUCT",
+    "productId": "61842-55"
+  },
+  "schemaVersion": "1.0.0",
+  "statements": [
+    {
+      "bbox": [
+        72.0,
+        80.0,
+        400.0,
+        92.0
+      ],
+      "en": "Keep the lid closed.",
+      "enSha256": "9a3ebe18f6e500e886d46c651de262ba5c310f2a8b4dac16e9625e408160cd1a",
+      "es": "[SYNTHETIC-ES-ALPHA]",
+      "esSha256": "361588f173beb362cd2ffcddf74137d5c8f7bfd6ea28cdf627119ce36073b656",
+      "id": "L:p1:s1",
+      "page": 1,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "source": {
+        "entryRefs": [
+          "E1"
+        ],
+        "esSha256": "361588f173beb362cd2ffcddf74137d5c8f7bfd6ea28cdf627119ce36073b656",
+        "kind": "GUIDE_EXACT"
+      },
+      "status": "VERIFIED_EXACT",
+      "synthetic": true
+    },
+    {
+      "bbox": [
+        72.0,
+        80.0,
+        400.0,
+        92.0
+      ],
+      "en": "Wait 12 hours.",
+      "enSha256": "221c8d09172e96b9ed2d3f649d33a61a75354ecfcbfcb03a25e81083c402921c",
+      "es": "SYNTHETIC 12 horas",
+      "esSha256": "9e6a5b7289ee5ee75179ede93b7889a0b070ebdd7d5b3af0532c8661179b1c97",
+      "id": "L:p1:s2",
+      "page": 1,
+      "route": null,
+      "section": "PPE",
+      "source": {
+        "approvers": [
+          "u-appr"
+        ],
+        "author": "u-trans",
+        "kind": "HUMAN"
+      },
+      "status": "HUMAN_REVIEWED",
+      "synthetic": true
+    },
+    {
+      "bbox": [
+        72.0,
+        80.0,
+        400.0,
+        92.0
+      ],
+      "en": "Do not contaminate water.",
+      "enSha256": "80c395d1257582bf917708ca97024fbb64e0473a308205c4c1aecdc7d4824f4c",
+      "es": "[SYNTHETIC-ES-ALPHA]",
+      "esSha256": "361588f173beb362cd2ffcddf74137d5c8f7bfd6ea28cdf627119ce36073b656",
+      "id": "L:p1:s3",
+      "page": 1,
+      "route": null,
+      "section": "ENV",
+      "source": {
+        "associatedBy": "system",
+        "confirmedBy": "u-appr",
+        "esPage": 2,
+        "kind": "OFFICIAL_LABEL",
+        "labelFileId": "061842-00055-20250729",
+        "labelSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "status": "OFFICIAL_LABEL_TRANSLATION",
+      "synthetic": true
+    },
+    {
+      "bbox": [
+        72.0,
+        80.0,
+        400.0,
+        92.0
+      ],
+      "en": "Store in a cool place.",
+      "enSha256": "a63a95dec20cabfad4a67aab2d4b62fd46106998ac8d01c41d6d7943ecb87a19",
+      "es": null,
+      "esSha256": null,
+      "id": "L:p1:s4",
+      "page": 1,
+      "route": null,
+      "section": "STORAGE",
+      "status": "UNAVAILABLE",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        72.0,
+        80.0,
+        400.0,
+        92.0
+      ],
+      "en": "Keep dry.",
+      "enSha256": "550ccbf6ee341fd9b731ee0437fd8bba91df94af3f6352476dada51f0a69c103",
+      "es": null,
+      "esSha256": null,
+      "id": "L:p1:s5",
+      "page": 1,
+      "route": null,
+      "section": "STORAGE",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    }
+  ],
+  "synthetic": true
+}

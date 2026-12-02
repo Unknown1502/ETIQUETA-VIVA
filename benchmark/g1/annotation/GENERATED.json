@@ -1,0 +1,131 @@
+{
+  "note": "Baseline hashes of EMPTY generated templates.",
+  "packages": {
+    "reviewer-a/000100-01295-20250703": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "450a1db64b751342642e106cae7fc8d99627d6e65f7f4f4cae6f80d49803397b"
+    },
+    "reviewer-a/000100-01442-20221214": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "028066b4080245a704affec539b62f55ac016706b864dbcb05c51ee4bd025aa7"
+    },
+    "reviewer-a/000100-01615-20220401": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "ffa79c7ad19e244cf86df63746ae62e9a271c700a1676c47031594445749929a"
+    },
+    "reviewer-a/000264-00840-20191007": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "ee1f13b56b67b6e89f78a2ecbce4d5cdbd5b0023a55bc5e6bf6c5d1233922d81"
+    },
+    "reviewer-a/000279-03315-20211119": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "d5c2704afc8a0e353bd7d7420a6427f33fa9a15410b22b9d99753cfad20b4983"
+    },
+    "reviewer-a/000279-03329-20211119": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "19b4132324abb9fee008849aec110d120bcb842de579409f54df50cac4636cd4"
+    },
+    "reviewer-a/000279-03380-20260629": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "1236ce49f198217c8fbb533967a4220fb7eca61652686cdda5ab998d78a46f43"
+    },
+    "reviewer-a/005481-00577-20170801": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "bed7dab97c7a0dc050954e06a6d4f31029775965615815fcb7848d2afc98b018"
+    },
+    "reviewer-a/005785-00022-20260817": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "3175540bc55ad8406b57d092e7fd0ea75f4deb8119f3d8d0d98463c8271b03e0"
+    },
+    "reviewer-a/011220-00039-20221202": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "9ae6dfe6aee4d8ce091d2b3c0b53b016e4f684fbca4475ac401b9d0f8efb983d"
+    },
+    "reviewer-a/019713-00568-20210521": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "220017fdd2d02d3f9e596d8f1bf474bcd51a777832e5fd1f42a0f0cc8644ed68"
+    },
+    "reviewer-a/034704-01078-20250709": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "d5456ce0b1410204347387013188d75d9aacd8f3960630ad561d3ed69b13b249"
+    },
+    "reviewer-a/042750-00101-20050630": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "f8e454a8bef19b1cb332aa7d3f4ad526e1ac41f18c8241a564630afd76568640"
+    },
+    "reviewer-a/042750-00157-20250303": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "11ca6a819ac09c3d43f1a7c59743f76a65b6f6e1b9785cb4f8d438b8ae4fdca6"
+    },
+    "reviewer-a/062719-00370-20030313": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "ffa79c7ad19e244cf86df63746ae62e9a271c700a1676c47031594445749929a"
+    },
+    "reviewer-a/070506-00346-20240228": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "d5456ce0b1410204347387013188d75d9aacd8f3960630ad561d3ed69b13b249"
+    },
+    "reviewer-a/081927-00064-20171019": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "ffa79c7ad19e244cf86df63746ae62e9a271c700a1676c47031594445749929a"
+    },
+    "reviewer-a/087290-00035-20220824": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "1c90e579f01862e36526ca5a3b63d2bc9ef4ad03e0a81faa81b32d5835e0c94a"
+    },
+    "reviewer-a/089167-00098-20210802": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "7554d5b5e0806f2cf0d2a8533ab132696f8308558dcc37f5fd722bd988625ab6"
+    },
+    "reviewer-a/089432-00001-20250821": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "d35468a7174084f2ffebbbcadf5582628235c71fa903c779879a1819bae40427"
+    },
+    "reviewer-b/000100-01295-20250703": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "450a1db64b751342642e106cae7fc8d99627d6e65f7f4f4cae6f80d49803397b"
+    },
+    "reviewer-b/000100-01615-20220401": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "ffa79c7ad19e244cf86df63746ae62e9a271c700a1676c47031594445749929a"
+    },
+    "reviewer-b/042750-00101-20050630": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "f8e454a8bef19b1cb332aa7d3f4ad526e1ac41f18c8241a564630afd76568640"
+    },
+    "reviewer-b/042750-00157-20250303": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "11ca6a819ac09c3d43f1a7c59743f76a65b6f6e1b9785cb4f8d438b8ae4fdca6"
+    },
+    "reviewer-b/089432-00001-20250821": {
+      "emptyStatementsSha256": "a5c0b8a75ba76cb2bf3f91f0dc3c0632eb48e7cd623ff463a9eca67a539e5c2d",
+      "generatedOn": "2026-11-27",
+      "pagesCsvSha256": "d35468a7174084f2ffebbbcadf5582628235c71fa903c779879a1819bae40427"
+    }
+  },
+  "schemaVersion": "1.0.0"
+}

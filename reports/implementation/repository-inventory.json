@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0.0",
+  "capturedAt": "2026-11-27",
+  "paths": {
+    "pipeline/ev_pipeline": {
+      "exists": true,
+      "files": 94,
+      "bytes": 546969,
+      "suffixes": {
+        ".py": 47,
+        ".pyc": 47
+      }
+    },
+    "pipeline/ev_service": {
+      "exists": true,
+      "files": 19,
+      "bytes": 208840,
+      "suffixes": {
+        ".css": 1,
+        ".html": 1,
+        ".js": 1,
+        ".py": 8,
+        ".pyc": 8
+      }
+    },
+    "pipeline/tests": {
+      "exists": true,
+      "files": 65,
+      "bytes": 1854510,
+      "suffixes": {
+        ".json": 2,
+        ".py": 31,
+        ".pyc": 32
+      }
+    },
+    "benchmark/g1": {
+      "exists": true,
+      "files": 241,
+      "bytes": 25169111,
+      "suffixes": {
+        ".csv": 76,
+        ".json": 75,
+        ".md": 29,
+        ".pdf": 23,
+        ".py": 20,
+        ".pyc": 17,
+        ".sha256": 1
+      }
+    },
+    "app": {
+      "exists": true,
+      "files": 28,
+      "bytes": 94246,
+      "suffixes": {
+        ".css": 1,
+        ".html": 1,
+        ".js": 15,
+        ".json": 5,
+        ".mjs": 4,
+        ".svg": 1,
+        ".webmanifest": 1
+      }
+    },
+    "docs": {
+      "exists": true,
+      "files": 27,
+      "bytes": 168502,
+      "suffixes": {
+        "": 1,
+        ".json": 2,
+        ".log": 2,
+        ".md": 22
+      }
+    },
+    ".kiro": {
+      "exists": true,
+      "files": 21,
+      "bytes": 99865,
+      "suffixes": {
+        ".json": 7,
+        ".md": 14
+      }
+    },
+    "schemas": {
+      "exists": false,
+      "files": 0,
+      "bytes": 0,
+      "suffixes": {}
+    },
+    "reports/implementation": {
+      "exists": true,
+      "files": 26,
+      "bytes": 38341,
+      "suffixes": {
+        ".json": 22,
+        ".md": 4
+      }
+    }
+  }
+}

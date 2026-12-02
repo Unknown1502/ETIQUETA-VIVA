@@ -1,0 +1,68 @@
+{
+  "generatedAt": "2026-01-01T00:00:00+00:00",
+  "indexHash": "a12cec59821055ae7dc5d3baec45bb2d52b67ed128ca3902cf85511b3924159f",
+  "products": [
+    {
+      "aliases": [
+        "61842-55",
+        "352-384"
+      ],
+      "labels": [
+        {
+          "acceptedDate": "2025-07-29",
+          "complete": true,
+          "contentHash": "f8a4813ed3bc19d4324daccdc4d79d4705cb6bb0e48de35b0a277981183e80ef",
+          "coverage": {
+            "ambiguous": {
+              "count": 0,
+              "percentOfStatements": 0.0
+            },
+            "awaitingReview": {
+              "count": 1,
+              "percentOfStatements": 20.0
+            },
+            "guideExact": {
+              "count": 1,
+              "percentOfStatements": 20.0
+            },
+            "humanReviewed": {
+              "count": 1,
+              "percentOfStatements": 20.0
+            },
+            "note": "Counts are per source and are not summed into one percentage.",
+            "officialLabelTranslation": {
+              "count": 1,
+              "percentOfStatements": 20.0
+            },
+            "rejected": {
+              "count": 0,
+              "percentOfStatements": 0.0
+            },
+            "staleVersion": {
+              "count": 0,
+              "percentOfStatements": 0.0
+            },
+            "statements": 5,
+            "template": {
+              "count": 0,
+              "percentOfStatements": 0.0
+            },
+            "untranslated": {
+              "count": 1,
+              "percentOfStatements": 20.0
+            }
+          },
+          "labelFileId": "061842-00055-20250729",
+          "path": "packages/061842-00055-20250729/f8a4813ed3bc19d4324daccdc4d79d4705cb6bb0e48de35b0a277981183e80ef.json",
+          "publishedAt": "2026-01-01T00:00:00+00:00",
+          "synthetic": true
+        }
+      ],
+      "name": "SYNTHETIC PRODUCT",
+      "productId": "61842-55",
+      "registrant": "SYNTHETIC CO"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "synthetic": true
+}

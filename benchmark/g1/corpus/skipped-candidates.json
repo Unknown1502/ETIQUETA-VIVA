@@ -1,0 +1,193 @@
+{
+  "accepted": [
+    {
+      "detail": "000100-01295-20250703; SYNGENTA CROP PROTECTION, LLC; label signal WARNING; 61 pages",
+      "order": 1,
+      "queryRegNo": "100-1295",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "089432-00001-20250821; NANJING RED SUN BIOCHEMISTRY CO., LTD.; label signal DANGER; 50 pages",
+      "order": 2,
+      "queryRegNo": "89432-1",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "000100-01615-20220401; SYNGENTA CROP PROTECTION, LLC; label signal WARNING; 18 pages",
+      "order": 5,
+      "queryRegNo": "100-1615",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "087290-00035-20220824; GENERIC CROP SCIENCE, LCC; label signal DANGER; 49 pages",
+      "order": 6,
+      "queryRegNo": "87290-35",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "042750-00101-20050630; ALBAUGH, LLC; label signal None; 37 pages",
+      "order": 9,
+      "queryRegNo": "42750-101",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "005481-00577-20170801; AMVAC CHEMICAL CORPORATION; label signal None; 8 pages",
+      "order": 11,
+      "queryRegNo": "5481-577",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "005785-00022-20260817; LANXESS CORPORATION; label signal None; 43 pages",
+      "order": 12,
+      "queryRegNo": "5785-22",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "011220-00039-20221202; TRICAL, INC.; label signal None; 48 pages",
+      "order": 14,
+      "queryRegNo": "11220-39",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "089167-00098-20210802; AXION AG PRODUCTS, LLC; label signal WARNING; 21 pages",
+      "order": 16,
+      "queryRegNo": "89167-98",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "000264-00840-20191007; BAYER CROPSCIENCE, LLC; label signal WARNING; 34 pages",
+      "order": 17,
+      "queryRegNo": "264-840",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "070506-00346-20240228; UPL NA, INC.; label signal WARNING; 29 pages",
+      "order": 18,
+      "queryRegNo": "70506-346",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "042750-00157-20250303; ALBAUGH, LLC; label signal CAUTION; 12 pages",
+      "order": 19,
+      "queryRegNo": "42750-157",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "000279-03329-20211119; FMC CORPORATION; label signal WARNING; 44 pages",
+      "order": 22,
+      "queryRegNo": "279-3329",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "081927-00064-20171019; ALLIGARE, LLC; label signal CAUTION; 18 pages",
+      "order": 23,
+      "queryRegNo": "81927-64",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "034704-01078-20250709; LOVELAND PRODUCTS, INC.; label signal WARNING; 29 pages",
+      "order": 24,
+      "queryRegNo": "34704-1078",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "000279-03380-20260629; FMC CORPORATION; label signal WARNING; 33 pages",
+      "order": 26,
+      "queryRegNo": "279-3380",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "000279-03315-20211119; FMC CORPORATION; label signal CAUTION; 41 pages",
+      "order": 27,
+      "queryRegNo": "279-3315",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "019713-00568-20210521; DREXEL CHEMICAL COMPANY; label signal WARNING; 15 pages",
+      "order": 29,
+      "queryRegNo": "19713-568",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "000100-01442-20221214; SYNGENTA CROP PROTECTION, LLC; label signal CAUTION; 38 pages",
+      "order": 30,
+      "queryRegNo": "100-1442",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "062719-00370-20030313; CORTEVA AGRISCIENCE, LLC; label signal WARNING; 18 pages",
+      "order": 31,
+      "queryRegNo": "62719-370",
+      "result": "ACCEPT"
+    }
+  ],
+  "seed": 20261126,
+  "skipped": [
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 3,
+      "queryRegNo": "89168-79",
+      "result": "SKIP"
+    },
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 4,
+      "queryRegNo": "363-15",
+      "result": "SKIP"
+    },
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 7,
+      "queryRegNo": "7173-299",
+      "result": "SKIP"
+    },
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 8,
+      "queryRegNo": "42177-33",
+      "result": "SKIP"
+    },
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 10,
+      "queryRegNo": "5905-640",
+      "result": "SKIP"
+    },
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 13,
+      "queryRegNo": "82024-1",
+      "result": "SKIP"
+    },
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 15,
+      "queryRegNo": "89491-1",
+      "result": "SKIP"
+    },
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 20,
+      "queryRegNo": "279-3332",
+      "result": "SKIP"
+    },
+    {
+      "detail": "status Inactive",
+      "order": 21,
+      "queryRegNo": "5481-482",
+      "result": "SKIP"
+    },
+    {
+      "detail": "download error: https://www3.epa.gov/pesticides/chem_search/ppls/008536-00002-20200925.pdf: 200 file too large: 59629968 bytes",
+      "order": 25,
+      "queryRegNo": "8536-2",
+      "result": "SKIP"
+    },
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 28,
+      "queryRegNo": "6704-87",
+      "result": "SKIP"
+    }
+  ]
+}

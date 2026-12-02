@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "spanish-literal-guard-on-save",
+      "description": "When source code is saved, fail if a string literal looks like hand-written Spanish. Spanish must come from the verified guide corpus (steering Rule A).",
+      "trigger": "PostFileSave",
+      "matcher": "(pipeline|benchmark|mcp|scripts|app[\\\\/]src)[\\\\/].*\\.(py|ts|tsx)$",
+      "action": { "type": "command", "command": "python scripts/kiro_hook.py spanish-guard" },
+      "timeout": 60,
+      "enabled": true
+    }
+  ]
+}

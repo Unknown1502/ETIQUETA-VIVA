@@ -1,0 +1,23 @@
+{
+  "adjudicationPending": 0,
+  "fractionOfAEligibleDoubleAnnotated": null,
+  "inputs": {},
+  "labelsDoubleAnnotated": [],
+  "metricsNote": "Cohen's kappa over aligned statement pairs; null when undefined (no items or chance agreement = 1). Boundary agreement is the Jaccard/Dice overlap of the two reviewers' statement sets.",
+  "perLabel": {},
+  "pooled": null,
+  "reasonsIncomplete": [
+    "no label has been independently annotated by reviewer B",
+    "0 label(s) double-annotated; at least 4 required",
+    "selected labels not yet submitted by reviewer B: ['000100-01295-20250703', '042750-00101-20050630', '000100-01615-20220401', '089432-00001-20250821']"
+  ],
+  "requiredLabels": [
+    "000100-01295-20250703",
+    "042750-00101-20050630",
+    "000100-01615-20220401",
+    "089432-00001-20250821"
+  ],
+  "schemaVersion": "1.0.0",
+  "selectionSeed": 20261126,
+  "status": "NOT_COMPUTABLE"
+}

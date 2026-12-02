@@ -1,0 +1,142 @@
+{
+  "audit": {
+    "collisions": {},
+    "unexplainedAliases": {}
+  },
+  "catalogIndexHash": "d644fb8564b6db6ca913149545315a8c56a8ba81b25ebfdc7396e62e8ed67d01",
+  "integritySha256": "40f54ec7bec6bc689eb8481091dc4b3466999d14a79173bd09c31e1958f7ad3e",
+  "note": "Typed relationships from explicit PPLS fields only. Integrated into the published catalog in N4.",
+  "records": [
+    {
+      "recordPath": "benchmark/g1/corpus/ppls/87290-35.json",
+      "recordSha256": "7d4f051c4e2f28d4348e75530d404744eab17896b6a8ba4000938d026875b6e5",
+      "source": "EPA_PPLS"
+    },
+    {
+      "recordPath": "data/source-documents/061842-00055-20250729/ppls-352-384.json",
+      "recordSha256": "4b79b9bbcfe06d1b3d322552f869611e0e4be50c12067cb68f91ec0be0e62596",
+      "source": "EPA_PPLS"
+    }
+  ],
+  "relationships": {
+    "61842-55": [
+      {
+        "fromRegNo": "352-384",
+        "previousCompany": "CORTEVA AGRISCIENCE, LLC",
+        "provenance": {
+          "field": "transfer_history",
+          "recordPath": "data/source-documents/061842-00055-20250729/ppls-352-384.json",
+          "recordSha256": "4b79b9bbcfe06d1b3d322552f869611e0e4be50c12067cb68f91ec0be0e62596",
+          "source": "EPA_PPLS"
+        },
+        "supportingLabelFiles": [
+          "000352-00384-19821007.pdf",
+          "000352-00384-19830215.pdf",
+          "000352-00384-19830408.pdf",
+          "000352-00384-19851031.pdf",
+          "000352-00384-19860213.pdf",
+          "000352-00384-19860617.pdf",
+          "000352-00384-19910723.pdf",
+          "000352-00384-19920731.pdf",
+          "000352-00384-19930317.pdf",
+          "000352-00384-19930511.pdf",
+          "000352-00384-19930921.pdf",
+          "000352-00384-19931004.pdf",
+          "000352-00384-19940217.pdf",
+          "000352-00384-20010508.pdf",
+          "000352-00384-20011022.pdf",
+          "000352-00384-20011228.pdf",
+          "000352-00384-20050523.pdf",
+          "000352-00384-20070924.pdf",
+          "000352-00384-20080310.pdf",
+          "000352-00384-20090708.pdf",
+          "000352-00384-20101208.pdf",
+          "000352-00384-20131125.pdf",
+          "000352-00384-20150304.pdf",
+          "000352-00384-20150316.pdf",
+          "000352-00384-20161128.pdf",
+          "000352-00384-20200720.pdf"
+        ],
+        "toRegNo": "61842-55",
+        "transferDate": "2023-01-12",
+        "transferDateStatus": "SOURCE_PROVIDED",
+        "type": "TRANSFER"
+      },
+      {
+        "brandStatus": "INACTIVE",
+        "name": "DUPONT LANNATE LV",
+        "provenance": {
+          "field": "inactive_brand_names",
+          "recordPath": "data/source-documents/061842-00055-20250729/ppls-352-384.json",
+          "recordSha256": "4b79b9bbcfe06d1b3d322552f869611e0e4be50c12067cb68f91ec0be0e62596",
+          "source": "EPA_PPLS"
+        },
+        "regNo": "61842-55",
+        "type": "ALTERNATE_BRAND"
+      },
+      {
+        "brandStatus": "INACTIVE",
+        "name": "DUPONT LANNATE LV INSECTICIDE",
+        "provenance": {
+          "field": "inactive_brand_names",
+          "recordPath": "data/source-documents/061842-00055-20250729/ppls-352-384.json",
+          "recordSha256": "4b79b9bbcfe06d1b3d322552f869611e0e4be50c12067cb68f91ec0be0e62596",
+          "source": "EPA_PPLS"
+        },
+        "regNo": "61842-55",
+        "type": "ALTERNATE_BRAND"
+      },
+      {
+        "brandStatus": "ACTIVE",
+        "name": "Lannate® LV",
+        "provenance": {
+          "field": "altbrandnames",
+          "recordPath": "data/source-documents/061842-00055-20250729/ppls-352-384.json",
+          "recordSha256": "4b79b9bbcfe06d1b3d322552f869611e0e4be50c12067cb68f91ec0be0e62596",
+          "source": "EPA_PPLS"
+        },
+        "regNo": "61842-55",
+        "type": "ALTERNATE_BRAND"
+      }
+    ],
+    "87290-35": [
+      {
+        "brandStatus": "ACTIVE",
+        "name": "FBN Paraquat 3 SL",
+        "provenance": {
+          "field": "altbrandnames",
+          "recordPath": "benchmark/g1/corpus/ppls/87290-35.json",
+          "recordSha256": "7d4f051c4e2f28d4348e75530d404744eab17896b6a8ba4000938d026875b6e5",
+          "source": "EPA_PPLS"
+        },
+        "regNo": "87290-35",
+        "type": "ALTERNATE_BRAND"
+      },
+      {
+        "brandStatus": "ACTIVE",
+        "name": "Farmers First TM Paraquat 3 SL",
+        "provenance": {
+          "field": "altbrandnames",
+          "recordPath": "benchmark/g1/corpus/ppls/87290-35.json",
+          "recordSha256": "7d4f051c4e2f28d4348e75530d404744eab17896b6a8ba4000938d026875b6e5",
+          "source": "EPA_PPLS"
+        },
+        "regNo": "87290-35",
+        "type": "ALTERNATE_BRAND"
+      },
+      {
+        "brandStatus": "ACTIVE",
+        "name": "WILLOWOOD PARAQUAT 3SL",
+        "provenance": {
+          "field": "altbrandnames",
+          "recordPath": "benchmark/g1/corpus/ppls/87290-35.json",
+          "recordSha256": "7d4f051c4e2f28d4348e75530d404744eab17896b6a8ba4000938d026875b6e5",
+          "source": "EPA_PPLS"
+        },
+        "regNo": "87290-35",
+        "type": "ALTERNATE_BRAND"
+      }
+    ]
+  },
+  "schemaVersion": "1.0.0"
+}

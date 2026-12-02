@@ -1,0 +1,581 @@
+{
+  "accepted": [
+    {
+      "detail": "000100-01295-20250703; SYNGENTA CROP PROTECTION, LLC; label signal WARNING; 61 pages",
+      "order": 1,
+      "queryRegNo": "100-1295",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "089432-00001-20250821; NANJING RED SUN BIOCHEMISTRY CO., LTD.; label signal DANGER; 50 pages",
+      "order": 2,
+      "queryRegNo": "89432-1",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "000100-01615-20220401; SYNGENTA CROP PROTECTION, LLC; label signal WARNING; 18 pages",
+      "order": 5,
+      "queryRegNo": "100-1615",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "087290-00035-20220824; GENERIC CROP SCIENCE, LCC; label signal DANGER; 49 pages",
+      "order": 6,
+      "queryRegNo": "87290-35",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "042750-00101-20050630; ALBAUGH, LLC; label signal None; 37 pages",
+      "order": 9,
+      "queryRegNo": "42750-101",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "005481-00577-20170801; AMVAC CHEMICAL CORPORATION; label signal None; 8 pages",
+      "order": 11,
+      "queryRegNo": "5481-577",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "005785-00022-20260817; LANXESS CORPORATION; label signal None; 43 pages",
+      "order": 12,
+      "queryRegNo": "5785-22",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "011220-00039-20221202; TRICAL, INC.; label signal None; 48 pages",
+      "order": 14,
+      "queryRegNo": "11220-39",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "089167-00098-20210802; AXION AG PRODUCTS, LLC; label signal WARNING; 21 pages",
+      "order": 16,
+      "queryRegNo": "89167-98",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "000264-00840-20191007; BAYER CROPSCIENCE, LLC; label signal WARNING; 34 pages",
+      "order": 17,
+      "queryRegNo": "264-840",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "070506-00346-20240228; UPL NA, INC.; label signal WARNING; 29 pages",
+      "order": 18,
+      "queryRegNo": "70506-346",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "042750-00157-20250303; ALBAUGH, LLC; label signal CAUTION; 12 pages",
+      "order": 19,
+      "queryRegNo": "42750-157",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "000279-03329-20211119; FMC CORPORATION; label signal WARNING; 44 pages",
+      "order": 22,
+      "queryRegNo": "279-3329",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "081927-00064-20171019; ALLIGARE, LLC; label signal CAUTION; 18 pages",
+      "order": 23,
+      "queryRegNo": "81927-64",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "034704-01078-20250709; LOVELAND PRODUCTS, INC.; label signal WARNING; 29 pages",
+      "order": 24,
+      "queryRegNo": "34704-1078",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "000279-03380-20260629; FMC CORPORATION; label signal WARNING; 33 pages",
+      "order": 26,
+      "queryRegNo": "279-3380",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "000279-03315-20211119; FMC CORPORATION; label signal CAUTION; 41 pages",
+      "order": 27,
+      "queryRegNo": "279-3315",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "019713-00568-20210521; DREXEL CHEMICAL COMPANY; label signal WARNING; 15 pages",
+      "order": 29,
+      "queryRegNo": "19713-568",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "000100-01442-20221214; SYNGENTA CROP PROTECTION, LLC; label signal CAUTION; 38 pages",
+      "order": 30,
+      "queryRegNo": "100-1442",
+      "result": "ACCEPT"
+    },
+    {
+      "detail": "062719-00370-20030313; CORTEVA AGRISCIENCE, LLC; label signal WARNING; 18 pages",
+      "order": 31,
+      "queryRegNo": "62719-370",
+      "result": "ACCEPT"
+    }
+  ],
+  "candidatesExamined": 31,
+  "constraintsAtSelection": {
+    ">= 10 DANGER/WARNING on label": true,
+    ">= 2 booklet-style labels": true,
+    ">= 2 labels with first-aid tables": true,
+    ">= 3 formulation types": true,
+    ">= 8 registrants": true,
+    "count == 20": true,
+    "includes 000100-01295-20250703": true,
+    "includes 089432-00001-20250821": true
+  },
+  "contentSha256": "86adb2a5c7203226217d7a1f4064663a73dce6366329c1d019fcf51e6dc3c623",
+  "frozenAt": "2026-11-26T15:27:26+00:00",
+  "kind": "g1-corpus-freeze",
+  "labels": [
+    {
+      "acceptedDate": "2025-07-03",
+      "labelFileId": "000100-01295-20250703",
+      "labelRegNo": "100-1295",
+      "pages": 61,
+      "pdfBytes": 498418,
+      "pdfSha256": "dcb3decf4e9f62ecf9455c8bc375bcfe0bf09d9802ae987acaa3f27ce3301420",
+      "pdffile": "000100-01295-20250703.pdf",
+      "pplsFile": "ppls/100-1295.json",
+      "pplsRawSha256": "12cdf71b8fbdf2ef60bea6cb845a61836189110e381a2ece19cf8b25a9e9417f",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/100-1295",
+      "productId": "100-1295",
+      "queryRegNo": "100-1295",
+      "registrant": "SYNGENTA CROP PROTECTION, LLC",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "WARNING",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000100-01295-20250703.pdf"
+    },
+    {
+      "acceptedDate": "2022-12-14",
+      "labelFileId": "000100-01442-20221214",
+      "labelRegNo": "100-1442",
+      "pages": 38,
+      "pdfBytes": 727183,
+      "pdfSha256": "966ed8c18bcdd0bb230be82e6c56b7c42991f1593470e34175a84c6f0aafd4a8",
+      "pdffile": "000100-01442-20221214.pdf",
+      "pplsFile": "ppls/100-1442.json",
+      "pplsRawSha256": "61350e418bacf733574a6519594d22c398c08cfcc4cc6de84a1e0644421f115a",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/100-1442",
+      "productId": "100-1442",
+      "queryRegNo": "100-1442",
+      "registrant": "SYNGENTA CROP PROTECTION, LLC",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "CAUTION",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000100-01442-20221214.pdf"
+    },
+    {
+      "acceptedDate": "2022-04-01",
+      "labelFileId": "000100-01615-20220401",
+      "labelRegNo": "100-1615",
+      "pages": 18,
+      "pdfBytes": 369271,
+      "pdfSha256": "a8e91bb7cf968cc2e844355e9e913e2f32d43878a1a8b0bab717b24d61cb5fb8",
+      "pdffile": "000100-01615-20220401.pdf",
+      "pplsFile": "ppls/100-1615.json",
+      "pplsRawSha256": "fae95be8d7302f6c23ecaa923b15fdda8c6d1767026540c798a334931341063c",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/100-1615",
+      "productId": "100-1615",
+      "queryRegNo": "100-1615",
+      "registrant": "SYNGENTA CROP PROTECTION, LLC",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "WARNING",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000100-01615-20220401.pdf"
+    },
+    {
+      "acceptedDate": "2019-10-07",
+      "labelFileId": "000264-00840-20191007",
+      "labelRegNo": "264-840",
+      "pages": 34,
+      "pdfBytes": 311299,
+      "pdfSha256": "24ebcbeb35e6b4cdf7e246ebedd2b436d593d735c011829423bda90dd24074c2",
+      "pdffile": "000264-00840-20191007.pdf",
+      "pplsFile": "ppls/264-840.json",
+      "pplsRawSha256": "847b9a3dc86582fd455537aad6a1430e3c66d6e1e1a2146459931c8dd3e422fb",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/264-840",
+      "productId": "264-840",
+      "queryRegNo": "264-840",
+      "registrant": "BAYER CROPSCIENCE, LLC",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "WARNING",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000264-00840-20191007.pdf"
+    },
+    {
+      "acceptedDate": "2021-11-19",
+      "labelFileId": "000279-03315-20211119",
+      "labelRegNo": "279-3315",
+      "pages": 41,
+      "pdfBytes": 963404,
+      "pdfSha256": "c5a1e8ad0d4f61f00f543ffd25a7b21e3e7e100961af4ad1420bc7b2705b3545",
+      "pdffile": "000279-03315-20211119.pdf",
+      "pplsFile": "ppls/279-3315.json",
+      "pplsRawSha256": "f0ff213b58e1a5d935694ddefb1f0b9eb5f4de1e34e2bc47cf93631022265d63",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/279-3315",
+      "productId": "279-3315",
+      "queryRegNo": "279-3315",
+      "registrant": "FMC CORPORATION",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "CAUTION",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000279-03315-20211119.pdf"
+    },
+    {
+      "acceptedDate": "2021-11-19",
+      "labelFileId": "000279-03329-20211119",
+      "labelRegNo": "279-3329",
+      "pages": 44,
+      "pdfBytes": 904392,
+      "pdfSha256": "7b37b8cb4539b60cdb695a005036278e49c7e7e7f9dc70992807d5dc194192bd",
+      "pdffile": "000279-03329-20211119.pdf",
+      "pplsFile": "ppls/279-3329.json",
+      "pplsRawSha256": "d17350c550ad2890a59b405b3e55312e45a47fffbf28f5487a5740f3fae8bea4",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/279-3329",
+      "productId": "279-3329",
+      "queryRegNo": "279-3329",
+      "registrant": "FMC CORPORATION",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "WARNING",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000279-03329-20211119.pdf"
+    },
+    {
+      "acceptedDate": "2026-06-29",
+      "labelFileId": "000279-03380-20260629",
+      "labelRegNo": "279-3380",
+      "pages": 33,
+      "pdfBytes": 527796,
+      "pdfSha256": "18a1926ad15d8c339ce0012a61a7a35d51218b3423c09ecd1b80ba0da17b9166",
+      "pdffile": "000279-03380-20260629.pdf",
+      "pplsFile": "ppls/279-3380.json",
+      "pplsRawSha256": "c3d9b091689e7505f2767d38b546f2bb7aa7908b48c3a904b890772a5e7b9218",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/279-3380",
+      "productId": "279-3380",
+      "queryRegNo": "279-3380",
+      "registrant": "FMC CORPORATION",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "WARNING",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000279-03380-20260629.pdf"
+    },
+    {
+      "acceptedDate": "2017-08-01",
+      "labelFileId": "005481-00577-20170801",
+      "labelRegNo": "5481-577",
+      "pages": 8,
+      "pdfBytes": 172468,
+      "pdfSha256": "290f6656941ca967014f93ddc9f40257191cabb2df31ac23edc702f6fb326da0",
+      "pdffile": "005481-00577-20170801.pdf",
+      "pplsFile": "ppls/5481-577.json",
+      "pplsRawSha256": "4ff95a047226c44931d0196706c43bf4121eeb6a899964092d1390cea98325da",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/5481-577",
+      "productId": "5481-577",
+      "queryRegNo": "5481-577",
+      "registrant": "AMVAC CHEMICAL CORPORATION",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "WARNING",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/005481-00577-20170801.pdf"
+    },
+    {
+      "acceptedDate": "2026-08-17",
+      "labelFileId": "005785-00022-20260817",
+      "labelRegNo": "5785-22",
+      "pages": 43,
+      "pdfBytes": 626875,
+      "pdfSha256": "8fe632a1414810b12b1047c2a79b5c7d30f8f304b6d60ad4b8d495c43f612d46",
+      "pdffile": "005785-00022-20260817.pdf",
+      "pplsFile": "ppls/5785-22.json",
+      "pplsRawSha256": "b009fb0271488b093bafe7bfe70d99bfa442994bd76b11949690ce673e5eec51",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/5785-22",
+      "productId": "5785-22",
+      "queryRegNo": "5785-22",
+      "registrant": "LANXESS CORPORATION",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "DANGER",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/005785-00022-20260817.pdf"
+    },
+    {
+      "acceptedDate": "2022-12-02",
+      "labelFileId": "011220-00039-20221202",
+      "labelRegNo": "11220-39",
+      "pages": 48,
+      "pdfBytes": 737205,
+      "pdfSha256": "924d97de6cc2dc4dee4e9f9d474ee910e6125cd9ab68cfd4345483fd62998154",
+      "pdffile": "011220-00039-20221202.pdf",
+      "pplsFile": "ppls/11220-39.json",
+      "pplsRawSha256": "c735c6ed53dd513b14564c6915664fc48a15382a91fa1d26c822405effd8fabb",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/11220-39",
+      "productId": "11220-39",
+      "queryRegNo": "11220-39",
+      "registrant": "TRICAL, INC.",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "DANGER",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/011220-00039-20221202.pdf"
+    },
+    {
+      "acceptedDate": "2021-05-21",
+      "labelFileId": "019713-00568-20210521",
+      "labelRegNo": "19713-568",
+      "pages": 15,
+      "pdfBytes": 363916,
+      "pdfSha256": "4e4b81fe49d2fbaa87a3697b82d8ec8d112b31b4938bb66a7c92cf6d98c20d8a",
+      "pdffile": "019713-00568-20210521.pdf",
+      "pplsFile": "ppls/19713-568.json",
+      "pplsRawSha256": "6ae93b2c4dc2c418604450ae1c836300f1fc109544d5729368bc8fba7b97500f",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/19713-568",
+      "productId": "19713-568",
+      "queryRegNo": "19713-568",
+      "registrant": "DREXEL CHEMICAL COMPANY",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "WARNING",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/019713-00568-20210521.pdf"
+    },
+    {
+      "acceptedDate": "2025-07-09",
+      "labelFileId": "034704-01078-20250709",
+      "labelRegNo": "34704-1078",
+      "pages": 29,
+      "pdfBytes": 405935,
+      "pdfSha256": "58bf18208ad2c3940cf046774938bad23c4c9e734c3b6e326edd9edd7e08b0d9",
+      "pdffile": "034704-01078-20250709.pdf",
+      "pplsFile": "ppls/34704-1078.json",
+      "pplsRawSha256": "84a2b728f0856e9a034c40c8b5d04a64297096ca32013ae7a6b1fda022469985",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/34704-1078",
+      "productId": "34704-1078",
+      "queryRegNo": "34704-1078",
+      "registrant": "LOVELAND PRODUCTS, INC.",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "WARNING",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/034704-01078-20250709.pdf"
+    },
+    {
+      "acceptedDate": "2005-06-30",
+      "labelFileId": "042750-00101-20050630",
+      "labelRegNo": "42750-101",
+      "pages": 37,
+      "pdfBytes": 1198123,
+      "pdfSha256": "a08cebadb4b8c3ad8b822dc6231b6fc00192d2bae151ff365f899396f2372db3",
+      "pdffile": "042750-00101-20050630.pdf",
+      "pplsFile": "ppls/42750-101.json",
+      "pplsRawSha256": "165d279dabd1d90b2333f97fcc84e15d09bbe2d9ad9f60541c7f7243bbf82413",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/42750-101",
+      "productId": "42750-101",
+      "queryRegNo": "42750-101",
+      "registrant": "ALBAUGH, LLC",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": null,
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/042750-00101-20050630.pdf"
+    },
+    {
+      "acceptedDate": "2025-03-03",
+      "labelFileId": "042750-00157-20250303",
+      "labelRegNo": "42750-157",
+      "pages": 12,
+      "pdfBytes": 315253,
+      "pdfSha256": "f5562ffa9454f8c34aa15f2e9ef2c45c756d269e8cb2efc9cf431f01f7522a95",
+      "pdffile": "042750-00157-20250303.pdf",
+      "pplsFile": "ppls/42750-157.json",
+      "pplsRawSha256": "a1d346d9362c0ebc26827bbd71b73d6218ead18232accc76f83dce37d0987a2b",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/42750-157",
+      "productId": "42750-157",
+      "queryRegNo": "42750-157",
+      "registrant": "ALBAUGH, LLC",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "CAUTION",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/042750-00157-20250303.pdf"
+    },
+    {
+      "acceptedDate": "2003-03-13",
+      "labelFileId": "062719-00370-20030313",
+      "labelRegNo": "62719-370",
+      "pages": 18,
+      "pdfBytes": 554160,
+      "pdfSha256": "227242de78cca889fd418aa570cad57b7f7081e53d224c636ef0a2f7b1a75cfc",
+      "pdffile": "062719-00370-20030313.pdf",
+      "pplsFile": "ppls/62719-370.json",
+      "pplsRawSha256": "bff17de594f973f44d33e1838708e2552d41346aa8d4ab6cf13e4b653f2dcac3",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/62719-370",
+      "productId": "62719-370",
+      "queryRegNo": "62719-370",
+      "registrant": "CORTEVA AGRISCIENCE, LLC",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "WARNING",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/062719-00370-20030313.pdf"
+    },
+    {
+      "acceptedDate": "2024-02-28",
+      "labelFileId": "070506-00346-20240228",
+      "labelRegNo": "70506-346",
+      "pages": 29,
+      "pdfBytes": 723350,
+      "pdfSha256": "d2e320a969537182536c05ca8c9468189c3e4b9c7da7f64d9161e6a5959b8dcd",
+      "pdffile": "070506-00346-20240228.pdf",
+      "pplsFile": "ppls/70506-346.json",
+      "pplsRawSha256": "1612784d9c165836162626f47fefa8d89dd724cff1310dfc14742d69ff4c765e",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/70506-346",
+      "productId": "70506-346",
+      "queryRegNo": "70506-346",
+      "registrant": "UPL NA, INC.",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "WARNING",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/070506-00346-20240228.pdf"
+    },
+    {
+      "acceptedDate": "2017-10-19",
+      "labelFileId": "081927-00064-20171019",
+      "labelRegNo": "81927-64",
+      "pages": 18,
+      "pdfBytes": 375291,
+      "pdfSha256": "300f1fdafb081d85f84e96534370a00a754707b4e5e4647eb9471db009276601",
+      "pdffile": "081927-00064-20171019.pdf",
+      "pplsFile": "ppls/81927-64.json",
+      "pplsRawSha256": "53d44272f57570fe6661460f64891e5f080fe88261d147425f600f08c7b534f6",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/81927-64",
+      "productId": "81927-64",
+      "queryRegNo": "81927-64",
+      "registrant": "ALLIGARE, LLC",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "CAUTION",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/081927-00064-20171019.pdf"
+    },
+    {
+      "acceptedDate": "2022-08-24",
+      "labelFileId": "087290-00035-20220824",
+      "labelRegNo": "87290-35",
+      "pages": 49,
+      "pdfBytes": 995406,
+      "pdfSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "pdffile": "087290-00035-20220824.pdf",
+      "pplsFile": "ppls/87290-35.json",
+      "pplsRawSha256": "7d4f051c4e2f28d4348e75530d404744eab17896b6a8ba4000938d026875b6e5",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/87290-35",
+      "productId": "87290-35",
+      "queryRegNo": "87290-35",
+      "registrant": "GENERIC CROP SCIENCE, LCC",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "DANGER",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/087290-00035-20220824.pdf"
+    },
+    {
+      "acceptedDate": "2021-08-02",
+      "labelFileId": "089167-00098-20210802",
+      "labelRegNo": "89167-98",
+      "pages": 21,
+      "pdfBytes": 623151,
+      "pdfSha256": "8db4b651ba8c29670488e6c6bcbb0c1eb90ea173ce873fe9f24bdd4a36f49be9",
+      "pdffile": "089167-00098-20210802.pdf",
+      "pplsFile": "ppls/89167-98.json",
+      "pplsRawSha256": "cb8d6ab73b33cf1b397e5eea1ae512f2ff79dbe70e0a85ec86d11b0383fbcd47",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/89167-98",
+      "productId": "89167-98",
+      "queryRegNo": "89167-98",
+      "registrant": "AXION AG PRODUCTS, LLC",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "WARNING",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/089167-00098-20210802.pdf"
+    },
+    {
+      "acceptedDate": "2025-08-21",
+      "labelFileId": "089432-00001-20250821",
+      "labelRegNo": "89432-1",
+      "pages": 50,
+      "pdfBytes": 1253867,
+      "pdfSha256": "6dae5abecae9ebc0e217fa4ba4d7ba1ea2e0f3a6e0e1eae95fa239911d4cb8da",
+      "pdffile": "089432-00001-20250821.pdf",
+      "pplsFile": "ppls/89432-1.json",
+      "pplsRawSha256": "bf436c9a2948a58e0b0e9e402e8c10b9eda40c700c2dd37cff399057d02f42c2",
+      "pplsUrl": "https://ordspub.epa.gov/ords/pesticides/cswu/ppls/89432-1",
+      "productId": "89432-1",
+      "queryRegNo": "89432-1",
+      "registrant": "NANJING RED SUN BIOCHEMISTRY CO., LTD.",
+      "signalWordHumanVerified": false,
+      "signalWordOnLabelParserDerived": "DANGER",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/089432-00001-20250821.pdf"
+    }
+  ],
+  "manifestCreatedAt": "2026-11-26T12:29:09+00:00",
+  "manifestSha256": "1246d237a14d4270a21c0d9ab601eda62faf985e681985af7ccfa87c39bad149",
+  "note": "Signal words are parser-derived until the human reviewer records them (label-review.csv). Do not change the corpus after first results.",
+  "schemaVersion": "1.0.0",
+  "seed": 20261126,
+  "selectionLogSha256": "d9d997b442e6f2930b7d6480ed8be62c6ee0658c45a958906e9c196e2e57e7f6",
+  "skipped": [
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 3,
+      "queryRegNo": "89168-79",
+      "result": "SKIP"
+    },
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 4,
+      "queryRegNo": "363-15",
+      "result": "SKIP"
+    },
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 7,
+      "queryRegNo": "7173-299",
+      "result": "SKIP"
+    },
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 8,
+      "queryRegNo": "42177-33",
+      "result": "SKIP"
+    },
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 10,
+      "queryRegNo": "5905-640",
+      "result": "SKIP"
+    },
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 13,
+      "queryRegNo": "82024-1",
+      "result": "SKIP"
+    },
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 15,
+      "queryRegNo": "89491-1",
+      "result": "SKIP"
+    },
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 20,
+      "queryRegNo": "279-3332",
+      "result": "SKIP"
+    },
+    {
+      "detail": "status Inactive",
+      "order": 21,
+      "queryRegNo": "5481-482",
+      "result": "SKIP"
+    },
+    {
+      "detail": "download error: https://www3.epa.gov/pesticides/chem_search/ppls/008536-00002-20200925.pdf: 200 file too large: 59629968 bytes",
+      "order": 25,
+      "queryRegNo": "8536-2",
+      "result": "SKIP"
+    },
+    {
+      "detail": "no AGRICULTURAL USE REQUIREMENTS header found",
+      "order": 28,
+      "queryRegNo": "6704-87",
+      "result": "SKIP"
+    }
+  ],
+  "sourceList": {
+    "candidates": 927,
+    "file": "sources/rups-rpt-2025-03.pdf",
+    "fileSha256Recomputed": "eb336b4ce6898ab441705304243c34f8c269523d1abc71baaca76559affcf3a2",
+    "sha256": "eb336b4ce6898ab441705304243c34f8c269523d1abc71baaca76559affcf3a2",
+    "url": "https://www.epa.gov/system/files/documents/2025-03/rups-rpt.pdf"
+  }
+}

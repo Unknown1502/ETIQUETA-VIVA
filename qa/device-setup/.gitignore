@@ -1,0 +1,5 @@
+*.key
+*.key.pem
+*.p12
+*.pfx
+private/

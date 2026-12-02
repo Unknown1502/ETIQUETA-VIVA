@@ -1,0 +1,23 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "engine-tests-on-save",
+      "description": "Lightweight on-save check: when the agent saves matching-engine, guide, segmentation, package or test code, collect the tests (no test bodies run, no artifacts written). A saved test module is collected alone. The full suite runs in after-task-checks and at milestones. Reports SKIPPED if no tests exist yet.",
+      "trigger": "PostFileSave",
+      "matcher": "pipeline[\\\\/](ev_pipeline[\\\\/](match|guide|segment|package|pdf)[\\\\/].*|tests[\\\\/].*)\\.py$",
+      "action": { "type": "command", "command": "python scripts/kiro_hook.py tests-on-save" },
+      "timeout": 120,
+      "enabled": true
+    },
+    {
+      "name": "negation-safety-on-save",
+      "description": "When matcher or normalizer code is saved, run only negation tests. Fails if no negation tests exist, because a matcher without negation tests violates invariant I4.",
+      "trigger": "PostFileSave",
+      "matcher": "pipeline[\\\\/]ev_pipeline[\\\\/]match[\\\\/].*\\.py$",
+      "action": { "type": "command", "command": "python scripts/kiro_hook.py negation" },
+      "timeout": 300,
+      "enabled": true
+    }
+  ]
+}

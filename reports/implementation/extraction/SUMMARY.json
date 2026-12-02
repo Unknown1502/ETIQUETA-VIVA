@@ -1,0 +1,24 @@
+{
+  "classTotals": {
+    "AMBIGUOUS_LAYOUT": 331,
+    "EXTRACTED": 2200,
+    "NON_SAFETY": 2258,
+    "OCR_REQUIRED": 32,
+    "SUSPECTED_INCOMPLETE": 145,
+    "UNRESOLVED": 1366
+  },
+  "errors": [],
+  "labels": 20,
+  "labelsWithUnreadablePages": [
+    "000264-00840-20191007",
+    "000279-03380-20260629"
+  ],
+  "matchableStatements": 1792,
+  "pageKinds": {
+    "GLYPH_IDS": 31,
+    "NO_TEXT": 1,
+    "TEXT": 614
+  },
+  "pages": 646,
+  "unreadablePages": 32
+}

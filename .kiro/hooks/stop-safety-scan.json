@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "stop-safety-scan",
+      "description": "At the end of an agent turn, run a cheap scan for hand-written Spanish literals, REI timing constructs, fuzzy matching and translation clients. On failure the agent is asked to keep working, at most twice in a row.",
+      "trigger": "Stop",
+      "action": { "type": "command", "command": "python scripts/kiro_hook.py stop-scan" },
+      "timeout": 60,
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "attributes": {
+    "000100-01295-20250703": [
+      "firstaid_table:yes",
+      "hard_case:yes",
+      "signal:WARNING",
+      "size:LONG"
+    ],
+    "000100-01442-20221214": [
+      "firstaid_table:yes",
+      "signal:CAUTION_OR_NONE",
+      "size:MEDIUM"
+    ],
+    "000100-01615-20220401": [
+      "firstaid_table:no",
+      "signal:WARNING",
+      "size:SHORT"
+    ],
+    "000264-00840-20191007": [
+      "firstaid_table:yes",
+      "signal:WARNING",
+      "size:MEDIUM"
+    ],
+    "000279-03315-20211119": [
+      "firstaid_table:yes",
+      "signal:CAUTION_OR_NONE",
+      "size:LONG"
+    ],
+    "000279-03329-20211119": [
+      "firstaid_table:yes",
+      "signal:WARNING",
+      "size:LONG"
+    ],
+    "000279-03380-20260629": [
+      "firstaid_table:yes",
+      "signal:WARNING",
+      "size:MEDIUM"
+    ],
+    "005481-00577-20170801": [
+      "firstaid_table:yes",
+      "signal:WARNING",
+      "size:SHORT"
+    ],
+    "005785-00022-20260817": [
+      "firstaid_table:yes",
+      "signal:DANGER",
+      "size:LONG"
+    ],
+    "011220-00039-20221202": [
+      "firstaid_table:yes",
+      "signal:DANGER",
+      "size:LONG"
+    ],
+    "019713-00568-20210521": [
+      "firstaid_table:yes",
+      "signal:WARNING",
+      "size:SHORT"
+    ],
+    "034704-01078-20250709": [
+      "firstaid_table:yes",
+      "signal:WARNING",
+      "size:MEDIUM"
+    ],
+    "042750-00101-20050630": [
+      "firstaid_table:yes",
+      "signal:CAUTION_OR_NONE",
+      "size:MEDIUM"
+    ],
+    "042750-00157-20250303": [
+      "firstaid_table:yes",
+      "signal:CAUTION_OR_NONE",
+      "size:SHORT"
+    ],
+    "062719-00370-20030313": [
+      "firstaid_table:no",
+      "signal:WARNING",
+      "size:SHORT"
+    ],
+    "070506-00346-20240228": [
+      "firstaid_table:yes",
+      "signal:WARNING",
+      "size:MEDIUM"
+    ],
+    "081927-00064-20171019": [
+      "firstaid_table:yes",
+      "signal:CAUTION_OR_NONE",
+      "size:SHORT"
+    ],
+    "087290-00035-20220824": [
+      "firstaid_table:yes",
+      "signal:DANGER",
+      "size:LONG"
+    ],
+    "089167-00098-20210802": [
+      "firstaid_table:yes",
+      "signal:WARNING",
+      "size:MEDIUM"
+    ],
+    "089432-00001-20250821": [
+      "firstaid_table:yes",
+      "hard_case:yes",
+      "signal:DANGER",
+      "size:LONG"
+    ]
+  },
+  "extensionOrder": [
+    "005481-00577-20170801",
+    "089167-00098-20210802",
+    "005785-00022-20260817",
+    "081927-00064-20171019",
+    "000279-03380-20260629",
+    "087290-00035-20220824",
+    "000279-03315-20211119",
+    "034704-01078-20250709",
+    "042750-00157-20250303",
+    "000264-00840-20191007",
+    "019713-00568-20210521",
+    "000279-03329-20211119",
+    "011220-00039-20221202",
+    "000100-01442-20221214",
+    "062719-00370-20030313",
+    "070506-00346-20240228"
+  ],
+  "minFractionOfAStatements": 0.2,
+  "minLabels": 4,
+  "note": "Attributes signal and firstaid_table are parser-derived and unverified; used only to spread the sample.",
+  "pages": {
+    "000100-01295-20250703": 61,
+    "000100-01442-20221214": 38,
+    "000100-01615-20220401": 18,
+    "000264-00840-20191007": 34,
+    "000279-03315-20211119": 41,
+    "000279-03329-20211119": 44,
+    "000279-03380-20260629": 33,
+    "005481-00577-20170801": 8,
+    "005785-00022-20260817": 43,
+    "011220-00039-20221202": 48,
+    "019713-00568-20210521": 15,
+    "034704-01078-20250709": 29,
+    "042750-00101-20050630": 37,
+    "042750-00157-20250303": 12,
+    "062719-00370-20030313": 18,
+    "070506-00346-20240228": 29,
+    "081927-00064-20171019": 18,
+    "087290-00035-20220824": 49,
+    "089167-00098-20210802": 21,
+    "089432-00001-20250821": 50
+  },
+  "rounds": [
+    {
+      "newlyCovered": [
+        "firstaid_table:yes",
+        "hard_case:yes",
+        "signal:WARNING",
+        "size:LONG"
+      ],
+      "pick": "000100-01295-20250703"
+    },
+    {
+      "newlyCovered": [
+        "signal:CAUTION_OR_NONE",
+        "size:MEDIUM"
+      ],
+      "pick": "042750-00101-20050630"
+    },
+    {
+      "newlyCovered": [
+        "firstaid_table:no",
+        "size:SHORT"
+      ],
+      "pick": "000100-01615-20220401"
+    },
+    {
+      "newlyCovered": [
+        "signal:DANGER"
+      ],
+      "pick": "089432-00001-20250821"
+    }
+  ],
+  "seed": 20261126,
+  "selected": [
+    "000100-01295-20250703",
+    "042750-00101-20050630",
+    "000100-01615-20220401",
+    "089432-00001-20250821"
+  ],
+  "universe": [
+    "firstaid_table:no",
+    "firstaid_table:yes",
+    "hard_case:yes",
+    "signal:CAUTION_OR_NONE",
+    "signal:DANGER",
+    "signal:WARNING",
+    "size:LONG",
+    "size:MEDIUM",
+    "size:SHORT"
+  ]
+}

@@ -1,0 +1,55 @@
+# Etiqueta Viva
+# .kiro/ (specs, steering, hooks, agents) is the Kiro project configuration. It must stay tracked: never add it here.
+# Evidence and data folders (benchmark/, data/, reports/, docs/kiro-evidence/, app/public/data/) are source records and stay tracked.
+
+# --- Secrets and local credentials (never commit) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+
+# --- Review service runtime data (SQLite databases live in the operator's --data-dir) ---
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# --- Node / Vite build output ---
+node_modules/
+app/dist/
+app/public/.data-staged/
+app/public/.data-previous/
+coverage/
+test-results/
+playwright-report/
+
+# --- Python caches and local environments ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+*.egg-info/
+.venv/
+venv/
+
+# --- Kiro hook runtime state (hook-runs.log and payloads/ next to it are evidence and stay tracked) ---
+docs/kiro-evidence/.stop-block-counter
+
+# --- Local temporary files ---
+err.txt
+*.tmp
+*.bak
+~$*
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+desktop.ini

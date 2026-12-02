@@ -1,0 +1,75 @@
+{
+ "candidate": "Agricultural bilingual candidate (crop use)",
+ "productName": "WILLOWOOD PARAQUAT CONCENTRATE",
+ "eparegNo": "87290-35",
+ "registrant": "GENERIC CROP SCIENCE, LCC (as recorded in PPLS)",
+ "altBrandNames": [
+  "Farmers First TM Paraquat 3 SL",
+  "FBN Paraquat 3 SL",
+  "WILLOWOOD PARAQUAT 3SL"
+ ],
+ "restrictedUse": true,
+ "signalWord": "DANGER",
+ "productStatus": "Active (PPLS record captured 2026-11-26)",
+ "useSiteCount": 257,
+ "useSiteExamples": [
+  "MUNG BEANS (FOLIAR TREATMENT)",
+  "PEAS (FOLIAR TREATMENT)",
+  "BLUEBERRIES (SOIL TREATMENT)",
+  "GREENS (BRASSICA SPP.) (SOIL TREATMENT)",
+  "RHUBARB (DORMANT APPLICATION)"
+ ],
+ "labelAcceptedDate": "2022-08-24",
+ "latestPdfInRecordedPpls": "087290-00035-20220824.pdf",
+ "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/087290-00035-20220824.pdf",
+ "localSource": "benchmark/g1/corpus/pdfs/087290-00035-20220824.pdf (frozen G1 corpus copy; read only)",
+ "frozenCorpusSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+ "spanishLocation": "Bilingual side-by-side panels on pages 41-49 (cap sticker, package safety sticker, counter card, first aid). Pages 3-4 carry the English precautionary statements and PPE.",
+ "provenanceStatement": "Spanish text present in an EPA-hosted PPLS label document. This packet does not establish that EPA separately reviewed or approved the Spanish wording.",
+ "openQuestions": [
+  "Is 2022-08-24 still the current label? PPLS API was unreachable on 2026-11-27 (connection reset / empty response), so this relies on the 2026-11-26 record.",
+  "Did EPA prescribe the Spanish sticker and counter-card wording (paraquat mitigation)? INSUFFICIENT EVIDENCE in this packet."
+ ],
+ "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+ "labelFileId": "087290-00035-20220824",
+ "bytes": 995406,
+ "sha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+ "pagesReviewed": [
+  3,
+  4,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49
+ ],
+ "columnSplitPages": [
+  3,
+  4,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49
+ ],
+ "extraction": "pdfplumber extract_words; lines grouped by y; paragraphs split on >6pt gaps; column split at page mid-x where listed; language guessed from function words",
+ "pageCount": 49,
+ "paragraphCounts": {
+  "UNDETERMINED": 78,
+  "en": 46,
+  "es": 26
+ },
+ "paragraphsWithUnmappedGlyphs": 19,
+ "headingCandidates": {
+  "en": 15,
+  "es": 8
+ }
+}

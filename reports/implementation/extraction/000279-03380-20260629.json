@@ -1,0 +1,60 @@
+{
+  "complete": false,
+  "counts": {
+    "AMBIGUOUS_LAYOUT": 0,
+    "EXTRACTED": 0,
+    "NON_SAFETY": 2,
+    "OCR_REQUIRED": 31,
+    "SUSPECTED_INCOMPLETE": 0,
+    "UNRESOLVED": 0
+  },
+  "labelFileId": "000279-03380-20260629",
+  "matchableStatements": 0,
+  "pageKinds": {
+    "GLYPH_IDS": 31,
+    "NO_TEXT": 0,
+    "TEXT": 2
+  },
+  "pages": 33,
+  "reasonCounts": {
+    "EPA acceptance correspondence, not label text": 1,
+    "no OCR engine is installed": 31,
+    "page text is raw glyph ids, not readable characters": 31,
+    "running header, footer or page number": 1
+  },
+  "sha256": "18a1926ad15d8c339ce0012a61a7a35d51218b3423c09ecd1b80ba0da17b9166",
+  "signalWord": null,
+  "unreadablePages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "Desktop Chromium with a 360x800 viewport against `npm run preview`; not a device test.",
+  "baseUrl": "http://127.0.0.1:4173/",
+  "checks": [
+    {
+      "check": "D-03 exactly one text input on the home screen",
+      "pass": true
+    },
+    {
+      "check": "D-03 the second 'manual-reg' field is gone",
+      "pass": true
+    },
+    {
+      "check": "D-02 <html lang> is es at start",
+      "pass": true
+    },
+    {
+      "check": "D-16 brand link and language button are at least 44 px tall",
+      "pass": true,
+      "detail": {
+        ".brand": [
+          119,
+          44
+        ],
+        "button.lang": [
+          81,
+          45
+        ]
+      }
+    },
+    {
+      "check": "D-02 <html lang> is en after switching to English",
+      "pass": true
+    },
+    {
+      "check": "D-14 English is remembered after a reload",
+      "pass": true
+    },
+    {
+      "check": "D-11 'FBN' returns the Paraquat product as a BRAND hit",
+      "pass": true,
+      "detail": "WILLOWOOD PARAQUAT CONCENTRATE EPA 87290-35\nGENERIC CROP SCIENCE, LCC (as recorded in PPLS)\n\n«FBN Paraquat 3 SL» · Nombre de marca de WILLOWOOD PARAQUAT CONCENTRATE (EPA 87290-35)"
+    },
+    {
+      "check": "D-11 the search selects and opens nothing",
+      "pass": true
+    },
+    {
+      "check": "D-04 the confirm button is within two viewport heights",
+      "pass": true,
+      "detail": {
+        "buttonTop": 1534,
+        "viewport": 800,
+        "pageHeight": 1859,
+        "backHeight": 44,
+        "facts": [
+          [
+            "Estado del producto",
+            533
+          ],
+          [
+            "Palabra de advertencia",
+            591
+          ],
+          [
+            "Plaguicida de uso restringido",
+            649
+          ],
+          [
+            "Decisión EPA",
+            707
+          ],
+          [
+            "Otros nombres de marca registrados",
+            738
+          ]
+        ],
+        "sourcesOpen": false,
+        "sourcesTop": 1606
+      }
+    },
+    {
+      "check": "D-04 source documents are collapsed and below the button",
+      "pass": true
+    },
+    {
+      "check": "D-04 restricted-use and signal-word facts stay above the button",
+      "pass": true,
+      "detail": {
+        "restricted": 649,
+        "signal": 591
+      }
+    },
+    {
+      "check": "D-16 the back link is at least 44 px tall",
+      "pass": true,
+      "detail": 44
+    },
+    {
+      "check": "D-05 the pending-review banner shows the count from the package data (35)",
+      "pass": true,
+      "detail": "Asociaciones de texto pendientes de revisión humana independiente: 35. No se muestran como contenido aprobado."
+    },
+    {
+      "check": "D-04 the source documents open on demand",
+      "pass": true
+    },
+    {
+      "check": "D-12 a progress line was shown while downloading",
+      "pass": true,
+      "detail": [
+        "Descargando · Datos del producto",
+        "Descargando · Documento fuente 72%",
+        "Descargando · Documento fuente 97%"
+      ]
+    },
+    {
+      "check": "D-12 no internal phase name in any progress line",
+      "pass": true,
+      "detail": [
+        "Descargando · Datos del producto",
+        "Descargando · Documento fuente 72%",
+        "Descargando · Documento fuente 97%"
+      ]
+    },
+    {
+      "check": "D-12 an overall file counter is shown and only grows",
+      "pass": true,
+      "detail": {
+        "first": [
+          "Descargando · Imágenes de la etiqueta · Archivo 3 de 37"
+        ],
+        "last": [
+          "Descargando · Imágenes de la etiqueta · Archivo 37 de 37"
+        ]
+      }
+    },
+    {
+      "check": "D-01 no English reading line shows the raw (cid:120) token",
+      "pass": true
+    },
+    {
+      "check": "D-01 a reading line shows the bullet where the glyph was",
+      "pass": true,
+      "detail": [
+        "Etiqueta (inglés): • TO PREVENT SEVERE INJURY OR DEATH, FOLLOW ALL LABEL RQUIREMENTS."
+      ]
+    },
+    {
+      "check": "D-01 the unmodified extracted text, with the raw token, stays available in the statement's source panel",
+      "pass": true,
+      "detail": 15
+    },
+    {
+      "check": "D-01 no unverified-glyph flag appears (this package contains only the verified id)",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "D-12 no all-caps status token in the reader's visible text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "D-06 no frame-ancestors console message from the meta CSP",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "no console errors in the whole run",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "browser": "Chromium 158.0.8127.88",
+  "status": "PASS",
+  "failedChecks": []
+}

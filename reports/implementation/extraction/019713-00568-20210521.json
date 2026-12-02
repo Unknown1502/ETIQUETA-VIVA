@@ -1,0 +1,31 @@
+{
+  "complete": true,
+  "counts": {
+    "AMBIGUOUS_LAYOUT": 6,
+    "EXTRACTED": 85,
+    "NON_SAFETY": 15,
+    "OCR_REQUIRED": 0,
+    "SUSPECTED_INCOMPLETE": 3,
+    "UNRESOLVED": 14
+  },
+  "labelFileId": "019713-00568-20210521",
+  "matchableStatements": 69,
+  "pageKinds": {
+    "GLYPH_IDS": 0,
+    "NO_TEXT": 0,
+    "TEXT": 15
+  },
+  "pages": 15,
+  "reasonCounts": {
+    "EPA acceptance correspondence, not label text": 1,
+    "ends with a connecting punctuation mark": 1,
+    "paragraph boundary was inferred from layout, not punctuation": 6,
+    "running header, footer or page number": 14,
+    "section AG_USE is outside the EPA Guide scope": 13,
+    "section DIRECTIONS is outside the EPA Guide scope": 1,
+    "unbalanced brackets or quotation marks": 2
+  },
+  "sha256": "4e4b81fe49d2fbaa87a3697b82d8ec8d112b31b4938bb66a7c92cf6d98c20d8a",
+  "signalWord": "WARNING",
+  "unreadablePages": []
+}

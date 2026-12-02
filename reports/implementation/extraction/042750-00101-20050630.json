@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "counts": {
+    "AMBIGUOUS_LAYOUT": 0,
+    "EXTRACTED": 55,
+    "NON_SAFETY": 19,
+    "OCR_REQUIRED": 0,
+    "SUSPECTED_INCOMPLETE": 6,
+    "UNRESOLVED": 355
+  },
+  "labelFileId": "042750-00101-20050630",
+  "matchableStatements": 47,
+  "pageKinds": {
+    "GLYPH_IDS": 0,
+    "NO_TEXT": 0,
+    "TEXT": 37
+  },
+  "pages": 37,
+  "reasonCounts": {
+    "a single word is not a complete statement": 3,
+    "ends with a connecting punctuation mark": 1,
+    "ends with the connecting word 'OF'": 1,
+    "running header, footer or page number": 19,
+    "section AG_USE is outside the EPA Guide scope": 355,
+    "unbalanced brackets or quotation marks": 3
+  },
+  "sha256": "a08cebadb4b8c3ad8b822dc6231b6fc00192d2bae151ff365f899396f2372db3",
+  "signalWord": null,
+  "unreadablePages": []
+}

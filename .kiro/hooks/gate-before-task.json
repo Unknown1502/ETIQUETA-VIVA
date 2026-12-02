@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "g1-gate-before-task",
+      "description": "Before a spec task starts, block Phase 1-6 tasks unless benchmark/g1/results/g1-results.json has decision PASS. If the PreTaskExec payload has no recognisable task number, the hook does not enforce and says so (payload format is undocumented).",
+      "trigger": "PreTaskExec",
+      "action": { "type": "command", "command": "python scripts/kiro_hook.py gate" },
+      "timeout": 30,
+      "enabled": true
+    }
+  ]
+}

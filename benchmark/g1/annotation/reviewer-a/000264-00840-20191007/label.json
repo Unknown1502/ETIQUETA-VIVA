@@ -1,0 +1,15 @@
+{
+  "frozenCorpusSha256": "86adb2a5c7203226217d7a1f4064663a73dce6366329c1d019fcf51e6dc3c623",
+  "labelFileId": "000264-00840-20191007",
+  "labelRegNo": "264-840",
+  "labelVersion": "2019-10-07",
+  "pages": 34,
+  "pdf": "../../../corpus/pdfs/000264-00840-20191007.pdf",
+  "pdfSha256": "24ebcbeb35e6b4cdf7e246ebedd2b436d593d735c011829423bda90dd24074c2",
+  "productId": "264-840",
+  "queryRegNo": "264-840",
+  "reviewer": "reviewer-a",
+  "role": "annotator-A",
+  "schemaVersion": "1.0.0",
+  "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000264-00840-20191007.pdf"
+}

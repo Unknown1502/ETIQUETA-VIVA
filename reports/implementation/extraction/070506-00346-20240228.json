@@ -1,0 +1,35 @@
+{
+  "complete": true,
+  "counts": {
+    "AMBIGUOUS_LAYOUT": 37,
+    "EXTRACTED": 73,
+    "NON_SAFETY": 144,
+    "OCR_REQUIRED": 0,
+    "SUSPECTED_INCOMPLETE": 10,
+    "UNRESOLVED": 45
+  },
+  "labelFileId": "070506-00346-20240228",
+  "matchableStatements": 59,
+  "pageKinds": {
+    "GLYPH_IDS": 0,
+    "NO_TEXT": 0,
+    "TEXT": 29
+  },
+  "pages": 29,
+  "reasonCounts": {
+    "EPA acceptance correspondence, not label text": 1,
+    "ends with a connecting punctuation mark": 1,
+    "paragraph boundary was inferred from layout, not punctuation": 37,
+    "running header, footer or page number": 143,
+    "section AG_USE is outside the EPA Guide scope": 44,
+    "section DIRECTIONS is outside the EPA Guide scope": 1,
+    "starts with a lowercase letter (likely continues a lost line)": 1,
+    "text continues across pages [28, 29]": 27,
+    "text continues across pages [3, 4]": 1,
+    "text continues across pages [4, 5]": 9,
+    "unresolved glyph id inside the text": 8
+  },
+  "sha256": "d2e320a969537182536c05ca8c9468189c3e4b9c7da7f64d9161e6a5959b8dcd",
+  "signalWord": "WARNING",
+  "unreadablePages": []
+}

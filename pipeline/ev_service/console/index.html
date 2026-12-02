@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etiqueta Viva - reviewer console</title>
+<link rel="stylesheet" href="/console/console.css">
+</head>
+<body>
+<header>
+  <h1>Etiqueta Viva <span class="sub">reviewer console (internal)</span></h1>
+  <div id="who" hidden><span id="whoName"></span> <button id="logout" type="button">Sign out</button></div>
+</header>
+<p class="banner">Internal tool. Spanish shown as a <b>candidate</b> is not published and is visible to reviewers only. Nothing here is machine translated.</p>
+<main>
+  <section id="loginView">
+    <h2>Sign in</h2>
+    <form id="loginForm" autocomplete="off">
+      <label>Username <input id="u" name="username" required maxlength="64"></label>
+      <label>Password <input id="p" name="password" type="password" required maxlength="256"></label>
+      <button type="submit">Sign in</button>
+      <p id="loginErr" class="err" role="alert"></p>
+    </form>
+  </section>
+  <section id="appView" hidden>
+    <nav id="tabs">
+      <button data-tab="dashboard" type="button">Dashboard</button>
+      <button data-tab="statements" type="button">Statements</button>
+      <button data-tab="queue" type="button">Approval queue</button>
+      <button data-tab="official" type="button">Label-source pairings</button>
+      <button data-tab="sourcepacket" type="button">Accepted source packet</button>
+      <button data-tab="guide" type="button">Guide verification</button>
+      <button data-tab="packages" type="button">Packages</button>
+      <button data-tab="audit" type="button">Audit</button>
+    </nav>
+    <p id="msg" role="status"></p>
+    <div id="panel"></div>
+  </section>
+</main>
+<script src="/console/console.js"></script>
+</body>
+</html>

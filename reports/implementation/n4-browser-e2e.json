@@ -1,0 +1,416 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "Desktop Chromium E2E against `npm run preview` (app/dist). Offline is emulated by Chromium on this desktop; this is not GATE-002 device evidence.",
+  "baseUrl": "http://127.0.0.1:4173/",
+  "scenarios": {
+    "A": {
+      "checks": [
+        {
+          "check": "brand verified ACTIVE in the preserved PPLS record",
+          "pass": true,
+          "detail": {
+            "record": "benchmark/g1/corpus/ppls/87290-35.json",
+            "field": "altbrandnames"
+          }
+        },
+        {
+          "check": "one BRAND result naming the brand and resolving 87290-35",
+          "pass": true,
+          "detail": "WILLOWOOD PARAQUAT CONCENTRATE EPA 87290-35\nGENERIC CROP SCIENCE, LCC (as recorded in PPLS)\n\n«FBN Paraquat 3 SL» · Nombre de marca de WILLOWOOD PARAQUAT CONCENTRATE (EPA 87290-35)"
+        },
+        {
+          "check": "nothing opened or downloaded by the search",
+          "pass": true
+        },
+        {
+          "check": "two unticked confirmations (name, registration number)",
+          "pass": true
+        },
+        {
+          "check": "confirming without the ticks is refused",
+          "pass": true
+        },
+        {
+          "check": "no package or PDF requested before explicit confirmation",
+          "pass": true
+        },
+        {
+          "check": "download starts only after confirmation",
+          "pass": true
+        }
+      ],
+      "status": "PASS"
+    },
+    "B": {
+      "checks": [
+        {
+          "check": "First Aid section present",
+          "pass": true
+        },
+        {
+          "check": "English crop rendered from a verified local blob",
+          "pass": true,
+          "detail": {
+            "statement": "087290-00035-20220824-p48-T1-R05",
+            "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p48-T1-R05.png",
+            "sha256": "651e4bfeaacbe78fd49292eaafeb6870ef4ede0312b4357c7c843c102c90cbf3"
+          }
+        },
+        {
+          "check": "crop names its source document, page and container hash",
+          "pass": true,
+          "detail": {
+            "documentId": "087290-00035-20220824-supplement-2018-08-31",
+            "page": 48
+          }
+        },
+        {
+          "check": "no bilingual full page and no region overlay",
+          "pass": true
+        },
+        {
+          "check": "derived extract identified and disclosed",
+          "pass": true,
+          "detail": "Etiqueta principal — extracto derivado, páginas 1–40 del PDF fuente. No es un archivo publicado por la EPA de forma independiente.\n\nDocumento fuente: MAIN LABEL FILE · 2022-08-24 · 087290-00035-20220824-main-2022-08-24\n\nArchivo del extracto SHA-256 b9cd360ca20cb5c4417264f2be7dd2ab44f215c277f6f3340917a99d745d012f\n\ntomado del PDF fuente SHA-256 63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6"
+        },
+        {
+          "check": "the document action opens exactly the derived extract",
+          "pass": true,
+          "detail": {
+            "url": "blob:",
+            "count": 1,
+            "sha256": "b9cd360ca20cb5c4417264f2be7dd2ab44f215c277f6f3340917a99d745d012f",
+            "bytes": 724611,
+            "head": "%PDF-"
+          }
+        },
+        {
+          "check": "no link to the composite or the EPA URL serving it",
+          "pass": true
+        },
+        {
+          "check": "composite, 2018 supplement, Spanish crops and bilingual pages are not served",
+          "pass": true,
+          "detail": [
+            {
+              "path": "data/labels/087290-00035-20220824.pdf",
+              "status": 200,
+              "contentType": "text/html",
+              "bytes": 893,
+              "sha256": "887ecf11ff50d1643376592ed5ead41797ec576e6f05153476c8019897508723",
+              "isPdf": false,
+              "isPng": false
+            },
+            {
+              "path": "data/labels/087290-00035-20181114.pdf",
+              "status": 200,
+              "contentType": "text/html",
+              "bytes": 893,
+              "sha256": "887ecf11ff50d1643376592ed5ead41797ec576e6f05153476c8019897508723",
+              "isPdf": false,
+              "isPng": false
+            },
+            {
+              "path": "data/evidence/087290-00035-20220824/crops/es/087290-00035-20220824-p48-T1-R05.png",
+              "status": 200,
+              "contentType": "text/html",
+              "bytes": 893,
+              "sha256": "887ecf11ff50d1643376592ed5ead41797ec576e6f05153476c8019897508723",
+              "isPdf": false,
+              "isPng": false
+            },
+            {
+              "path": "data/evidence/087290-00035-20220824/pages/page-41.png",
+              "status": 200,
+              "contentType": "text/html",
+              "bytes": 893,
+              "sha256": "887ecf11ff50d1643376592ed5ead41797ec576e6f05153476c8019897508723",
+              "isPdf": false,
+              "isPng": false
+            }
+          ]
+        },
+        {
+          "check": "app/dist contains no composite PDF, Spanish crop or page image",
+          "pass": true,
+          "detail": []
+        }
+      ],
+      "status": "PASS"
+    },
+    "C": {
+      "checks": [
+        {
+          "check": "35 statements, all PENDING_REVIEW",
+          "pass": true
+        },
+        {
+          "check": "English source shown for every statement (only the verified bullet glyph is mapped)",
+          "pass": true
+        },
+        {
+          "check": "exact I8 notice on every statement",
+          "pass": true,
+          "detail": "Sin traducción oficial disponible en esta guía."
+        },
+        {
+          "check": "reason chip is a separate element",
+          "pass": true
+        },
+        {
+          "check": "no Spanish rendering element",
+          "pass": true
+        },
+        {
+          "check": "no pending candidate Spanish anywhere on the page",
+          "pass": true,
+          "detail": {
+            "candidatesCompared": 35
+          }
+        },
+        {
+          "check": "no Spanish crop or bilingual page image ever requested",
+          "pass": true
+        }
+      ],
+      "status": "PASS"
+    },
+    "D": {
+      "checks": [
+        {
+          "check": "an altered extract is rejected before storage and nothing is stored",
+          "pass": true,
+          "detail": {
+            "message": "El archivo no pasó la verificación. No se guardó."
+          }
+        },
+        {
+          "check": "one package stored",
+          "pass": true
+        },
+        {
+          "check": "stored document is the derived extract, hash re-verified",
+          "pass": true,
+          "detail": [
+            {
+              "key": "87290-35/087290-00035-20220824",
+              "recorded": "b9cd360ca20cb5c4417264f2be7dd2ab44f215c277f6f3340917a99d745d012f",
+              "actual": "b9cd360ca20cb5c4417264f2be7dd2ab44f215c277f6f3340917a99d745d012f",
+              "bytes": 724611,
+              "head": "%PDF-"
+            }
+          ]
+        },
+        {
+          "check": "composite absent from IndexedDB",
+          "pass": true
+        },
+        {
+          "check": "35 English crops stored, each hash re-verified; no Spanish crop or page image",
+          "pass": true,
+          "detail": {
+            "count": 35
+          }
+        },
+        {
+          "check": "service worker active before going offline",
+          "pass": true
+        },
+        {
+          "check": "offline reload: catalog search, product and reader available",
+          "pass": true
+        },
+        {
+          "check": "offline: English crop renders from IndexedDB",
+          "pass": true,
+          "detail": {
+            "src": "blob:",
+            "sha256": "651e4bfeaacbe78fd49292eaafeb6870ef4ede0312b4357c7c843c102c90cbf3",
+            "rendered": true
+          }
+        },
+        {
+          "check": "offline: derived extract opens from IndexedDB",
+          "pass": true,
+          "detail": {
+            "url": "blob:",
+            "count": 1,
+            "sha256": "b9cd360ca20cb5c4417264f2be7dd2ab44f215c277f6f3340917a99d745d012f",
+            "bytes": 724611,
+            "head": "%PDF-"
+          }
+        },
+        {
+          "check": "offline: composite and Spanish crops still absent",
+          "pass": true
+        },
+        {
+          "check": "offline: no data request reached the network",
+          "pass": true,
+          "detail": [
+            "http://127.0.0.1:4173/",
+            "http://127.0.0.1:4173/assets/index-n6L1tpVY.css",
+            "http://127.0.0.1:4173/assets/index-Dp0tYItQ.js",
+            "http://127.0.0.1:4173/assets/icon-DXPCgOBl.svg",
+            "http://127.0.0.1:4173/data/index.json",
+            "http://127.0.0.1:4173/assets/icon-DXPCgOBl.svg",
+            "http://127.0.0.1:4173/assets/icon-DXPCgOBl.svg"
+          ]
+        }
+      ],
+      "status": "PASS"
+    },
+    "E": {
+      "checks": [
+        {
+          "check": "352-384 resolves to one TRANSFER result (not an alias)",
+          "pass": true,
+          "detail": "Lannate® LV INSECTICIDE EPA 61842-55\nTESSENDERLO KERLEY, INC.\n\n352-384 → 61842-55 · Transferencia de registro"
+        },
+        {
+          "check": "nothing selected by the search",
+          "pass": true
+        },
+        {
+          "check": "route keeps the number the user typed",
+          "pass": true
+        },
+        {
+          "check": "transfer, source-provided date and previous company shown",
+          "pass": true,
+          "detail": "Fecha de la transferencia (según EPA PPLS): 12 de enero de 2023 · 2023-01-12"
+        },
+        {
+          "check": "three unticked acknowledgements",
+          "pass": true
+        },
+        {
+          "check": "two of three acknowledgements is refused",
+          "pass": true
+        },
+        {
+          "check": "English view shows 12 January 2023",
+          "pass": true,
+          "detail": "Transfer date (as given in EPA PPLS): 12 January 2023 · 2023-01-12"
+        },
+        {
+          "check": "all three acknowledgements open the Lannate label",
+          "pass": true
+        },
+        {
+          "check": "Lannate keeps its OCR limit",
+          "pass": true
+        }
+      ],
+      "status": "PASS"
+    },
+    "F": {
+      "checks": [
+        {
+          "check": "offline first visit says the catalog is not on the device yet",
+          "pass": true
+        },
+        {
+          "check": "search is disabled, not answered with 'not found'",
+          "pass": true
+        },
+        {
+          "check": "pressing Enter does not report the product as missing",
+          "pass": true
+        },
+        {
+          "check": "a product link without a catalog also shows the catalog notice",
+          "pass": true
+        },
+        {
+          "check": "no catalog, package or document stored",
+          "pass": true
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  "screenshots": [
+    {
+      "path": "docs/submission/screens/n4-a-search-fbn-paraquat-3-sl.png",
+      "scenario": "A",
+      "bytes": 39745,
+      "sha256": "8c805a072a9f90fe342099959c2b932b58d606e87c90bdb5eefffdbba1c9e929"
+    },
+    {
+      "path": "docs/submission/screens/n4-a-confirm-paraquat.png",
+      "scenario": "A",
+      "bytes": 85244,
+      "sha256": "bffb255901637df99e1773df44d04b4c39ea8da47734390566625b5b61ce9157"
+    },
+    {
+      "path": "docs/submission/screens/n4-b-first-aid-english-crop.png",
+      "scenario": "B",
+      "bytes": 49893,
+      "sha256": "4ab2c78867092141eecdc7e8ab9562c4b3deae8408d589e9046a960f335a9ebc"
+    },
+    {
+      "path": "docs/submission/screens/n4-b-derived-extract-disclosure.png",
+      "scenario": "B",
+      "bytes": 48574,
+      "sha256": "6ea087927b8eee1c203a26d883d7faf66df0b2cae528746fbeef9ffc9130034a"
+    },
+    {
+      "path": "docs/submission/screens/n4-c-english-notice-reason-chip.png",
+      "scenario": "C",
+      "bytes": 50267,
+      "sha256": "b1f54161551897055e1b22b5a7e398337e5276717024834b31941dd32fd4c405"
+    },
+    {
+      "path": "docs/submission/screens/n4-d-offline-reader-crop.png",
+      "scenario": "D",
+      "bytes": 47224,
+      "sha256": "5d2031d1a6d034045d2413d036e94c77e986f01da78f5296c99dc60127d8fcfa"
+    },
+    {
+      "path": "docs/submission/screens/n4-e-transfer-352-384-es.png",
+      "scenario": "E",
+      "bytes": 43211,
+      "sha256": "a9920d9f242474a72c3d905d6709affa72816bfc5b66d123e2c91669b7a6deb0"
+    },
+    {
+      "path": "docs/submission/screens/n4-e-transfer-352-384-en.png",
+      "scenario": "E",
+      "bytes": 43054,
+      "sha256": "a624d9adad1f82a5398861d214abd137242e95b4d724d598240e42125c6ff99a"
+    },
+    {
+      "path": "docs/submission/screens/n4-f-first-offline-no-catalog.png",
+      "scenario": "F",
+      "bytes": 36302,
+      "sha256": "05bc5c1f7ed8230798cfad84356fe44497b33b9fb6e3303c02b3f047a423de1d"
+    }
+  ],
+  "epaBlocked": [],
+  "consoleErrors": {
+    "main": [
+      "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    ],
+    "tamper": [],
+    "first-offline": [
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED"
+    ]
+  },
+  "status": "PASS",
+  "preview": {
+    "command": "npm run preview -- --port 4173 --strictPort",
+    "index": 200
+  },
+  "browser": "Chromium 158.0.8127.88",
+  "scenarioStatus": {
+    "A": "PASS",
+    "B": "PASS",
+    "C": "PASS",
+    "D": "PASS",
+    "E": "PASS",
+    "F": "PASS"
+  },
+  "checks": 48,
+  "failedChecks": []
+}

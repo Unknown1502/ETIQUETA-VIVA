@@ -1,0 +1,10273 @@
+{
+  "labelFileId": "019713-00568-20210521",
+  "labelSha256": "4e4b81fe49d2fbaa87a3697b82d8ec8d112b31b4938bb66a7c92cf6d98c20d8a",
+  "pageClasses": {
+    "1": "LETTER",
+    "10": "LABEL",
+    "11": "OTHER",
+    "12": "OTHER",
+    "13": "OTHER",
+    "14": "OTHER",
+    "15": "LABEL",
+    "2": "OTHER",
+    "3": "LABEL",
+    "4": "LABEL",
+    "5": "LABEL",
+    "6": "LABEL",
+    "7": "LABEL",
+    "8": "OTHER",
+    "9": "OTHER"
+  },
+  "pages": 15,
+  "sectionInstances": [
+    {
+      "instance": 1,
+      "page": 3,
+      "sectionId": "RUP"
+    },
+    {
+      "instance": 2,
+      "page": 3,
+      "sectionId": "KOOROC"
+    },
+    {
+      "instance": 3,
+      "page": 3,
+      "sectionId": "SIGNAL"
+    },
+    {
+      "instance": 4,
+      "page": 3,
+      "sectionId": "FIRST_AID"
+    },
+    {
+      "instance": 5,
+      "page": 4,
+      "sectionId": "PRECAUTIONARY"
+    },
+    {
+      "instance": 6,
+      "page": 4,
+      "sectionId": "PRECAUTIONARY"
+    },
+    {
+      "instance": 7,
+      "page": 4,
+      "sectionId": "PPE"
+    },
+    {
+      "instance": 8,
+      "page": 4,
+      "sectionId": "PPE"
+    },
+    {
+      "instance": 9,
+      "page": 4,
+      "sectionId": "ENV"
+    },
+    {
+      "instance": 10,
+      "page": 4,
+      "sectionId": "STOP"
+    },
+    {
+      "instance": 11,
+      "page": 4,
+      "sectionId": "DIRECTIONS"
+    },
+    {
+      "instance": 12,
+      "page": 4,
+      "sectionId": "RUP"
+    },
+    {
+      "instance": 13,
+      "page": 4,
+      "sectionId": "AG_USE"
+    },
+    {
+      "instance": 14,
+      "page": 5,
+      "sectionId": "STOP"
+    },
+    {
+      "instance": 15,
+      "page": 6,
+      "sectionId": "STOP"
+    },
+    {
+      "instance": 16,
+      "page": 6,
+      "sectionId": "STOP"
+    },
+    {
+      "instance": 17,
+      "page": 6,
+      "sectionId": "STOP"
+    },
+    {
+      "instance": 18,
+      "page": 7,
+      "sectionId": "STOP"
+    },
+    {
+      "instance": 19,
+      "page": 10,
+      "sectionId": "STOP"
+    },
+    {
+      "instance": 20,
+      "page": 15,
+      "sectionId": "STORAGE"
+    },
+    {
+      "instance": 21,
+      "page": 15,
+      "sectionId": "STORAGE"
+    },
+    {
+      "instance": 22,
+      "page": 15,
+      "sectionId": "STOP"
+    }
+  ],
+  "signalWordOnLabel": "WARNING",
+  "statements": [
+    {
+      "bbox": [
+        176.9,
+        23.7,
+        434.0,
+        41.7
+      ],
+      "block_id": 1,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            176.9,
+            23.7,
+            434.0,
+            41.7
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 3,
+      "raw_text": "RESTRICTED USE PESTICIDE",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "RUP",
+      "section_instance": 1,
+      "statement_id": "019713-00568-20210521:p3:s1"
+    },
+    {
+      "bbox": [
+        199.6,
+        382.5,
+        412.3,
+        394.5
+      ],
+      "block_id": 2,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            199.6,
+            382.5,
+            412.3,
+            394.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 3,
+      "raw_text": "KEEP OUT OF REACH OF CHILDREN",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "KOOROC",
+      "section_instance": 2,
+      "statement_id": "019713-00568-20210521:p3:s2"
+    },
+    {
+      "bbox": [
+        235.2,
+        396.8,
+        376.5,
+        412.8
+      ],
+      "block_id": 3,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            235.2,
+            396.8,
+            376.5,
+            412.8
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 3,
+      "raw_text": "WARNING / AVISO",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "SIGNAL",
+      "section_instance": 3,
+      "statement_id": "019713-00568-20210521:p3:s3"
+    },
+    {
+      "bbox": [
+        282.2,
+        489.8,
+        331.0,
+        499.7
+      ],
+      "block_id": 4,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            282.2,
+            489.8,
+            331.0,
+            499.7
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 3,
+      "raw_text": "FIRST AID",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s4"
+    },
+    {
+      "bbox": [
+        58.3,
+        504.1,
+        102.1,
+        512.2
+      ],
+      "block_id": 5,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            504.1,
+            102.1,
+            512.2
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 3,
+      "raw_text": "IF IN EYES:",
+      "role": "HEADER",
+      "route": "EYES",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s5"
+    },
+    {
+      "bbox": [
+        58.3,
+        513.1,
+        364.4,
+        539.4
+      ],
+      "block_id": 6,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            513.1,
+            325.6,
+            521.2
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            522.3,
+            364.4,
+            530.3
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            531.4,
+            268.8,
+            539.4
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s5",
+      "ops": [],
+      "page": 3,
+      "raw_text": "•Hold eye open and rinse slowly and gently with water for 15 to 20minutes.",
+      "role": "STATEMENT",
+      "route": "EYES",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s6"
+    },
+    {
+      "bbox": [
+        58.3,
+        513.1,
+        364.4,
+        539.4
+      ],
+      "block_id": 6,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            513.1,
+            325.6,
+            521.2
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            522.3,
+            364.4,
+            530.3
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            531.4,
+            268.8,
+            539.4
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s5",
+      "ops": [],
+      "page": 3,
+      "raw_text": "•Remove contact lenses, if present, after the first 5 minutes, then continue rinsingeye.",
+      "role": "STATEMENT",
+      "route": "EYES",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s7"
+    },
+    {
+      "bbox": [
+        58.3,
+        513.1,
+        364.4,
+        539.4
+      ],
+      "block_id": 6,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            513.1,
+            325.6,
+            521.2
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            522.3,
+            364.4,
+            530.3
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            531.4,
+            268.8,
+            539.4
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s5",
+      "ops": [],
+      "page": 3,
+      "raw_text": "•Call a poison control center or doctor for treatment advice.",
+      "role": "STATEMENT",
+      "route": "EYES",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s8"
+    },
+    {
+      "bbox": [
+        58.3,
+        542.7,
+        162.0,
+        550.7
+      ],
+      "block_id": 7,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            542.7,
+            162.0,
+            550.7
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s5",
+      "ops": [],
+      "page": 3,
+      "raw_text": "IF ON SKIN OR CLOTHING:",
+      "role": "HEADER",
+      "route": "SKIN",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s9"
+    },
+    {
+      "bbox": [
+        58.3,
+        551.7,
+        290.0,
+        577.8
+      ],
+      "block_id": 8,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            551.7,
+            173.0,
+            559.7
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            560.7,
+            290.0,
+            568.7
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            569.8,
+            268.8,
+            577.8
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s9",
+      "ops": [],
+      "page": 3,
+      "raw_text": "•Take off contaminatedclothing.",
+      "role": "STATEMENT",
+      "route": "SKIN",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s10"
+    },
+    {
+      "bbox": [
+        58.3,
+        551.7,
+        290.0,
+        577.8
+      ],
+      "block_id": 8,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            551.7,
+            173.0,
+            559.7
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            560.7,
+            290.0,
+            568.7
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            569.8,
+            268.8,
+            577.8
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s9",
+      "ops": [],
+      "page": 3,
+      "raw_text": "•Rinse skin immediately with plenty of water for 15 to 20minutes.",
+      "role": "STATEMENT",
+      "route": "SKIN",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s11"
+    },
+    {
+      "bbox": [
+        58.3,
+        551.7,
+        290.0,
+        577.8
+      ],
+      "block_id": 8,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            551.7,
+            173.0,
+            559.7
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            560.7,
+            290.0,
+            568.7
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            569.8,
+            268.8,
+            577.8
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s9",
+      "ops": [],
+      "page": 3,
+      "raw_text": "•Call a poison control center or doctor for treatment advice.",
+      "role": "STATEMENT",
+      "route": "SKIN",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s12"
+    },
+    {
+      "bbox": [
+        58.3,
+        581.1,
+        123.8,
+        589.1
+      ],
+      "block_id": 9,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            581.1,
+            123.8,
+            589.1
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s9",
+      "ops": [],
+      "page": 3,
+      "raw_text": "IF SWALLOWED:",
+      "role": "HEADER",
+      "route": "SWALLOWED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s13"
+    },
+    {
+      "bbox": [
+        58.3,
+        590.1,
+        344.7,
+        625.2
+      ],
+      "block_id": 10,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            590.1,
+            313.3,
+            598.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            599.1,
+            243.4,
+            607.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            608.1,
+            344.7,
+            616.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            617.2,
+            266.1,
+            625.2
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s13",
+      "ops": [],
+      "page": 3,
+      "raw_text": "•Call a poison control center or doctor immediately for treatmentadvice.",
+      "role": "STATEMENT",
+      "route": "SWALLOWED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s14"
+    },
+    {
+      "bbox": [
+        58.3,
+        590.1,
+        344.7,
+        625.2
+      ],
+      "block_id": 10,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            590.1,
+            313.3,
+            598.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            599.1,
+            243.4,
+            607.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            608.1,
+            344.7,
+            616.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            617.2,
+            266.1,
+            625.2
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s13",
+      "ops": [],
+      "page": 3,
+      "raw_text": "•Have person sip a glass of water if able toswallow.",
+      "role": "STATEMENT",
+      "route": "SWALLOWED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s15"
+    },
+    {
+      "bbox": [
+        58.3,
+        590.1,
+        344.7,
+        625.2
+      ],
+      "block_id": 10,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            590.1,
+            313.3,
+            598.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            599.1,
+            243.4,
+            607.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            608.1,
+            344.7,
+            616.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            617.2,
+            266.1,
+            625.2
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s13",
+      "ops": [],
+      "page": 3,
+      "raw_text": "•Do not induce vomiting unless told to do so by a poison control center ordoctor.",
+      "role": "STATEMENT",
+      "route": "SWALLOWED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s16"
+    },
+    {
+      "bbox": [
+        58.3,
+        590.1,
+        344.7,
+        625.2
+      ],
+      "block_id": 10,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            590.1,
+            313.3,
+            598.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            599.1,
+            243.4,
+            607.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            608.1,
+            344.7,
+            616.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            617.2,
+            266.1,
+            625.2
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s13",
+      "ops": [],
+      "page": 3,
+      "raw_text": "•Do not give anything by mouth to an unconsciousperson.",
+      "role": "STATEMENT",
+      "route": "SWALLOWED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s17"
+    },
+    {
+      "bbox": [
+        58.3,
+        630.0,
+        106.0,
+        638.1
+      ],
+      "block_id": 11,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            630.0,
+            106.0,
+            638.1
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s13",
+      "ops": [],
+      "page": 3,
+      "raw_text": "IF INHALED:",
+      "role": "HEADER",
+      "route": "INHALED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s18"
+    },
+    {
+      "bbox": [
+        58.3,
+        639.0,
+        525.8,
+        696.9
+      ],
+      "block_id": 12,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            639.0,
+            150.9,
+            647.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            648.1,
+            489.2,
+            656.2
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            657.3,
+            294.1,
+            665.3
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            668.5,
+            525.8,
+            676.6
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            677.7,
+            327.8,
+            685.7
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            688.8,
+            125.5,
+            696.9
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s18",
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 3,
+      "raw_text": "•Move person to freshair.",
+      "role": "STATEMENT",
+      "route": "INHALED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s19"
+    },
+    {
+      "bbox": [
+        58.3,
+        639.0,
+        525.8,
+        696.9
+      ],
+      "block_id": 12,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            639.0,
+            150.9,
+            647.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            648.1,
+            489.2,
+            656.2
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            657.3,
+            294.1,
+            665.3
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            668.5,
+            525.8,
+            676.6
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            677.7,
+            327.8,
+            685.7
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            688.8,
+            125.5,
+            696.9
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s18",
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 3,
+      "raw_text": "•If person is not breathing, call 911or an ambulance, then give artificial respiration, preferably mouth-to-mouth, ifpossible.",
+      "role": "STATEMENT",
+      "route": "INHALED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s20"
+    },
+    {
+      "bbox": [
+        58.3,
+        639.0,
+        525.8,
+        696.9
+      ],
+      "block_id": 12,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            639.0,
+            150.9,
+            647.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            648.1,
+            489.2,
+            656.2
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            657.3,
+            294.1,
+            665.3
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            668.5,
+            525.8,
+            676.6
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            677.7,
+            327.8,
+            685.7
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            688.8,
+            125.5,
+            696.9
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s18",
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 3,
+      "raw_text": "•Call a poison control center or doctor for further treatment advice.",
+      "role": "STATEMENT",
+      "route": "INHALED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s21"
+    },
+    {
+      "bbox": [
+        58.3,
+        639.0,
+        525.8,
+        696.9
+      ],
+      "block_id": 12,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            639.0,
+            150.9,
+            647.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            648.1,
+            489.2,
+            656.2
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            657.3,
+            294.1,
+            665.3
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            668.5,
+            525.8,
+            676.6
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            677.7,
+            327.8,
+            685.7
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            688.8,
+            125.5,
+            696.9
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s18",
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 3,
+      "raw_text": "Have the product container or label with you when calling a poison control center or doctor, or going for treatment.",
+      "role": "STATEMENT",
+      "route": "INHALED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s22"
+    },
+    {
+      "bbox": [
+        58.3,
+        639.0,
+        525.8,
+        696.9
+      ],
+      "block_id": 12,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            639.0,
+            150.9,
+            647.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            648.1,
+            489.2,
+            656.2
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            657.3,
+            294.1,
+            665.3
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            668.5,
+            525.8,
+            676.6
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            677.7,
+            327.8,
+            685.7
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            688.8,
+            125.5,
+            696.9
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s18",
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 3,
+      "raw_text": "You may also call CHEMTREC at 800-424-9300 for emergency medical treatment information.",
+      "role": "STATEMENT",
+      "route": "INHALED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s23"
+    },
+    {
+      "bbox": [
+        58.3,
+        639.0,
+        525.8,
+        696.9
+      ],
+      "block_id": 12,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            639.0,
+            150.9,
+            647.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            648.1,
+            489.2,
+            656.2
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            657.3,
+            294.1,
+            665.3
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            668.5,
+            525.8,
+            676.6
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            677.7,
+            327.8,
+            685.7
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            688.8,
+            125.5,
+            696.9
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s18",
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 3,
+      "raw_text": "Note to Physician",
+      "role": "STATEMENT",
+      "route": "INHALED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s24"
+    },
+    {
+      "bbox": [
+        58.3,
+        697.9,
+        562.4,
+        749.2
+      ],
+      "block_id": 13,
+      "confidence": "MEDIUM",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            697.9,
+            555.2,
+            706.0
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            707.1,
+            555.3,
+            715.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            716.1,
+            555.3,
+            724.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            725.1,
+            204.2,
+            733.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            509.4,
+            741.1,
+            562.4,
+            749.2
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s18",
+      "ops": [
+        "hyphen-kept-join"
+      ],
+      "page": 3,
+      "raw_text": "Probable mucosal damage may contraindicate the use of gastric lavage.",
+      "role": "STATEMENT",
+      "route": "INHALED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s25"
+    },
+    {
+      "bbox": [
+        58.3,
+        697.9,
+        562.4,
+        749.2
+      ],
+      "block_id": 13,
+      "confidence": "MEDIUM",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            697.9,
+            555.2,
+            706.0
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            707.1,
+            555.3,
+            715.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            716.1,
+            555.3,
+            724.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            725.1,
+            204.2,
+            733.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            509.4,
+            741.1,
+            562.4,
+            749.2
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s18",
+      "ops": [
+        "hyphen-kept-join"
+      ],
+      "page": 3,
+      "raw_text": "This product contains EPTC, a thiocarbamate that inhibits cholinesterase.",
+      "role": "STATEMENT",
+      "route": "INHALED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s26"
+    },
+    {
+      "bbox": [
+        58.3,
+        697.9,
+        562.4,
+        749.2
+      ],
+      "block_id": 13,
+      "confidence": "MEDIUM",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            697.9,
+            555.2,
+            706.0
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            707.1,
+            555.3,
+            715.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            716.1,
+            555.3,
+            724.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            725.1,
+            204.2,
+            733.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            509.4,
+            741.1,
+            562.4,
+            749.2
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s18",
+      "ops": [
+        "hyphen-kept-join"
+      ],
+      "page": 3,
+      "raw_text": "If symptoms of cholinesterase inhibition are present, atropine by injection is antidotal.",
+      "role": "STATEMENT",
+      "route": "INHALED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s27"
+    },
+    {
+      "bbox": [
+        58.3,
+        697.9,
+        562.4,
+        749.2
+      ],
+      "block_id": 13,
+      "confidence": "MEDIUM",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            697.9,
+            555.2,
+            706.0
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            707.1,
+            555.3,
+            715.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            716.1,
+            555.3,
+            724.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            725.1,
+            204.2,
+            733.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            509.4,
+            741.1,
+            562.4,
+            749.2
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s18",
+      "ops": [
+        "hyphen-kept-join"
+      ],
+      "page": 3,
+      "raw_text": "Pralidoxime chloride (2-PAM) is NOT recommended asan antidote for this compound.",
+      "role": "STATEMENT",
+      "route": "INHALED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s28"
+    },
+    {
+      "bbox": [
+        58.3,
+        697.9,
+        562.4,
+        749.2
+      ],
+      "block_id": 13,
+      "confidence": "MEDIUM",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          3,
+          0,
+          [
+            58.3,
+            697.9,
+            555.2,
+            706.0
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            707.1,
+            555.3,
+            715.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            716.1,
+            555.3,
+            724.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            58.3,
+            725.1,
+            204.2,
+            733.1
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            509.4,
+            741.1,
+            562.4,
+            749.2
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p3:s18",
+      "ops": [
+        "hyphen-kept-join"
+      ],
+      "page": 3,
+      "raw_text": "Thiocarbamates have been shown in laboratory animals to cause a disulfiram (Antabuse) -type reaction in combination with alcohol. 568SP-1218*P",
+      "role": "STATEMENT",
+      "route": "INHALED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "019713-00568-20210521:p3:s29"
+    },
+    {
+      "bbox": [
+        229.7,
+        61.1,
+        387.4,
+        71.1
+      ],
+      "block_id": 14,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            229.7,
+            61.1,
+            387.4,
+            71.1
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "PRECAUTIONARY STATEMENTS",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "PRECAUTIONARY",
+      "section_instance": 5,
+      "statement_id": "019713-00568-20210521:p4:s30"
+    },
+    {
+      "bbox": [
+        217.9,
+        72.7,
+        401.0,
+        81.7
+      ],
+      "block_id": 15,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            217.9,
+            72.7,
+            401.0,
+            81.7
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Hazards to Humans and Domestic Animals",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "PRECAUTIONARY",
+      "section_instance": 6,
+      "statement_id": "019713-00568-20210521:p4:s31"
+    },
+    {
+      "bbox": [
+        61.2,
+        83.2,
+        554.8,
+        100.7
+      ],
+      "block_id": 16,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.2,
+            83.2,
+            554.8,
+            91.2
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            92.7,
+            475.4,
+            100.7
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "WARNING: Causessubstantialbuttemporaryeyeinjuryandskinirritation.Harmfulifswallowedorabsorbedthroughskin.Donotgetineyes or on skin or clothing.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PRECAUTIONARY",
+      "section_instance": 6,
+      "statement_id": "019713-00568-20210521:p4:s32"
+    },
+    {
+      "bbox": [
+        61.2,
+        83.2,
+        554.8,
+        100.7
+      ],
+      "block_id": 16,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.2,
+            83.2,
+            554.8,
+            91.2
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            92.7,
+            475.4,
+            100.7
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Prolonged or frequently repeated skin contact may cause allergic reactions in someindividuals.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PRECAUTIONARY",
+      "section_instance": 6,
+      "statement_id": "019713-00568-20210521:p4:s33"
+    },
+    {
+      "bbox": [
+        61.2,
+        101.5,
+        232.4,
+        109.6
+      ],
+      "block_id": 17,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.2,
+            101.5,
+            232.4,
+            109.6
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "PERSONAL PROTECTIVE EQUIPMENT (PPE)",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 7,
+      "statement_id": "019713-00568-20210521:p4:s34"
+    },
+    {
+      "bbox": [
+        61.2,
+        110.5,
+        556.3,
+        217.8
+      ],
+      "block_id": 18,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.2,
+            110.5,
+            543.6,
+            118.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            119.5,
+            542.4,
+            127.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            128.5,
+            209.3,
+            136.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            137.5,
+            554.9,
+            145.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            146.5,
+            81.3,
+            154.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            155.4,
+            385.4,
+            163.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            164.5,
+            554.6,
+            172.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            173.5,
+            556.3,
+            181.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.3,
+            182.5,
+            556.2,
+            190.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            191.5,
+            210.2,
+            199.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            200.4,
+            545.6,
+            208.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            62.4,
+            209.8,
+            244.3,
+            217.8
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Applicators and other handlers must wear: Coveralls over short-sleeved shirt and short pants, chemical-resistant gloves made of any waterproof material such Barrier laminate, Butyl rubber >14 mils, Nitrile rubber >14 mils, Neoprene rubber >14 mils, or Viton >14 mils, shoes plus socks and protective eyewear.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 7,
+      "statement_id": "019713-00568-20210521:p4:s35"
+    },
+    {
+      "bbox": [
+        61.2,
+        110.5,
+        556.3,
+        217.8
+      ],
+      "block_id": 18,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.2,
+            110.5,
+            543.6,
+            118.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            119.5,
+            542.4,
+            127.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            128.5,
+            209.3,
+            136.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            137.5,
+            554.9,
+            145.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            146.5,
+            81.3,
+            154.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            155.4,
+            385.4,
+            163.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            164.5,
+            554.6,
+            172.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            173.5,
+            556.3,
+            181.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.3,
+            182.5,
+            556.2,
+            190.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            191.5,
+            210.2,
+            199.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            200.4,
+            545.6,
+            208.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            62.4,
+            209.8,
+            244.3,
+            217.8
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Discardclothingandotherabsorbentmaterialsthathavebeendrenchedorheavilycontaminatedwiththisproduct’sconcentrate.Donotreuse them.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 7,
+      "statement_id": "019713-00568-20210521:p4:s36"
+    },
+    {
+      "bbox": [
+        61.2,
+        110.5,
+        556.3,
+        217.8
+      ],
+      "block_id": 18,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.2,
+            110.5,
+            543.6,
+            118.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            119.5,
+            542.4,
+            127.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            128.5,
+            209.3,
+            136.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            137.5,
+            554.9,
+            145.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            146.5,
+            81.3,
+            154.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            155.4,
+            385.4,
+            163.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            164.5,
+            554.6,
+            172.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            173.5,
+            556.3,
+            181.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.3,
+            182.5,
+            556.2,
+            190.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            191.5,
+            210.2,
+            199.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            200.4,
+            545.6,
+            208.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            62.4,
+            209.8,
+            244.3,
+            217.8
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Mixers and Loaders exposed to the concentrate must wear: a chemical-resistant apron.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 7,
+      "statement_id": "019713-00568-20210521:p4:s37"
+    },
+    {
+      "bbox": [
+        61.2,
+        110.5,
+        556.3,
+        217.8
+      ],
+      "block_id": 18,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.2,
+            110.5,
+            543.6,
+            118.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            119.5,
+            542.4,
+            127.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            128.5,
+            209.3,
+            136.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            137.5,
+            554.9,
+            145.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            146.5,
+            81.3,
+            154.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            155.4,
+            385.4,
+            163.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            164.5,
+            554.6,
+            172.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            173.5,
+            556.3,
+            181.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.3,
+            182.5,
+            556.2,
+            190.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            191.5,
+            210.2,
+            199.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            200.4,
+            545.6,
+            208.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            62.4,
+            209.8,
+            244.3,
+            217.8
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "InadditiontotheabovePPE,applicatorsapplyingdrybulkfertilizerswithaspecializedtruckdesignedtotreatmorethan80acres,mustwear a NIOSH approved respiratorwith a minimum of a NIOSH-approved elastomeric half mask respirator with organic vapor (OV) cartridges and combination R, or P filters; OR a NIOSH-approved gas mask with OV canisters; OR a NIOSH-approved powered air purifying respirator with OV cartridges and combination HE filters..",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 7,
+      "statement_id": "019713-00568-20210521:p4:s38"
+    },
+    {
+      "bbox": [
+        61.2,
+        110.5,
+        556.3,
+        217.8
+      ],
+      "block_id": 18,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.2,
+            110.5,
+            543.6,
+            118.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            119.5,
+            542.4,
+            127.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            128.5,
+            209.3,
+            136.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            137.5,
+            554.9,
+            145.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            146.5,
+            81.3,
+            154.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            155.4,
+            385.4,
+            163.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            164.5,
+            554.6,
+            172.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            173.5,
+            556.3,
+            181.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.3,
+            182.5,
+            556.2,
+            190.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            191.5,
+            210.2,
+            199.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            200.4,
+            545.6,
+            208.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            62.4,
+            209.8,
+            244.3,
+            217.8
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Follow manufacturer’s instructions for cleaning/maintaining PPE.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 7,
+      "statement_id": "019713-00568-20210521:p4:s39"
+    },
+    {
+      "bbox": [
+        61.2,
+        110.5,
+        556.3,
+        217.8
+      ],
+      "block_id": 18,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.2,
+            110.5,
+            543.6,
+            118.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            119.5,
+            542.4,
+            127.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            128.5,
+            209.3,
+            136.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            137.5,
+            554.9,
+            145.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            146.5,
+            81.3,
+            154.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            155.4,
+            385.4,
+            163.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            164.5,
+            554.6,
+            172.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            173.5,
+            556.3,
+            181.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.3,
+            182.5,
+            556.2,
+            190.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            191.5,
+            210.2,
+            199.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            200.4,
+            545.6,
+            208.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            62.4,
+            209.8,
+            244.3,
+            217.8
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "If no such instructions for washables exist, use detergent and hot water.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 7,
+      "statement_id": "019713-00568-20210521:p4:s40"
+    },
+    {
+      "bbox": [
+        61.2,
+        110.5,
+        556.3,
+        217.8
+      ],
+      "block_id": 18,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.2,
+            110.5,
+            543.6,
+            118.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            119.5,
+            542.4,
+            127.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            128.5,
+            209.3,
+            136.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            137.5,
+            554.9,
+            145.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            146.5,
+            81.3,
+            154.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            155.4,
+            385.4,
+            163.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            164.5,
+            554.6,
+            172.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            173.5,
+            556.3,
+            181.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.3,
+            182.5,
+            556.2,
+            190.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            191.5,
+            210.2,
+            199.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            200.4,
+            545.6,
+            208.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            62.4,
+            209.8,
+            244.3,
+            217.8
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Keep and wash PPE separately from other laundry.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 7,
+      "statement_id": "019713-00568-20210521:p4:s41"
+    },
+    {
+      "bbox": [
+        245.8,
+        239.9,
+        374.7,
+        249.9
+      ],
+      "block_id": 19,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            245.8,
+            239.9,
+            374.7,
+            249.9
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "ENGINEERING CONTROLS",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "019713-00568-20210521:p4:s42"
+    },
+    {
+      "bbox": [
+        61.2,
+        250.6,
+        435.3,
+        258.6
+      ],
+      "block_id": 20,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.2,
+            250.6,
+            435.3,
+            258.6
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Commercial (for-hire) Handlers engaged in impregnating this product onto dry bulk fertilizer must:",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "019713-00568-20210521:p4:s43"
+    },
+    {
+      "bbox": [
+        61.2,
+        259.6,
+        540.4,
+        267.6
+      ],
+      "block_id": 21,
+      "confidence": "MEDIUM",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.2,
+            259.6,
+            540.4,
+            267.6
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 4,
+      "raw_text": "Wear the personal protective equipment required for mixers/loaders, except shoes may be substituted for chemical-resistantfootwear.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "019713-00568-20210521:p4:s44"
+    },
+    {
+      "bbox": [
+        61.2,
+        268.6,
+        559.5,
+        294.6
+      ],
+      "block_id": 22,
+      "confidence": "MEDIUM",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.2,
+            268.6,
+            559.2,
+            276.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            68.1,
+            277.6,
+            559.5,
+            285.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            68.1,
+            286.6,
+            428.3,
+            294.6
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 4,
+      "raw_text": "Have immediately available for use in case of an accident a NIOSH approved respiratorwith a minimum of a NIOSH-approved elastomeric half mask respirator with organic vapor (OV) cartridges and combination R, or P filters; OR a NIOSH-approved gas mask with OV canisters; OR a NIOSH-approved powered air purifying respirator with OV cartridges and combination HE filters.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "019713-00568-20210521:p4:s45"
+    },
+    {
+      "bbox": [
+        61.4,
+        295.6,
+        559.4,
+        339.6
+      ],
+      "block_id": 23,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.4,
+            295.6,
+            559.3,
+            303.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.5,
+            304.6,
+            559.4,
+            312.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.5,
+            313.6,
+            559.4,
+            321.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.5,
+            322.6,
+            559.3,
+            330.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.5,
+            331.6,
+            102.8,
+            339.6
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "WhenotherhandlersuseclosedsystemsorenclosedcabsinamannerthatmeetstherequirementslistedintheWorkerProtectionStandard (WPS) for agricultural pesticides [40 CFR 1 70.240(d)(4-6)], the handler PPE requirements may be reduced or modified as specified in the WPS.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "019713-00568-20210521:p4:s46"
+    },
+    {
+      "bbox": [
+        61.4,
+        295.6,
+        559.4,
+        339.6
+      ],
+      "block_id": 23,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.4,
+            295.6,
+            559.3,
+            303.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.5,
+            304.6,
+            559.4,
+            312.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.5,
+            313.6,
+            559.4,
+            321.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.5,
+            322.6,
+            559.3,
+            330.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.5,
+            331.6,
+            102.8,
+            339.6
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "IMPORTANT: When reduced PPE is worn because a closed system is being used, handlers must be provided all PPE specified above for “applicators and other handlers” and have such PPE immediately available for use in an emergency, such as a spill or equipment breakdown.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "019713-00568-20210521:p4:s47"
+    },
+    {
+      "bbox": [
+        224.8,
+        359.1,
+        394.7,
+        369.1
+      ],
+      "block_id": 24,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            224.8,
+            359.1,
+            394.7,
+            369.1
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "USE SAFETY RECOMMENDATIONS",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "019713-00568-20210521:p4:s48"
+    },
+    {
+      "bbox": [
+        61.2,
+        370.2,
+        556.1,
+        396.4
+      ],
+      "block_id": 25,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.2,
+            370.2,
+            555.8,
+            378.3
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            379.3,
+            556.1,
+            387.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            388.3,
+            430.7,
+            396.4
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Users should: 1) Wash hands before eating, drinking, chewing gum, using tobacco or using the toilet. 2) Remove clothing/PPE immediately if pesticide gets inside.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "019713-00568-20210521:p4:s49"
+    },
+    {
+      "bbox": [
+        61.2,
+        370.2,
+        556.1,
+        396.4
+      ],
+      "block_id": 25,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.2,
+            370.2,
+            555.8,
+            378.3
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            379.3,
+            556.1,
+            387.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            388.3,
+            430.7,
+            396.4
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Then wash thoroughly and put on clean clothing. 3) Remove PPE immediately after handling this product.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "019713-00568-20210521:p4:s50"
+    },
+    {
+      "bbox": [
+        61.2,
+        370.2,
+        556.1,
+        396.4
+      ],
+      "block_id": 25,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.2,
+            370.2,
+            555.8,
+            378.3
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            379.3,
+            556.1,
+            387.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            388.3,
+            430.7,
+            396.4
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Washthe outside of gloves before removing.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "019713-00568-20210521:p4:s51"
+    },
+    {
+      "bbox": [
+        61.2,
+        370.2,
+        556.1,
+        396.4
+      ],
+      "block_id": 25,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            61.2,
+            370.2,
+            555.8,
+            378.3
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            379.3,
+            556.1,
+            387.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            61.2,
+            388.3,
+            430.7,
+            396.4
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "As soon as possible, wash thoroughly and change into cleanclothing.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "019713-00568-20210521:p4:s52"
+    },
+    {
+      "bbox": [
+        54.0,
+        417.9,
+        192.9,
+        427.9
+      ],
+      "block_id": 26,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            54.0,
+            417.9,
+            192.9,
+            427.9
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "ENVIRONMENTAL HAZARDS",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "ENV",
+      "section_instance": 9,
+      "statement_id": "019713-00568-20210521:p4:s53"
+    },
+    {
+      "bbox": [
+        54.0,
+        429.0,
+        562.5,
+        485.2
+      ],
+      "block_id": 27,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            54.0,
+            429.0,
+            555.0,
+            437.1
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            438.7,
+            390.7,
+            446.8
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            448.3,
+            558.3,
+            456.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            457.9,
+            480.8,
+            466.0
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            467.5,
+            562.5,
+            475.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            477.1,
+            279.5,
+            485.2
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Thisproductistoxictofishandmammals.Donotapplydirectlytowater,ortoareaswherewaterispresent,ortointertidalareasbelowthemean high water mark.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "ENV",
+      "section_instance": 9,
+      "statement_id": "019713-00568-20210521:p4:s54"
+    },
+    {
+      "bbox": [
+        54.0,
+        429.0,
+        562.5,
+        485.2
+      ],
+      "block_id": 27,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            54.0,
+            429.0,
+            555.0,
+            437.1
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            438.7,
+            390.7,
+            446.8
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            448.3,
+            558.3,
+            456.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            457.9,
+            480.8,
+            466.0
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            467.5,
+            562.5,
+            475.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            477.1,
+            279.5,
+            485.2
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Do not contaminate water when disposing of equipment washwater or rinsate.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "ENV",
+      "section_instance": 9,
+      "statement_id": "019713-00568-20210521:p4:s55"
+    },
+    {
+      "bbox": [
+        54.0,
+        429.0,
+        562.5,
+        485.2
+      ],
+      "block_id": 27,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            54.0,
+            429.0,
+            555.0,
+            437.1
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            438.7,
+            390.7,
+            446.8
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            448.3,
+            558.3,
+            456.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            457.9,
+            480.8,
+            466.0
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            467.5,
+            562.5,
+            475.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            477.1,
+            279.5,
+            485.2
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Acetochlor demonstrates the properties and characteristics associated with chemicals detected in groundwater.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "ENV",
+      "section_instance": 9,
+      "statement_id": "019713-00568-20210521:p4:s56"
+    },
+    {
+      "bbox": [
+        54.0,
+        429.0,
+        562.5,
+        485.2
+      ],
+      "block_id": 27,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            54.0,
+            429.0,
+            555.0,
+            437.1
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            438.7,
+            390.7,
+            446.8
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            448.3,
+            558.3,
+            456.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            457.9,
+            480.8,
+            466.0
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            467.5,
+            562.5,
+            475.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            477.1,
+            279.5,
+            485.2
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "The use of this chemical in areas where soil are permeable, particularly where the groundwater is shallow, may result in groundwater contamination.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "ENV",
+      "section_instance": 9,
+      "statement_id": "019713-00568-20210521:p4:s57"
+    },
+    {
+      "bbox": [
+        54.0,
+        429.0,
+        562.5,
+        485.2
+      ],
+      "block_id": 27,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            54.0,
+            429.0,
+            555.0,
+            437.1
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            438.7,
+            390.7,
+            446.8
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            448.3,
+            558.3,
+            456.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            457.9,
+            480.8,
+            466.0
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            467.5,
+            562.5,
+            475.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            477.1,
+            279.5,
+            485.2
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Acetochlor has properties that may result in surface water contamination via dissolved runoff and runoff erosion.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "ENV",
+      "section_instance": 9,
+      "statement_id": "019713-00568-20210521:p4:s58"
+    },
+    {
+      "bbox": [
+        54.0,
+        429.0,
+        562.5,
+        485.2
+      ],
+      "block_id": 27,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            54.0,
+            429.0,
+            555.0,
+            437.1
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            438.7,
+            390.7,
+            446.8
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            448.3,
+            558.3,
+            456.4
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            457.9,
+            480.8,
+            466.0
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            467.5,
+            562.5,
+            475.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            54.0,
+            477.1,
+            279.5,
+            485.2
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Practices shouldbe followed to minimize the potential for dissolved runoff and/or runoff erosion.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "ENV",
+      "section_instance": 9,
+      "statement_id": "019713-00568-20210521:p4:s59"
+    },
+    {
+      "bbox": [
+        242.5,
+        541.1,
+        376.3,
+        552.2
+      ],
+      "block_id": 28,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            242.5,
+            541.1,
+            376.3,
+            552.2
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "DIRECTIONS FOR USE",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "DIRECTIONS",
+      "section_instance": 11,
+      "statement_id": "019713-00568-20210521:p4:s60"
+    },
+    {
+      "bbox": [
+        54.0,
+        552.1,
+        168.3,
+        560.2
+      ],
+      "block_id": 29,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            54.0,
+            552.1,
+            168.3,
+            560.2
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "RESTRICTED USE PESTICIDE",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "RUP",
+      "section_instance": 12,
+      "statement_id": "019713-00568-20210521:p4:s61"
+    },
+    {
+      "bbox": [
+        216.0,
+        600.5,
+        402.0,
+        610.5
+      ],
+      "block_id": 30,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            216.0,
+            600.5,
+            402.0,
+            610.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "AGRICULTURAL USE REQUIREMENTS",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 13,
+      "statement_id": "019713-00568-20210521:p4:s62"
+    },
+    {
+      "bbox": [
+        54.0,
+        60.7,
+        558.2,
+        709.6
+      ],
+      "block_id": 31,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            59.6,
+            611.4,
+            556.5,
+            619.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            620.4,
+            556.6,
+            628.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            629.5,
+            556.6,
+            637.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            638.5,
+            556.6,
+            646.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            647.5,
+            449.5,
+            655.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            656.5,
+            358.6,
+            664.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            665.5,
+            556.5,
+            673.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            674.5,
+            352.0,
+            682.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            683.5,
+            556.6,
+            691.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            692.5,
+            556.4,
+            700.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            701.5,
+            82.4,
+            709.6
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            60.7,
+            536.3,
+            68.8
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            70.3,
+            132.4,
+            78.4
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            89.9,
+            558.2,
+            97.9
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            99.5,
+            557.9,
+            107.5
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            109.1,
+            132.2,
+            117.1
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Use this product only in accordance with its labeling and with the Worker Protection Standard, 40 CFR part 170.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 13,
+      "statement_id": "019713-00568-20210521:p4:s63"
+    },
+    {
+      "bbox": [
+        54.0,
+        60.7,
+        558.2,
+        709.6
+      ],
+      "block_id": 31,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            59.6,
+            611.4,
+            556.5,
+            619.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            620.4,
+            556.6,
+            628.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            629.5,
+            556.6,
+            637.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            638.5,
+            556.6,
+            646.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            647.5,
+            449.5,
+            655.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            656.5,
+            358.6,
+            664.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            665.5,
+            556.5,
+            673.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            674.5,
+            352.0,
+            682.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            683.5,
+            556.6,
+            691.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            692.5,
+            556.4,
+            700.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            701.5,
+            82.4,
+            709.6
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            60.7,
+            536.3,
+            68.8
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            70.3,
+            132.4,
+            78.4
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            89.9,
+            558.2,
+            97.9
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            99.5,
+            557.9,
+            107.5
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            109.1,
+            132.2,
+            117.1
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "This Standard contains requirements for the protection of agricultural workers on farms, forest, nurseries, and greenhouses, and handlers of agricultural pesticides.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 13,
+      "statement_id": "019713-00568-20210521:p4:s64"
+    },
+    {
+      "bbox": [
+        54.0,
+        60.7,
+        558.2,
+        709.6
+      ],
+      "block_id": 31,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            59.6,
+            611.4,
+            556.5,
+            619.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            620.4,
+            556.6,
+            628.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            629.5,
+            556.6,
+            637.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            638.5,
+            556.6,
+            646.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            647.5,
+            449.5,
+            655.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            656.5,
+            358.6,
+            664.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            665.5,
+            556.5,
+            673.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            674.5,
+            352.0,
+            682.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            683.5,
+            556.6,
+            691.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            692.5,
+            556.4,
+            700.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            701.5,
+            82.4,
+            709.6
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            60.7,
+            536.3,
+            68.8
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            70.3,
+            132.4,
+            78.4
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            89.9,
+            558.2,
+            97.9
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            99.5,
+            557.9,
+            107.5
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            109.1,
+            132.2,
+            117.1
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "It contains requirements for training, decontamination, notification, and emergency assistance.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 13,
+      "statement_id": "019713-00568-20210521:p4:s65"
+    },
+    {
+      "bbox": [
+        54.0,
+        60.7,
+        558.2,
+        709.6
+      ],
+      "block_id": 31,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            59.6,
+            611.4,
+            556.5,
+            619.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            620.4,
+            556.6,
+            628.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            629.5,
+            556.6,
+            637.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            638.5,
+            556.6,
+            646.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            647.5,
+            449.5,
+            655.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            656.5,
+            358.6,
+            664.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            665.5,
+            556.5,
+            673.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            674.5,
+            352.0,
+            682.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            683.5,
+            556.6,
+            691.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            692.5,
+            556.4,
+            700.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            701.5,
+            82.4,
+            709.6
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            60.7,
+            536.3,
+            68.8
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            70.3,
+            132.4,
+            78.4
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            89.9,
+            558.2,
+            97.9
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            99.5,
+            557.9,
+            107.5
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            109.1,
+            132.2,
+            117.1
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "It also contains specific instructions and exceptions pertaining to the statements on this label about personal protective equipment (PPE) and restricted entry interval (REI).",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 13,
+      "statement_id": "019713-00568-20210521:p4:s66"
+    },
+    {
+      "bbox": [
+        54.0,
+        60.7,
+        558.2,
+        709.6
+      ],
+      "block_id": 31,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            59.6,
+            611.4,
+            556.5,
+            619.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            620.4,
+            556.6,
+            628.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            629.5,
+            556.6,
+            637.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            638.5,
+            556.6,
+            646.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            647.5,
+            449.5,
+            655.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            656.5,
+            358.6,
+            664.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            665.5,
+            556.5,
+            673.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            674.5,
+            352.0,
+            682.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            683.5,
+            556.6,
+            691.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            692.5,
+            556.4,
+            700.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            701.5,
+            82.4,
+            709.6
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            60.7,
+            536.3,
+            68.8
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            70.3,
+            132.4,
+            78.4
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            89.9,
+            558.2,
+            97.9
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            99.5,
+            557.9,
+            107.5
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            109.1,
+            132.2,
+            117.1
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "The requirements in this box only apply to uses of this product that are covered by the Worker ProtectionStandard.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 13,
+      "statement_id": "019713-00568-20210521:p4:s67"
+    },
+    {
+      "bbox": [
+        54.0,
+        60.7,
+        558.2,
+        709.6
+      ],
+      "block_id": 31,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            59.6,
+            611.4,
+            556.5,
+            619.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            620.4,
+            556.6,
+            628.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            629.5,
+            556.6,
+            637.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            638.5,
+            556.6,
+            646.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            647.5,
+            449.5,
+            655.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            656.5,
+            358.6,
+            664.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            665.5,
+            556.5,
+            673.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            674.5,
+            352.0,
+            682.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            683.5,
+            556.6,
+            691.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            692.5,
+            556.4,
+            700.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            701.5,
+            82.4,
+            709.6
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            60.7,
+            536.3,
+            68.8
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            70.3,
+            132.4,
+            78.4
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            89.9,
+            558.2,
+            97.9
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            99.5,
+            557.9,
+            107.5
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            109.1,
+            132.2,
+            117.1
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "DonotenterorallowworkerentryintotreatedareasduringtheREIof12hours.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 13,
+      "statement_id": "019713-00568-20210521:p4:s68"
+    },
+    {
+      "bbox": [
+        54.0,
+        60.7,
+        558.2,
+        709.6
+      ],
+      "block_id": 31,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            59.6,
+            611.4,
+            556.5,
+            619.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            620.4,
+            556.6,
+            628.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            629.5,
+            556.6,
+            637.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            638.5,
+            556.6,
+            646.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            647.5,
+            449.5,
+            655.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            656.5,
+            358.6,
+            664.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            665.5,
+            556.5,
+            673.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            674.5,
+            352.0,
+            682.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            683.5,
+            556.6,
+            691.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            692.5,
+            556.4,
+            700.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            701.5,
+            82.4,
+            709.6
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            60.7,
+            536.3,
+            68.8
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            70.3,
+            132.4,
+            78.4
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            89.9,
+            558.2,
+            97.9
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            99.5,
+            557.9,
+            107.5
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            109.1,
+            132.2,
+            117.1
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Exception: Iftheproductissoil-injectedorsoil-incorporated, theWorkerProtectionStandard,undercertaincircumstances,allowsworkersto enterthetreatedareaiftherewillbenocontactwithanything that has beentreated.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 13,
+      "statement_id": "019713-00568-20210521:p4:s69"
+    },
+    {
+      "bbox": [
+        54.0,
+        60.7,
+        558.2,
+        709.6
+      ],
+      "block_id": 31,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            59.6,
+            611.4,
+            556.5,
+            619.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            620.4,
+            556.6,
+            628.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            629.5,
+            556.6,
+            637.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            638.5,
+            556.6,
+            646.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            647.5,
+            449.5,
+            655.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            656.5,
+            358.6,
+            664.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            665.5,
+            556.5,
+            673.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            674.5,
+            352.0,
+            682.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            683.5,
+            556.6,
+            691.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            692.5,
+            556.4,
+            700.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            701.5,
+            82.4,
+            709.6
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            60.7,
+            536.3,
+            68.8
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            70.3,
+            132.4,
+            78.4
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            89.9,
+            558.2,
+            97.9
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            99.5,
+            557.9,
+            107.5
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            109.1,
+            132.2,
+            117.1
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "PPE required for early entry to treated areas that is permitted under the Worker Protection Standard and that involves contact with anything thathasbeentreated,suchasplants,soil,orwater,is:Coveralls,chemical-resistantglovesmadeofanywaterproofmaterial,andshoesplus socks.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 13,
+      "statement_id": "019713-00568-20210521:p4:s70"
+    },
+    {
+      "bbox": [
+        54.0,
+        60.7,
+        558.2,
+        709.6
+      ],
+      "block_id": 31,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            59.6,
+            611.4,
+            556.5,
+            619.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            620.4,
+            556.6,
+            628.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            629.5,
+            556.6,
+            637.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            638.5,
+            556.6,
+            646.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            647.5,
+            449.5,
+            655.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            656.5,
+            358.6,
+            664.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            665.5,
+            556.5,
+            673.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            674.5,
+            352.0,
+            682.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            683.5,
+            556.6,
+            691.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            692.5,
+            556.4,
+            700.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            701.5,
+            82.4,
+            709.6
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            60.7,
+            536.3,
+            68.8
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            70.3,
+            132.4,
+            78.4
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            89.9,
+            558.2,
+            97.9
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            99.5,
+            557.9,
+            107.5
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            109.1,
+            132.2,
+            117.1
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "FAILURE TO FOLLOW DIRECTIONS AND PRECAUTIONS ON THIS LABEL MAY RESULT IN INJURY, POOR WEED CONTROL, OR ILLEGALRESIDUES.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 13,
+      "statement_id": "019713-00568-20210521:p4:s71"
+    },
+    {
+      "bbox": [
+        54.0,
+        60.7,
+        558.2,
+        709.6
+      ],
+      "block_id": 31,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            59.6,
+            611.4,
+            556.5,
+            619.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            620.4,
+            556.6,
+            628.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            629.5,
+            556.6,
+            637.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            638.5,
+            556.6,
+            646.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            647.5,
+            449.5,
+            655.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            656.5,
+            358.6,
+            664.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            665.5,
+            556.5,
+            673.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            674.5,
+            352.0,
+            682.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            683.5,
+            556.6,
+            691.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            692.5,
+            556.4,
+            700.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            701.5,
+            82.4,
+            709.6
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            60.7,
+            536.3,
+            68.8
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            70.3,
+            132.4,
+            78.4
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            89.9,
+            558.2,
+            97.9
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            99.5,
+            557.9,
+            107.5
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            109.1,
+            132.2,
+            117.1
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Power Play is a selective soil applied herbicide which must be mixed or incorporated into the soil for control of weeds listed on this label.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 13,
+      "statement_id": "019713-00568-20210521:p4:s72"
+    },
+    {
+      "bbox": [
+        54.0,
+        60.7,
+        558.2,
+        709.6
+      ],
+      "block_id": 31,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            59.6,
+            611.4,
+            556.5,
+            619.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            620.4,
+            556.6,
+            628.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            629.5,
+            556.6,
+            637.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            638.5,
+            556.6,
+            646.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            647.5,
+            449.5,
+            655.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            656.5,
+            358.6,
+            664.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            665.5,
+            556.5,
+            673.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            674.5,
+            352.0,
+            682.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            683.5,
+            556.6,
+            691.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            692.5,
+            556.4,
+            700.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            701.5,
+            82.4,
+            709.6
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            60.7,
+            536.3,
+            68.8
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            70.3,
+            132.4,
+            78.4
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            89.9,
+            558.2,
+            97.9
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            99.5,
+            557.9,
+            107.5
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            109.1,
+            132.2,
+            117.1
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "This herbicide controls weeds by interfering with normal germination and seedling development.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 13,
+      "statement_id": "019713-00568-20210521:p4:s73"
+    },
+    {
+      "bbox": [
+        54.0,
+        60.7,
+        558.2,
+        709.6
+      ],
+      "block_id": 31,
+      "confidence": "LOW",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          4,
+          0,
+          [
+            59.6,
+            611.4,
+            556.5,
+            619.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            620.4,
+            556.6,
+            628.5
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            629.5,
+            556.6,
+            637.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            638.5,
+            556.6,
+            646.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            647.5,
+            449.5,
+            655.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            656.5,
+            358.6,
+            664.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            665.5,
+            556.5,
+            673.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.7,
+            674.5,
+            352.0,
+            682.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            683.5,
+            556.6,
+            691.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            692.5,
+            556.4,
+            700.6
+          ]
+        ],
+        [
+          4,
+          0,
+          [
+            59.6,
+            701.5,
+            82.4,
+            709.6
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            60.7,
+            536.3,
+            68.8
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            70.3,
+            132.4,
+            78.4
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            89.9,
+            558.2,
+            97.9
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            99.5,
+            557.9,
+            107.5
+          ]
+        ],
+        [
+          5,
+          0,
+          [
+            54.0,
+            109.1,
+            132.2,
+            117.1
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "It will not control established or germinated weeds present atapplication.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 13,
+      "statement_id": "019713-00568-20210521:p4:s74"
+    },
+    {
+      "bbox": [
+        229.9,
+        74.4,
+        383.3,
+        86.4
+      ],
+      "block_id": 32,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            229.9,
+            74.4,
+            383.3,
+            86.4
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "STORAGE AND DISPOSAL",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 20,
+      "statement_id": "019713-00568-20210521:p15:s75"
+    },
+    {
+      "bbox": [
+        57.7,
+        87.5,
+        555.5,
+        143.5
+      ],
+      "block_id": 33,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.7,
+            87.5,
+            278.7,
+            95.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            97.2,
+            537.6,
+            105.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            106.8,
+            185.4,
+            114.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            116.3,
+            555.4,
+            124.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            125.9,
+            555.5,
+            133.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            135.5,
+            374.8,
+            143.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Do not contaminate water, food or feed by storage or disposal.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 20,
+      "statement_id": "019713-00568-20210521:p15:s76"
+    },
+    {
+      "bbox": [
+        57.7,
+        87.5,
+        555.5,
+        143.5
+      ],
+      "block_id": 33,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.7,
+            87.5,
+            278.7,
+            95.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            97.2,
+            537.6,
+            105.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            106.8,
+            185.4,
+            114.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            116.3,
+            555.4,
+            124.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            125.9,
+            555.5,
+            133.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            135.5,
+            374.8,
+            143.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "PESTICIDE STORAGE: Keep container tightly closed when not in use.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 20,
+      "statement_id": "019713-00568-20210521:p15:s77"
+    },
+    {
+      "bbox": [
+        57.7,
+        87.5,
+        555.5,
+        143.5
+      ],
+      "block_id": 33,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.7,
+            87.5,
+            278.7,
+            95.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            97.2,
+            537.6,
+            105.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            106.8,
+            185.4,
+            114.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            116.3,
+            555.4,
+            124.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            125.9,
+            555.5,
+            133.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            135.5,
+            374.8,
+            143.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Do not store near seed, fertilizer, or foodstuffs.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 20,
+      "statement_id": "019713-00568-20210521:p15:s78"
+    },
+    {
+      "bbox": [
+        57.7,
+        87.5,
+        555.5,
+        143.5
+      ],
+      "block_id": 33,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.7,
+            87.5,
+            278.7,
+            95.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            97.2,
+            537.6,
+            105.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            106.8,
+            185.4,
+            114.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            116.3,
+            555.4,
+            124.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            125.9,
+            555.5,
+            133.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            135.5,
+            374.8,
+            143.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Can be stored at temperatures as low as minus 25°F.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 20,
+      "statement_id": "019713-00568-20210521:p15:s79"
+    },
+    {
+      "bbox": [
+        57.7,
+        87.5,
+        555.5,
+        143.5
+      ],
+      "block_id": 33,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.7,
+            87.5,
+            278.7,
+            95.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            97.2,
+            537.6,
+            105.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            106.8,
+            185.4,
+            114.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            116.3,
+            555.4,
+            124.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            125.9,
+            555.5,
+            133.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            135.5,
+            374.8,
+            143.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "PESTICIDE DISPOSAL: Pesticide wastes are toxic.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 20,
+      "statement_id": "019713-00568-20210521:p15:s80"
+    },
+    {
+      "bbox": [
+        57.7,
+        87.5,
+        555.5,
+        143.5
+      ],
+      "block_id": 33,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.7,
+            87.5,
+            278.7,
+            95.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            97.2,
+            537.6,
+            105.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            106.8,
+            185.4,
+            114.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            116.3,
+            555.4,
+            124.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            125.9,
+            555.5,
+            133.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            135.5,
+            374.8,
+            143.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Improper disposal of excess pesticide, spray mixture, or rinsate is a violation of Federal law.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 20,
+      "statement_id": "019713-00568-20210521:p15:s81"
+    },
+    {
+      "bbox": [
+        57.7,
+        87.5,
+        555.5,
+        143.5
+      ],
+      "block_id": 33,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.7,
+            87.5,
+            278.7,
+            95.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            97.2,
+            537.6,
+            105.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            106.8,
+            185.4,
+            114.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            116.3,
+            555.4,
+            124.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            125.9,
+            555.5,
+            133.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.7,
+            135.5,
+            374.8,
+            143.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "If these wastes cannot be disposed of by use according to label instructions, contact your State Pesticide or Environmental Control Agency or the Hazardous Waste Representative at the nearest EPA Regional Office for guidance.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 20,
+      "statement_id": "019713-00568-20210521:p15:s82"
+    },
+    {
+      "bbox": [
+        57.7,
+        145.0,
+        152.5,
+        153.0
+      ],
+      "block_id": 34,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.7,
+            145.0,
+            152.5,
+            153.0
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "CONTAINER HANDLING:",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s83"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "NonrefillableContainer(rigidmaterial;<5gallons): Nonrefillablecontainer.Donotreuseorrefillthiscontainer.Offerforrecycling, if available.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s84"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Clean container promptly after emptying.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s85"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Triple rinse as follows: Empty the remaining contents into application equipment or a mix tank and drain for 10 seconds after the flow begins to drip.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s86"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Fill the container one-fourth full with water and recap.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s87"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Shake for 10 seconds.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s88"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Pour rinsate into application equipment or a mix tank or store rinsate for later use or disposal.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s89"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Drain for 10 seconds after the flow begins to drip.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s90"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Repeatthisproceduretwomoretimes.Disposeofemptycontainerinasanitarylandfillorbyincineration,or,ifallowedbyStateandlocal authorities, by burning.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s91"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "If burned, stay out ofsmoke.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s92"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "NonrefillableContainer(rigidmaterial;> 5gallons up to < 250 gals.): Nonrefillablecontainer.Donotreuseorrefillthiscontainer.Offerfor recycling, ifavailable.Cleancontainerpromptlyafteremptying.Triplerinseasfollows:Emptytheremainingcontentsintoapplicationequipment oramix tank.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s93"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Fill the container one-fourth full with water.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s94"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Replace and tighten closures.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s95"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Tip container on its side and roll it back and forth, ensuring at least one complete revolution, for 30 seconds.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s96"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Stand the container on its end and tip it back and forth several times.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s97"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Turn the container over onto its other end and tip it back and forth several times.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s98"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Empty the rinsate into application equipment or a mix tank or store rinsate for later use or disposal.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s99"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Repeat this procedure two more times.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s100"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Dispose of empty container in a sanitary landfill or by incineration, or, if allowed by State and local authorities, by burning.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s101"
+    },
+    {
+      "bbox": [
+        57.5,
+        154.7,
+        550.4,
+        277.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            154.7,
+            550.3,
+            162.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            164.3,
+            550.3,
+            172.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            173.8,
+            550.3,
+            181.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            183.4,
+            550.4,
+            191.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            192.9,
+            550.1,
+            200.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.5,
+            202.5,
+            241.3,
+            210.5
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            212.3,
+            550.3,
+            220.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            221.8,
+            550.4,
+            229.8
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            231.3,
+            550.2,
+            239.3
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            240.9,
+            550.3,
+            248.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            250.3,
+            550.3,
+            258.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            259.9,
+            550.2,
+            268.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.6,
+            269.4,
+            353.4,
+            277.5
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "If burned, stay out ofsmoke.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s102"
+    },
+    {
+      "bbox": [
+        57.6,
+        279.3,
+        215.7,
+        287.3
+      ],
+      "block_id": 36,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.6,
+            279.3,
+            215.7,
+            287.3
+          ]
+        ]
+      ],
+      "list_header_id": null,
+      "ops": [],
+      "page": 15,
+      "raw_text": "Refillable Containers (>250 gals. & Bulk):",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s103"
+    },
+    {
+      "bbox": [
+        57.0,
+        288.4,
+        559.3,
+        333.2
+      ],
+      "block_id": 37,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.0,
+            288.4,
+            551.0,
+            296.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.0,
+            297.6,
+            550.4,
+            305.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.0,
+            306.9,
+            550.0,
+            314.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.1,
+            316.0,
+            559.3,
+            324.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.1,
+            325.2,
+            311.6,
+            333.2
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p15:s103",
+      "ops": [],
+      "page": 15,
+      "raw_text": "Refillable container.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s104"
+    },
+    {
+      "bbox": [
+        57.0,
+        288.4,
+        559.3,
+        333.2
+      ],
+      "block_id": 37,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.0,
+            288.4,
+            551.0,
+            296.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.0,
+            297.6,
+            550.4,
+            305.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.0,
+            306.9,
+            550.0,
+            314.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.1,
+            316.0,
+            559.3,
+            324.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.1,
+            325.2,
+            311.6,
+            333.2
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p15:s103",
+      "ops": [],
+      "page": 15,
+      "raw_text": "Refill this container with pesticide only.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s105"
+    },
+    {
+      "bbox": [
+        57.0,
+        288.4,
+        559.3,
+        333.2
+      ],
+      "block_id": 37,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.0,
+            288.4,
+            551.0,
+            296.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.0,
+            297.6,
+            550.4,
+            305.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.0,
+            306.9,
+            550.0,
+            314.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.1,
+            316.0,
+            559.3,
+            324.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.1,
+            325.2,
+            311.6,
+            333.2
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p15:s103",
+      "ops": [],
+      "page": 15,
+      "raw_text": "Do not reuse this container for any other purpose.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s106"
+    },
+    {
+      "bbox": [
+        57.0,
+        288.4,
+        559.3,
+        333.2
+      ],
+      "block_id": 37,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.0,
+            288.4,
+            551.0,
+            296.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.0,
+            297.6,
+            550.4,
+            305.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.0,
+            306.9,
+            550.0,
+            314.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.1,
+            316.0,
+            559.3,
+            324.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.1,
+            325.2,
+            311.6,
+            333.2
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p15:s103",
+      "ops": [],
+      "page": 15,
+      "raw_text": "Cleaning the container before finaldisposalistheresponsibilityofthepersondisposingofthecontainer.Cleaningbeforerefillingistheresponsibilityoftherefiller.Toclean thecontainerbeforefinaldisposal,emptytheremainingcontentsfromthiscontainerintoapplicationequipmentormixtank.Fillthecontainer about10%fullwithwater.Agitatevigorouslyorrecirculatewaterwiththepumpfor2minutes.Pourorpumprinsateintoapplicationequipment or rinsate collection system.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s107"
+    },
+    {
+      "bbox": [
+        57.0,
+        288.4,
+        559.3,
+        333.2
+      ],
+      "block_id": 37,
+      "confidence": "HIGH",
+      "label_file_id": "019713-00568-20210521",
+      "lines": [
+        [
+          15,
+          0,
+          [
+            57.0,
+            288.4,
+            551.0,
+            296.4
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.0,
+            297.6,
+            550.4,
+            305.7
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.0,
+            306.9,
+            550.0,
+            314.9
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.1,
+            316.0,
+            559.3,
+            324.0
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            57.1,
+            325.2,
+            311.6,
+            333.2
+          ]
+        ]
+      ],
+      "list_header_id": "019713-00568-20210521:p15:s103",
+      "ops": [],
+      "page": 15,
+      "raw_text": "Repeat this rinsing procedure two moretimes.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 21,
+      "statement_id": "019713-00568-20210521:p15:s108"
+    }
+  ],
+  "summary": {
+    "coveredSectionStatements": 94,
+    "hypotheticalStatuses": {
+      "HYPOTHETICAL_EXACT": 9,
+      "OUT_OF_GUIDE_SCOPE": 14,
+      "UNMATCHED_NO_ENTRY": 81,
+      "UNMATCHED_PARTIAL": 4
+    },
+    "statements": 108,
+    "strictStatuses": {
+      "OUT_OF_GUIDE_SCOPE": 14,
+      "UNMATCHED_NO_ENTRY": 94
+    }
+  }
+}

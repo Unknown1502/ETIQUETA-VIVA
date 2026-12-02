@@ -1,0 +1,458 @@
+{
+  "annotationComplete": false,
+  "annotationReasons": [
+    "a-submitted: PENDING (0 of 20 submitted ({'NOT_STARTED': 20}))",
+    "page-status: PENDING (0 of 646 pages have a status)",
+    "rows-valid: PENDING (0 row(s) by reviewer A across 0 submitted label(s); 0 error(s); nothing to evaluate yet)",
+    "signal-words: PENDING (0 of 20 labels have a human-recorded signal word; 0 are DANGER/WARNING so far)",
+    "adjudication: PENDING (0 unresolved item(s); 0 adjudication row(s) on file; not evaluable until every label is submitted)",
+    "gold-files: PENDING (0 of 20 gold files present and consistent)",
+    "guide-verified: PENDING (no guide entries are referenced yet; gold is not complete for every label, so this cannot be judged final)",
+    "reviewer-b: PENDING (agreement NOT_COMPUTABLE)",
+    "attestations: PENDING (0 submission(s) on file; 0 without attestation)"
+  ],
+  "auditComplete": true,
+  "checks": [
+    {
+      "detail": "20 labels, hashes and sources verified",
+      "id": "corpus-frozen",
+      "status": "PASS",
+      "title": "Corpus frozen and intact"
+    },
+    {
+      "detail": "0 of 20 submitted ({'NOT_STARTED': 20})",
+      "id": "a-submitted",
+      "status": "PENDING",
+      "title": "Every corpus label annotated by reviewer A and submitted"
+    },
+    {
+      "detail": "0 of 646 pages have a status",
+      "id": "page-status",
+      "status": "PENDING",
+      "title": "Every source page has an annotation status consistent with its rows"
+    },
+    {
+      "detail": "0 row(s) by reviewer A across 0 submitted label(s); 0 error(s); nothing to evaluate yet",
+      "id": "rows-valid",
+      "status": "PENDING",
+      "title": "Every statement row is well-formed and its guide claims match the guide"
+    },
+    {
+      "detail": "0 of 20 labels have a human-recorded signal word; 0 are DANGER/WARNING so far",
+      "id": "signal-words",
+      "status": "PENDING",
+      "title": "Human-recorded signal words give at least 10 DANGER/WARNING labels"
+    },
+    {
+      "detail": "0 unresolved item(s); 0 adjudication row(s) on file; not evaluable until every label is submitted",
+      "id": "adjudication",
+      "status": "PENDING",
+      "title": "Disagreements and ambiguous cases are resolved by recorded human adjudication"
+    },
+    {
+      "detail": "0 of 20 gold files present and consistent",
+      "id": "gold-files",
+      "status": "PENDING",
+      "title": "Every label has a gold file that equals the submitted annotation"
+    },
+    {
+      "detail": "no guide entries are referenced yet; gold is not complete for every label, so this cannot be judged final",
+      "id": "guide-verified",
+      "status": "PENDING",
+      "title": "Every guide entry that gold relies on is human-verified"
+    },
+    {
+      "detail": "agreement NOT_COMPUTABLE",
+      "id": "reviewer-b",
+      "status": "PENDING",
+      "title": "Independent reviewer B covers >= 4 labels and >= 20% of statements, with agreement computed"
+    },
+    {
+      "detail": "0 submission(s) on file; 0 without attestation",
+      "id": "attestations",
+      "status": "PENDING",
+      "title": "Every submission carries the reviewer's independence attestation"
+    }
+  ],
+  "ci95": null,
+  "corpusFreezeSha256": "86adb2a5c7203226217d7a1f4064663a73dce6366329c1d019fcf51e6dc3c623",
+  "corpusManifestSha256": "1246d237a14d4270a21c0d9ab601eda62faf985e681985af7ccfa87c39bad149",
+  "corpusVersion": "0.1.0-needs-manual",
+  "datasetVersion": "g1-2026-11-26",
+  "decision": "INCOMPLETE",
+  "decisionReasons": [
+    "coverage is NOT COMPUTABLE: required human annotation/verification is incomplete",
+    "a-submitted: PENDING (0 of 20 submitted ({'NOT_STARTED': 20}))",
+    "page-status: PENDING (0 of 646 pages have a status)",
+    "rows-valid: PENDING (0 row(s) by reviewer A across 0 submitted label(s); 0 error(s); nothing to evaluate yet)",
+    "signal-words: PENDING (0 of 20 labels have a human-recorded signal word; 0 are DANGER/WARNING so far)",
+    "adjudication: PENDING (0 unresolved item(s); 0 adjudication row(s) on file; not evaluable until every label is submitted)",
+    "gold-files: PENDING (0 of 20 gold files present and consistent)",
+    "guide-verified: PENDING (no guide entries are referenced yet; gold is not complete for every label, so this cannot be judged final)",
+    "reviewer-b: PENDING (agreement NOT_COMPUTABLE)",
+    "attestations: PENDING (0 submission(s) on file; 0 without attestation)"
+  ],
+  "engineVersion": "0.1.0",
+  "goldComplete": false,
+  "goldReviewComplete": false,
+  "goldSha256": null,
+  "guideEntriesTotal": 264,
+  "guideSourceSha256": "03af262306614784e5a81f45cfd1e672994c2e0c229e7822da52f24183be3335",
+  "guideVerifiedEntries": 0,
+  "humanSignalWordDangerWarning": 0,
+  "labelsInCorpus": 20,
+  "labelsWithGold": 0,
+  "metrics": {
+    "acceptedMatches": 0,
+    "attainableCeiling": null,
+    "coverage": null,
+    "criticalErrors": 0,
+    "dangerWarningCoverage": null,
+    "extractionRecall": null,
+    "goldEligible": 0,
+    "macroCoverage": null,
+    "negationErrors": 0,
+    "numberUnitErrors": 0,
+    "precision": null,
+    "templateErrors": 0
+  },
+  "perLabel": {},
+  "perSection": {},
+  "preliminaryDiagnosticBySectionNotGate": {
+    "ENV": {
+      "hypothetical": 4,
+      "segmented": 201
+    },
+    "FIRST_AID": {
+      "hypothetical": 156,
+      "segmented": 640
+    },
+    "KOOROC": {
+      "hypothetical": 24,
+      "segmented": 24
+    },
+    "PHYSCHEM": {
+      "hypothetical": 4,
+      "segmented": 70
+    },
+    "PPE": {
+      "hypothetical": 110,
+      "segmented": 577
+    },
+    "PRECAUTIONARY": {
+      "hypothetical": 54,
+      "segmented": 232
+    },
+    "RUP": {
+      "hypothetical": 0,
+      "segmented": 50
+    },
+    "SIGNAL": {
+      "hypothetical": 20,
+      "segmented": 39
+    },
+    "STORAGE": {
+      "hypothetical": 48,
+      "segmented": 1566
+    }
+  },
+  "preliminaryDiagnosticNotGate": {
+    "000100-01295-20250703": {
+      "covered": 111,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 22,
+        "HYPOTHETICAL_EXACT_SPAN": 1,
+        "OUT_OF_GUIDE_SCOPE": 23,
+        "UNMATCHED_NO_ENTRY": 85,
+        "UNMATCHED_PARTIAL": 2
+      },
+      "hypotheticalStatements": 24,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 23,
+        "UNMATCHED_NO_ENTRY": 111
+      }
+    },
+    "000100-01442-20221214": {
+      "covered": 159,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 23,
+        "HYPOTHETICAL_EXACT_SPAN": 1,
+        "OUT_OF_GUIDE_SCOPE": 18,
+        "UNMATCHED_NO_ENTRY": 133,
+        "UNMATCHED_PARTIAL": 1
+      },
+      "hypotheticalStatements": 25,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 18,
+        "UNMATCHED_NO_ENTRY": 159
+      }
+    },
+    "000100-01615-20220401": {
+      "covered": 93,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 6,
+        "OUT_OF_GUIDE_SCOPE": 83,
+        "UNMATCHED_NO_ENTRY": 79,
+        "UNMATCHED_PARTIAL": 8
+      },
+      "hypotheticalStatements": 6,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 83,
+        "UNMATCHED_NO_ENTRY": 93
+      }
+    },
+    "000264-00840-20191007": {
+      "covered": 133,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 17,
+        "OUT_OF_GUIDE_SCOPE": 17,
+        "UNMATCHED_NO_ENTRY": 115,
+        "UNMATCHED_PARTIAL": 1
+      },
+      "hypotheticalStatements": 17,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 17,
+        "UNMATCHED_NO_ENTRY": 133
+      }
+    },
+    "000279-03315-20211119": {
+      "covered": 128,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 19,
+        "HYPOTHETICAL_EXACT_SPAN": 2,
+        "OUT_OF_GUIDE_SCOPE": 103,
+        "UNMATCHED_NO_ENTRY": 102,
+        "UNMATCHED_PARTIAL": 3
+      },
+      "hypotheticalStatements": 23,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 103,
+        "UNMATCHED_NO_ENTRY": 128
+      }
+    },
+    "000279-03329-20211119": {
+      "covered": 123,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 15,
+        "HYPOTHETICAL_EXACT_SPAN": 2,
+        "OUT_OF_GUIDE_SCOPE": 102,
+        "UNMATCHED_NO_ENTRY": 99,
+        "UNMATCHED_PARTIAL": 5
+      },
+      "hypotheticalStatements": 19,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 102,
+        "UNMATCHED_NO_ENTRY": 123
+      }
+    },
+    "000279-03380-20260629": {
+      "covered": 723,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 5,
+        "OUT_OF_GUIDE_SCOPE": 31,
+        "UNMATCHED_NO_ENTRY": 718
+      },
+      "hypotheticalStatements": 5,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 31,
+        "UNMATCHED_NO_ENTRY": 723
+      }
+    },
+    "005481-00577-20170801": {
+      "covered": 125,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 21,
+        "HYPOTHETICAL_EXACT_SPAN": 1,
+        "OUT_OF_GUIDE_SCOPE": 44,
+        "UNMATCHED_NO_ENTRY": 101,
+        "UNMATCHED_PARTIAL": 1
+      },
+      "hypotheticalStatements": 23,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 44,
+        "UNMATCHED_NO_ENTRY": 125
+      }
+    },
+    "005785-00022-20260817": {
+      "covered": 258,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 26,
+        "HYPOTHETICAL_EXACT_SPAN": 1,
+        "OUT_OF_GUIDE_SCOPE": 68,
+        "UNMATCHED_NO_ENTRY": 222,
+        "UNMATCHED_PARTIAL": 8
+      },
+      "hypotheticalStatements": 28,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 68,
+        "UNMATCHED_NO_ENTRY": 258
+      }
+    },
+    "011220-00039-20221202": {
+      "covered": 180,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 20,
+        "HYPOTHETICAL_EXACT_SPAN": 2,
+        "OUT_OF_GUIDE_SCOPE": 67,
+        "UNMATCHED_NO_ENTRY": 145,
+        "UNMATCHED_PARTIAL": 11
+      },
+      "hypotheticalStatements": 24,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 67,
+        "UNMATCHED_NO_ENTRY": 180
+      }
+    },
+    "019713-00568-20210521": {
+      "covered": 94,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 9,
+        "OUT_OF_GUIDE_SCOPE": 14,
+        "UNMATCHED_NO_ENTRY": 81,
+        "UNMATCHED_PARTIAL": 4
+      },
+      "hypotheticalStatements": 9,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 14,
+        "UNMATCHED_NO_ENTRY": 94
+      }
+    },
+    "034704-01078-20250709": {
+      "covered": 120,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 12,
+        "HYPOTHETICAL_EXACT_SPAN": 3,
+        "OUT_OF_GUIDE_SCOPE": 166,
+        "UNMATCHED_NO_ENTRY": 101,
+        "UNMATCHED_PARTIAL": 1
+      },
+      "hypotheticalStatements": 18,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 166,
+        "UNMATCHED_NO_ENTRY": 120
+      }
+    },
+    "042750-00101-20050630": {
+      "covered": 61,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 9,
+        "OUT_OF_GUIDE_SCOPE": 355,
+        "UNMATCHED_NO_ENTRY": 49,
+        "UNMATCHED_PARTIAL": 3
+      },
+      "hypotheticalStatements": 9,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 355,
+        "UNMATCHED_NO_ENTRY": 61
+      }
+    },
+    "042750-00157-20250303": {
+      "covered": 80,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 13,
+        "OUT_OF_GUIDE_SCOPE": 31,
+        "UNMATCHED_NO_ENTRY": 67
+      },
+      "hypotheticalStatements": 13,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 31,
+        "UNMATCHED_NO_ENTRY": 80
+      }
+    },
+    "062719-00370-20030313": {
+      "covered": 135,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 35,
+        "OUT_OF_GUIDE_SCOPE": 31,
+        "UNMATCHED_NO_ENTRY": 93,
+        "UNMATCHED_PARTIAL": 7
+      },
+      "hypotheticalStatements": 35,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 31,
+        "UNMATCHED_NO_ENTRY": 135
+      }
+    },
+    "070506-00346-20240228": {
+      "covered": 120,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 13,
+        "HYPOTHETICAL_EXACT_SPAN": 1,
+        "OUT_OF_GUIDE_SCOPE": 45,
+        "UNMATCHED_NO_ENTRY": 101,
+        "UNMATCHED_PARTIAL": 4
+      },
+      "hypotheticalStatements": 15,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 45,
+        "UNMATCHED_NO_ENTRY": 120
+      }
+    },
+    "081927-00064-20171019": {
+      "covered": 204,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 31,
+        "HYPOTHETICAL_EXACT_SPAN": 2,
+        "OUT_OF_GUIDE_SCOPE": 28,
+        "UNMATCHED_NO_ENTRY": 169
+      },
+      "hypotheticalStatements": 35,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 28,
+        "UNMATCHED_NO_ENTRY": 204
+      }
+    },
+    "087290-00035-20220824": {
+      "covered": 183,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 27,
+        "HYPOTHETICAL_EXACT_SPAN": 1,
+        "OUT_OF_GUIDE_SCOPE": 132,
+        "UNMATCHED_NO_ENTRY": 150,
+        "UNMATCHED_PARTIAL": 4
+      },
+      "hypotheticalStatements": 29,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 132,
+        "UNMATCHED_NO_ENTRY": 183
+      }
+    },
+    "089167-00098-20210802": {
+      "covered": 155,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 21,
+        "HYPOTHETICAL_EXACT_SPAN": 3,
+        "OUT_OF_GUIDE_SCOPE": 15,
+        "UNMATCHED_NO_ENTRY": 126,
+        "UNMATCHED_PARTIAL": 2
+      },
+      "hypotheticalStatements": 27,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 15,
+        "UNMATCHED_NO_ENTRY": 155
+      }
+    },
+    "089432-00001-20250821": {
+      "covered": 214,
+      "hypothetical": {
+        "HYPOTHETICAL_EXACT": 26,
+        "HYPOTHETICAL_EXACT_SPAN": 5,
+        "OUT_OF_GUIDE_SCOPE": 24,
+        "UNMATCHED_NO_ENTRY": 175,
+        "UNMATCHED_PARTIAL": 3
+      },
+      "hypotheticalStatements": 36,
+      "strict": {
+        "OUT_OF_GUIDE_SCOPE": 24,
+        "UNMATCHED_NO_ENTRY": 214
+      }
+    }
+  },
+  "processingFailures": [],
+  "runId": "da9c27e42cdced80",
+  "schemaVersion": "1.0.0",
+  "unmatchedStatusCounts": {
+    "OUT_OF_GUIDE_SCOPE": 1397,
+    "UNMATCHED_NO_ENTRY": 3399
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "task-completion-checks",
+      "description": "After a spec task, run the test suite, Spanish literal guard, forbidden-construct scan, guide provenance, G1 results integrity and .kiro structure check.",
+      "trigger": "PostTaskExec",
+      "action": { "type": "command", "command": "python scripts/kiro_hook.py task-complete" },
+      "timeout": 600,
+      "enabled": true
+    },
+    {
+      "name": "g1-regression-after-task",
+      "description": "After a spec task, run the G1 regression benchmark only if gold annotations and baseline.json exist. Otherwise reports SKIPPED (not run).",
+      "trigger": "PostTaskExec",
+      "action": { "type": "command", "command": "python scripts/kiro_hook.py g1-regression" },
+      "timeout": 900,
+      "enabled": true
+    }
+  ]
+}

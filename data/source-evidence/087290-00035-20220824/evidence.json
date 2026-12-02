@@ -1,0 +1,2999 @@
+{
+  "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+  "counts": {
+    "crops": 70,
+    "englishBoxOk": 35,
+    "englishBoxUnavailable": 0,
+    "occurrences": 35,
+    "pageImages": 8,
+    "spanishBoxOk": 35,
+    "spanishBoxUnavailable": 0
+  },
+  "documents": [
+    {
+      "approvalNotationDate": null,
+      "container": {
+        "fileName": "087290-00035-20220824.pdf",
+        "pageCount": 49,
+        "pageRange": [
+          1,
+          40
+        ],
+        "sha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/087290-00035-20220824.pdf"
+      },
+      "documentDate": "2022-08-24",
+      "documentId": "087290-00035-20220824-main-2022-08-24",
+      "kind": "MAIN_LABEL_FILE",
+      "pageContentDigest": {
+        "algorithm": "ev-page-content-sha256",
+        "definition": "sha256 of portable-canonical JSON {containerSha256, pages:[{page, contentSha256}]}, where contentSha256 is the SHA-256 of the page's decoded content streams in order (pdfminer). Covers page content streams, not shared resources.",
+        "isOriginalFileHash": false,
+        "pages": [
+          1,
+          40
+        ],
+        "role": "DERIVED_SECONDARY_IDENTIFIER",
+        "sha256": "b129a842eeb84e0f3acf396412beed9b1897544cfd2d2f3be3484acb8ee17d14",
+        "version": 1
+      },
+      "separateOriginalFile": {
+        "candidates": [],
+        "note": "No separately sourced original file is held locally; no original-file hash is recorded.",
+        "sha256": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "workerAccess": "ALLOWED"
+    },
+    {
+      "approvalNotationDate": "2018-11-14",
+      "container": {
+        "fileName": "087290-00035-20220824.pdf",
+        "pageCount": 49,
+        "pageRange": [
+          41,
+          49
+        ],
+        "sha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/087290-00035-20220824.pdf"
+      },
+      "documentDate": "2018-08-31",
+      "documentId": "087290-00035-20220824-supplement-2018-08-31",
+      "kind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "pageContentDigest": {
+        "algorithm": "ev-page-content-sha256",
+        "definition": "sha256 of portable-canonical JSON {containerSha256, pages:[{page, contentSha256}]}, where contentSha256 is the SHA-256 of the page's decoded content streams in order (pdfminer). Covers page content streams, not shared resources.",
+        "isOriginalFileHash": false,
+        "pages": [
+          41,
+          49
+        ],
+        "role": "DERIVED_SECONDARY_IDENTIFIER",
+        "sha256": "693d28dc27770a844b32b97e7e2840a7602c6e913843d341aedfaaf716de5dcb",
+        "version": 1
+      },
+      "separateOriginalFile": {
+        "candidates": [
+          {
+            "acceptedDate": "2018-11-14",
+            "basis": "listed in the frozen PPLS record with an accepted date equal to the supplement's approval notation",
+            "pdffile": "087290-00035-20181114.pdf",
+            "retrieved": false,
+            "sha256": null,
+            "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/087290-00035-20181114.pdf"
+          }
+        ],
+        "note": "No separately sourced original file is held locally; no original-file hash is recorded.",
+        "sha256": null,
+        "status": "NOT_AVAILABLE"
+      },
+      "workerAccess": "REVIEWER_ONLY"
+    }
+  ],
+  "inputs": {
+    "packetCsv": "reports/release/source-candidates/087290-00035-20220824/row-candidates.csv",
+    "packetCsvSha256": "1596271e312b4c216aed72e300d18add32dc771c93095f0fcb1e09b3b9273fd7",
+    "sourcePdf": "benchmark/g1/corpus/pdfs/087290-00035-20220824.pdf (read only)",
+    "sourcePdfSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6"
+  },
+  "labelFileId": "087290-00035-20220824",
+  "manifestSha256": "5acd1492257317175bf654c7d3299cea2f7365511423df42bde1ce3b723cf425",
+  "notice": "English crops are worker-publishable evidence. Spanish crops are restricted reviewer evidence for associations that are HUMAN_REVIEW_REQUIRED; they are not approved content and must not be shown to workers.",
+  "occurrences": [
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "1d00ece7e4760718937c890a66fab386b92e9abce4f750ed4d5b0b61126c7e3f",
+      "english": {
+        "bbox": [
+          72.28,
+          119.48,
+          228.1,
+          219.91
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 19400,
+          "cropBox": [
+            69.28,
+            116.48,
+            231.1,
+            222.91
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p42-T1-R02.png",
+          "pixels": [
+            323,
+            212
+          ],
+          "sha256": "28b78f19a37a441d6efff2ed1fe135c983f9f0eb35f279fba3bca7b249f5e4b1"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "72d0b6abd888dc2e368b510a50c1aed58fcf14b325843e7de402710e4be15f0e",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-42.png",
+        "sha256": "cb45aff9764179e57c050c1681a03e9e2974093c8f0b1a9b18305371b4cd9d5e"
+      },
+      "pageNumber": 42,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p42-T1-R02",
+      "pdfPageIndex": 41,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 2,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          228.1,
+          119.48,
+          384.18,
+          219.91
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 22670,
+          "cropBox": [
+            225.1,
+            116.48,
+            387.18,
+            222.91
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p42-T1-R02.png",
+          "pixels": [
+            323,
+            212
+          ],
+          "sha256": "451a6fb6f3efe26706399fff1c341e4bc447a78dfa8d81a72acf96d6c012622e"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "f760f2c3bb8ad300c281537028b3cd415bf6797c5f6a6e62bf140834dae7e42c",
+      "english": {
+        "bbox": [
+          72.28,
+          219.9,
+          228.1,
+          320.51
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 4320,
+          "cropBox": [
+            69.28,
+            216.9,
+            231.1,
+            323.51
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p42-T1-R03.png",
+          "pixels": [
+            323,
+            213
+          ],
+          "sha256": "941d8e41df9bf4e1457e5484a65edf8f76d5906ef78f5ea22f9bcda896a0c858"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "1a9d24124fdea1e7ba9aef74b51864d380d0646ecc9a5cd2d8534042ca2e647c",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-42.png",
+        "sha256": "cb45aff9764179e57c050c1681a03e9e2974093c8f0b1a9b18305371b4cd9d5e"
+      },
+      "pageNumber": 42,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p42-T1-R03",
+      "pdfPageIndex": 41,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 3,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          228.1,
+          219.9,
+          384.18,
+          320.51
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 7558,
+          "cropBox": [
+            225.1,
+            216.9,
+            387.18,
+            323.51
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p42-T1-R03.png",
+          "pixels": [
+            323,
+            213
+          ],
+          "sha256": "491a09dee7e7470a9b0751e0ec4d2fa05eaa91a972d2347634400389ac1621a0"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "313ae5620ffa28e8543e9331f99ee4f508ca44e965f3691e2941159b0d7acd6c",
+      "english": {
+        "bbox": [
+          72.28,
+          320.5,
+          228.1,
+          420.87
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 9241,
+          "cropBox": [
+            69.28,
+            317.5,
+            231.1,
+            423.87
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p42-T1-R04.png",
+          "pixels": [
+            323,
+            212
+          ],
+          "sha256": "a0a17ff3ce30ce19de52594a3a373e4b794daf688addd79aa2fc38328ffc79ac"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "3441806d41a784fd4b3bf78e2037e864840b353c900fde1513670c352cda9a30",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-42.png",
+        "sha256": "cb45aff9764179e57c050c1681a03e9e2974093c8f0b1a9b18305371b4cd9d5e"
+      },
+      "pageNumber": 42,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p42-T1-R04",
+      "pdfPageIndex": 41,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 4,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          228.1,
+          320.5,
+          384.18,
+          420.87
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 11349,
+          "cropBox": [
+            225.1,
+            317.5,
+            387.18,
+            423.87
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p42-T1-R04.png",
+          "pixels": [
+            323,
+            212
+          ],
+          "sha256": "ec6f88e24d87695ab24704fa668b392a3bc6335cafe577e01c1f36f526ea640e"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "881fa20df6c3019f1d085719242d54e65595b1121c5b85c6a5b028adb2bcbba7",
+      "english": {
+        "bbox": [
+          72.28,
+          420.86,
+          228.1,
+          521.22
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 11055,
+          "cropBox": [
+            69.28,
+            417.86,
+            231.1,
+            524.22
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p42-T1-R05.png",
+          "pixels": [
+            323,
+            212
+          ],
+          "sha256": "ba0c261dc5b764520acc0d4cb955a27a7cc3cc90ba8defb98a2968f73c20c6e5"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "5b27838aa0778a99d55020faae86c5bd72aa830374218856df417f383613ddf2",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-42.png",
+        "sha256": "cb45aff9764179e57c050c1681a03e9e2974093c8f0b1a9b18305371b4cd9d5e"
+      },
+      "pageNumber": 42,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p42-T1-R05",
+      "pdfPageIndex": 41,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 5,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          228.1,
+          420.86,
+          384.18,
+          521.22
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 12361,
+          "cropBox": [
+            225.1,
+            417.86,
+            387.18,
+            524.22
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p42-T1-R05.png",
+          "pixels": [
+            323,
+            212
+          ],
+          "sha256": "0842ed3eb9c0596800c16a11abf95306e842053b8594f9e09205daef35affc64"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "01f7d2413d4a3708f9fd4eac15f8426d1c8e10d79ff06dd4f13d6ab48aeabd97",
+      "english": {
+        "bbox": [
+          72.28,
+          521.21,
+          228.1,
+          621.8
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 23537,
+          "cropBox": [
+            69.28,
+            518.21,
+            231.1,
+            624.8
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p42-T1-R06.png",
+          "pixels": [
+            323,
+            212
+          ],
+          "sha256": "d642829f16026838b6b7da8dcaac8a9ca17ed1885c9c8ac78317acc77f02cece"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "816386d0b909f71cf2438a98890e654831d6e281bf80a0a82fb0f9d87d974247",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-42.png",
+        "sha256": "cb45aff9764179e57c050c1681a03e9e2974093c8f0b1a9b18305371b4cd9d5e"
+      },
+      "pageNumber": 42,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p42-T1-R06",
+      "pdfPageIndex": 41,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 6,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          228.1,
+          521.21,
+          384.18,
+          621.8
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 21754,
+          "cropBox": [
+            225.1,
+            518.21,
+            387.18,
+            624.8
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p42-T1-R06.png",
+          "pixels": [
+            323,
+            212
+          ],
+          "sha256": "9b65efb188d432bf5f4a7e8ea36b14b561f71b0123ec8db4acb2a976c337b25c"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "b06c15391954803d05ea4850d8e9d22be401001afc8536c2053d97f1c81d332f",
+      "english": {
+        "bbox": [
+          72.26,
+          90.02,
+          228.1,
+          190.4
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 9525,
+          "cropBox": [
+            69.26,
+            89.66,
+            231.1,
+            193.4
+          ],
+          "marginClipped": true,
+          "path": "crops/en/087290-00035-20220824-p43-T1-R01.png",
+          "pixels": [
+            323,
+            206
+          ],
+          "sha256": "82bd8404844119be825d3d08971a37f42746b756a491927eb7a618df697f7fc7"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "8d191de0cbf545eace519f351f4a3117f3ee98c447486f772283a6e6d4251d74",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-43.png",
+        "sha256": "21cb1a380c8ad13c9376c29a1e81b1bc2ee5940ca38020c541650c6574e72bae"
+      },
+      "pageNumber": 43,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p43-T1-R01",
+      "pdfPageIndex": 42,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 1,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          228.1,
+          90.02,
+          384.18,
+          190.4
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 10190,
+          "cropBox": [
+            225.1,
+            89.66,
+            387.18,
+            193.4
+          ],
+          "marginClipped": true,
+          "path": "crops/es/087290-00035-20220824-p43-T1-R01.png",
+          "pixels": [
+            323,
+            206
+          ],
+          "sha256": "bdde8fa6b09bb9594c3e62cac8df6ecd69ab678afcaf5a4c4fb4e39863c15ab4"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "3dff20dba32e15e05e4633455fb611897746eb5f361da5c4fb5e708d7667f668",
+      "english": {
+        "bbox": [
+          40.85,
+          88.01,
+          274.69,
+          286.04
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 78359,
+          "cropBox": [
+            37.85,
+            85.01,
+            277.69,
+            289.04
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p44-T1-R02.png",
+          "pixels": [
+            479,
+            407
+          ],
+          "sha256": "b5ab8c78e156527cc11262b961fb9c5d1571adaf42f531c0c5d8c7fff2dad20b"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "73f14e5a93f5e4ea9717e583eeb9dce101e82e96232110dbc71b54d5b1547676",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-44.png",
+        "sha256": "b64631b7f40d6d6fb5b797bb25dfb1d397da127f2406396ff14141afb0b372bf"
+      },
+      "pageNumber": 44,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p44-T1-R02",
+      "pdfPageIndex": 43,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 2,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          88.01,
+          508.51,
+          286.04
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 86718,
+          "cropBox": [
+            271.68,
+            85.01,
+            511.51,
+            289.04
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p44-T1-R02.png",
+          "pixels": [
+            479,
+            407
+          ],
+          "sha256": "acc2847a5ed83ff0738a9a7bca9428e4b09e1047328c71c2c1d977bd41be2bd9"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "c80e3b1ad163fbfd8d0bfc385b8d30115fb171bbbf0e3b7c287e7445c28f9a47",
+      "english": {
+        "bbox": [
+          46.1,
+          286.03,
+          191.12,
+          304.91
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 4825,
+          "cropBox": [
+            43.1,
+            283.03,
+            194.12,
+            307.43
+          ],
+          "marginClipped": true,
+          "path": "crops/en/087290-00035-20220824-p44-T1-R03.png",
+          "pixels": [
+            301,
+            47
+          ],
+          "sha256": "c1d2d1880423d2ab3d00bc3c2f26e6d8b9a069c2cc6e5963b7b44a1720599953"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "18d8a27d0f3fe4bc8d18ae3053dd556c140d8fdbbb8970f2b0356d56e8cfa6a5",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-44.png",
+        "sha256": "b64631b7f40d6d6fb5b797bb25dfb1d397da127f2406396ff14141afb0b372bf"
+      },
+      "pageNumber": 44,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p44-T1-R03",
+      "pdfPageIndex": 43,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 3,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          196.63,
+          286.03,
+          352.66,
+          323.75
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 7617,
+          "cropBox": [
+            193.63,
+            283.03,
+            355.66,
+            326.75
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p44-T1-R03.png",
+          "pixels": [
+            323,
+            86
+          ],
+          "sha256": "3a3bacc9295c51714b543274065911f143a4453f2643c20a20a609b72f2b5b17"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "d437322a56f720aa54cf6c807dc7dfa459a955b3ff9100f3a1e7c8d7a70ed583",
+      "english": {
+        "bbox": [
+          40.85,
+          323.74,
+          196.64,
+          464.07
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 32310,
+          "cropBox": [
+            37.85,
+            320.74,
+            199.64,
+            467.07
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p44-T1-R05.png",
+          "pixels": [
+            323,
+            292
+          ],
+          "sha256": "e7ff779c684340613c8450183187b2f69c827b4a0e8140415d31f27bfb47dfbd"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "586e9ac645539a9796fcbf0a7e138122419d6bdc6c28efb5dc57e36f7621f632",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-44.png",
+        "sha256": "b64631b7f40d6d6fb5b797bb25dfb1d397da127f2406396ff14141afb0b372bf"
+      },
+      "pageNumber": 44,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p44-T1-R05",
+      "pdfPageIndex": 43,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 5,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          196.63,
+          323.74,
+          352.66,
+          464.07
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 34661,
+          "cropBox": [
+            193.63,
+            320.74,
+            355.66,
+            467.07
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p44-T1-R05.png",
+          "pixels": [
+            323,
+            292
+          ],
+          "sha256": "d2309a7e4bd0b29839e12efcadd226f22f7b82668aec8103adffd3380936c6fe"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "f760f2c3bb8ad300c281537028b3cd415bf6797c5f6a6e62bf140834dae7e42c",
+      "english": {
+        "bbox": [
+          40.85,
+          464.06,
+          196.64,
+          567.32
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 4362,
+          "cropBox": [
+            37.85,
+            461.06,
+            199.64,
+            570.32
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p44-T1-R06.png",
+          "pixels": [
+            323,
+            217
+          ],
+          "sha256": "2600758d51e99c01c0152959062cbe1c9fa7daeb32333c0f8489730d66bca561"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "1a9d24124fdea1e7ba9aef74b51864d380d0646ecc9a5cd2d8534042ca2e647c",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-44.png",
+        "sha256": "b64631b7f40d6d6fb5b797bb25dfb1d397da127f2406396ff14141afb0b372bf"
+      },
+      "pageNumber": 44,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p44-T1-R06",
+      "pdfPageIndex": 43,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 6,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          196.63,
+          464.06,
+          352.66,
+          567.32
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 8180,
+          "cropBox": [
+            193.63,
+            461.06,
+            355.66,
+            570.32
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p44-T1-R06.png",
+          "pixels": [
+            323,
+            217
+          ],
+          "sha256": "2c5d8cb536ecd2f44ccd2a4d1e52788212c26978ceb73e50eff1eb09ba79e4bf"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "313ae5620ffa28e8543e9331f99ee4f508ca44e965f3691e2941159b0d7acd6c",
+      "english": {
+        "bbox": [
+          40.85,
+          567.31,
+          196.64,
+          670.31
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 9200,
+          "cropBox": [
+            37.85,
+            564.31,
+            199.64,
+            673.31
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p44-T1-R07.png",
+          "pixels": [
+            323,
+            217
+          ],
+          "sha256": "fbd63c44a0556c14dfc5e9a96be1b769dfe603909aa1bd603fa77442db6d5e1a"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "ab67d41c308e68b20d376b0fc5f9008bd436487a0fbc312c59423d3d1248c497",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-44.png",
+        "sha256": "b64631b7f40d6d6fb5b797bb25dfb1d397da127f2406396ff14141afb0b372bf"
+      },
+      "pageNumber": 44,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p44-T1-R07",
+      "pdfPageIndex": 43,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 7,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          196.63,
+          567.31,
+          352.66,
+          670.31
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 10555,
+          "cropBox": [
+            193.63,
+            564.31,
+            355.66,
+            673.31
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p44-T1-R07.png",
+          "pixels": [
+            323,
+            217
+          ],
+          "sha256": "0a3f99e099426ae9dcda0e5c37b6df47f5cd6ea1bba2d1da47868a734f7dc706"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "881fa20df6c3019f1d085719242d54e65595b1121c5b85c6a5b028adb2bcbba7",
+      "english": {
+        "bbox": [
+          40.83,
+          62.66,
+          196.63,
+          165.66
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 11375,
+          "cropBox": [
+            37.83,
+            62.3,
+            199.63,
+            168.66
+          ],
+          "marginClipped": true,
+          "path": "crops/en/087290-00035-20220824-p45-T1-R01.png",
+          "pixels": [
+            323,
+            212
+          ],
+          "sha256": "66e25e7f7223f6f8bbdb595fa523370cf6d67b43fe076086525f6b1051023441"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "84057a66f6aa89b4f764982ec15eeb0c01814e6e2dbeca7355b82394ad3fae84",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-45.png",
+        "sha256": "2886f8bf49b3bfaa6fc1a9883454781f70fe9e313e0ba956849dc34fcc656dbc"
+      },
+      "pageNumber": 45,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p45-T1-R01",
+      "pdfPageIndex": 44,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 1,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          196.63,
+          62.66,
+          352.71,
+          165.66
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 13424,
+          "cropBox": [
+            193.63,
+            62.3,
+            355.71,
+            168.66
+          ],
+          "marginClipped": true,
+          "path": "crops/es/087290-00035-20220824-p45-T1-R01.png",
+          "pixels": [
+            323,
+            212
+          ],
+          "sha256": "cad1ebaed898938abe3ba7377380d339aa89f55bb258432053023322fe959328"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "01f7d2413d4a3708f9fd4eac15f8426d1c8e10d79ff06dd4f13d6ab48aeabd97",
+      "english": {
+        "bbox": [
+          40.83,
+          165.65,
+          196.63,
+          268.67
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 23551,
+          "cropBox": [
+            37.83,
+            162.65,
+            199.63,
+            271.67
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p45-T1-R02.png",
+          "pixels": [
+            323,
+            217
+          ],
+          "sha256": "e2e18f866540f6e99f9735f43b1060a4d4254c813789bf1dd3654bac56a95d2c"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "816386d0b909f71cf2438a98890e654831d6e281bf80a0a82fb0f9d87d974247",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-45.png",
+        "sha256": "2886f8bf49b3bfaa6fc1a9883454781f70fe9e313e0ba956849dc34fcc656dbc"
+      },
+      "pageNumber": 45,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p45-T1-R02",
+      "pdfPageIndex": 44,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 2,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          196.63,
+          165.65,
+          352.71,
+          268.67
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 21404,
+          "cropBox": [
+            193.63,
+            162.65,
+            355.71,
+            271.67
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p45-T1-R02.png",
+          "pixels": [
+            323,
+            217
+          ],
+          "sha256": "48ecdf1dca0a717a648217b1bf07030af23ce6c3d2bd721cb6f509b4b429ed0a"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "b06c15391954803d05ea4850d8e9d22be401001afc8536c2053d97f1c81d332f",
+      "english": {
+        "bbox": [
+          40.83,
+          268.66,
+          196.63,
+          371.89
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 9563,
+          "cropBox": [
+            37.83,
+            265.66,
+            199.63,
+            374.89
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p45-T1-R03.png",
+          "pixels": [
+            323,
+            217
+          ],
+          "sha256": "a9a9e2cc7f3f3dcbeabed70f426397c125022c11d6876d3eac184648280ee08e"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "8d191de0cbf545eace519f351f4a3117f3ee98c447486f772283a6e6d4251d74",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-45.png",
+        "sha256": "2886f8bf49b3bfaa6fc1a9883454781f70fe9e313e0ba956849dc34fcc656dbc"
+      },
+      "pageNumber": 45,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p45-T1-R03",
+      "pdfPageIndex": 44,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 3,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          196.63,
+          268.66,
+          352.71,
+          371.89
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 10524,
+          "cropBox": [
+            193.63,
+            265.66,
+            355.71,
+            374.89
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p45-T1-R03.png",
+          "pixels": [
+            323,
+            217
+          ],
+          "sha256": "837af64ad4717e8eefa04587d51bf3c6bf8f6e7475ba6568f13e53c8f55efdaf"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "99f9393f15980b6934d5f72698f3f6e7dc80c3f12849c5e4781984c848a5f74a",
+      "english": {
+        "bbox": [
+          40.83,
+          371.88,
+          274.69,
+          438.99
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 17582,
+          "cropBox": [
+            37.83,
+            368.88,
+            277.69,
+            441.99
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p45-T1-R04.png",
+          "pixels": [
+            479,
+            145
+          ],
+          "sha256": "1b29f976d35f6d7b106a255e14066a91efd3a9c17c2942890cb1ec8801a459de"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "4917139da0ced3de69ea2c20fa6b17e8a25a928300ac4d2ef9cdae667d2ff6dc",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-45.png",
+        "sha256": "2886f8bf49b3bfaa6fc1a9883454781f70fe9e313e0ba956849dc34fcc656dbc"
+      },
+      "pageNumber": 45,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p45-T1-R04",
+      "pdfPageIndex": 44,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 4,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          371.88,
+          508.53,
+          438.99
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 20280,
+          "cropBox": [
+            271.68,
+            368.88,
+            511.53,
+            441.99
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p45-T1-R04.png",
+          "pixels": [
+            479,
+            145
+          ],
+          "sha256": "1bf1f5c774a72fe125096fbb78720dfbb5fba6aeb7732fa2d4b6e0b582e485bf"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "d5a8645a014f3d29e93a9d48cd64ff0630fbe419214dc2d22f1de977f5845262",
+      "english": {
+        "bbox": [
+          46.1,
+          438.98,
+          269.17,
+          462.03
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 3992,
+          "cropBox": [
+            43.1,
+            435.98,
+            272.17,
+            465.03
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p45-T1-R05.png",
+          "pixels": [
+            457,
+            58
+          ],
+          "sha256": "a4c067bb85c47378bda931cc9cc8537b33522cf187ecbaa03166e5b630848268"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "0f7b6e6c341e06ba27cd29c7219dcb0d9c4f885423e9cb4a8b409c92f8c2e187",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-45.png",
+        "sha256": "2886f8bf49b3bfaa6fc1a9883454781f70fe9e313e0ba956849dc34fcc656dbc"
+      },
+      "pageNumber": 45,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p45-T1-R05",
+      "pdfPageIndex": 44,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 5,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          279.96,
+          438.98,
+          503.03,
+          462.03
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 3893,
+          "cropBox": [
+            276.96,
+            435.98,
+            506.03,
+            465.03
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p45-T1-R05.png",
+          "pixels": [
+            458,
+            58
+          ],
+          "sha256": "d9f1d50fed4edb8ec7a67fe21e7a23bc6f76ac4b90348e565fbe3bdd3025c53b"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "01a4b79706257e6f2e2fb1fcf4086f78d4d49526509d564916597b416289a74e",
+      "english": {
+        "bbox": [
+          40.83,
+          462.02,
+          274.69,
+          515.22
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 13159,
+          "cropBox": [
+            37.83,
+            459.02,
+            277.69,
+            518.22
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p45-T1-R06.png",
+          "pixels": [
+            479,
+            117
+          ],
+          "sha256": "d555b530245d332e3c8851e98ee4aab99b25082922353385de00771457f0d7de"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "3b440f26fd2108641ff379fa7214e546d30e53720bbec92459a62ed3f1ad088c",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-45.png",
+        "sha256": "2886f8bf49b3bfaa6fc1a9883454781f70fe9e313e0ba956849dc34fcc656dbc"
+      },
+      "pageNumber": 45,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p45-T1-R06",
+      "pdfPageIndex": 44,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 6,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          462.02,
+          508.53,
+          515.22
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 18294,
+          "cropBox": [
+            271.68,
+            459.02,
+            511.53,
+            518.22
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p45-T1-R06.png",
+          "pixels": [
+            479,
+            117
+          ],
+          "sha256": "16fcd48c8e0bcb6c9ca0f2c817d6192160ae330e743934b888aec4c7689b47af"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "e7cca7c7a3d6c4e2dd9c42593311882b4f591d34dac2a72f462d5520cdfc256d",
+      "english": {
+        "bbox": [
+          40.83,
+          515.21,
+          274.69,
+          612.2
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 29070,
+          "cropBox": [
+            37.83,
+            512.21,
+            277.69,
+            615.2
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p45-T1-R07.png",
+          "pixels": [
+            479,
+            205
+          ],
+          "sha256": "be73534461bf8a832dc3747e233c40394e396f83da2db1a758bc081bfa283bd8"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "b7c53a67d963974745689ab2e650df423e1d89f9f5b9ead5195c29599dc5bee3",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-45.png",
+        "sha256": "2886f8bf49b3bfaa6fc1a9883454781f70fe9e313e0ba956849dc34fcc656dbc"
+      },
+      "pageNumber": 45,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p45-T1-R07",
+      "pdfPageIndex": 44,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 7,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          515.21,
+          508.53,
+          612.2
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 34847,
+          "cropBox": [
+            271.68,
+            512.21,
+            511.53,
+            615.2
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p45-T1-R07.png",
+          "pixels": [
+            479,
+            205
+          ],
+          "sha256": "1ed5dc5389f6f3628644adf46673b6a88d1c854e077da94571110f9f7bd59673"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "c8c8e0e9df87f72c79f32061d6bdc93742ac1d129516c09a8b5b764d97730712",
+      "english": {
+        "bbox": [
+          40.82,
+          62.66,
+          274.69,
+          550.74
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 200135,
+          "cropBox": [
+            37.82,
+            62.3,
+            277.69,
+            553.74
+          ],
+          "marginClipped": true,
+          "path": "crops/en/087290-00035-20220824-p46-T1-R01.png",
+          "pixels": [
+            479,
+            982
+          ],
+          "sha256": "81ee0a9354bfc9f377a72afef90c08cb19e325cc9fd5ce9c035db9d2d0c2320a"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "514a01086926ef9c4085a5da7fe1a0d9793ddd0122877df18d0b875e4d437da2",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-46.png",
+        "sha256": "5588ec6e0ef5a8f7d5ff382bb1d49d87fd38065d66f652cb6f307e1b286443c2"
+      },
+      "pageNumber": 46,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p46-T1-R01",
+      "pdfPageIndex": 45,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 1,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          62.66,
+          526.79,
+          550.74
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 220670,
+          "cropBox": [
+            271.68,
+            59.66,
+            529.79,
+            553.26
+          ],
+          "marginClipped": true,
+          "path": "crops/es/087290-00035-20220824-p46-T1-R01.png",
+          "pixels": [
+            515,
+            986
+          ],
+          "sha256": "1129051370329f738f7bc54f66b88c94f7d6e6be4da535290f96dd0bd469e537"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "953db77478eabee5c86c48b285f6ce24478aafeafc1ef66dc8b12fc0dcdf05ff",
+      "english": {
+        "bbox": [
+          40.82,
+          550.73,
+          274.69,
+          756.49
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 85588,
+          "cropBox": [
+            37.82,
+            547.73,
+            277.69,
+            759.49
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p46-T1-R02.png",
+          "pixels": [
+            479,
+            422
+          ],
+          "sha256": "887a49fde5daa85c1f448257edbfdb0b2e26e4fc117ccbe0068708d8f7113b78"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "70f290e873880049b61c4260d66677787dd1a0a89e49f75f095beffeffa8a23e",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-46.png",
+        "sha256": "5588ec6e0ef5a8f7d5ff382bb1d49d87fd38065d66f652cb6f307e1b286443c2"
+      },
+      "pageNumber": 46,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p46-T1-R02",
+      "pdfPageIndex": 45,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 2,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          550.73,
+          526.79,
+          756.49
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 89106,
+          "cropBox": [
+            271.68,
+            550.37,
+            529.79,
+            759.49
+          ],
+          "marginClipped": true,
+          "path": "crops/es/087290-00035-20220824-p46-T1-R02.png",
+          "pixels": [
+            515,
+            417
+          ],
+          "sha256": "72e7758f68c090996bb1f69508ed18f762024a3ae82d7a0cc6023a774ce82f4e"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "9ed023d934b84e24bf1c78a2f9d8588d60d72bf3959e6776f280c754efba2eca",
+      "english": {
+        "bbox": [
+          40.82,
+          90.97,
+          274.69,
+          140.46
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 17673,
+          "cropBox": [
+            37.82,
+            87.97,
+            277.69,
+            143.46
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p47-T1-R02.png",
+          "pixels": [
+            479,
+            110
+          ],
+          "sha256": "27afabd92e7f51774e6dc5b4a5d34863cf529d865caa4360afae2cd0e081db80"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "79801b8ef7646198f72e0bf2656802a301a9a186f137a21ed57681e266706a69",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-47.png",
+        "sha256": "8fe1986853294583f92597e70afb5dd53a9ba040a8ace8cf3afcdf4635fd93f0"
+      },
+      "pageNumber": 47,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p47-T1-R02",
+      "pdfPageIndex": 46,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 2,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          90.97,
+          526.79,
+          140.46
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 20344,
+          "cropBox": [
+            271.68,
+            90.62,
+            529.79,
+            143.46
+          ],
+          "marginClipped": true,
+          "path": "crops/es/087290-00035-20220824-p47-T1-R02.png",
+          "pixels": [
+            515,
+            104
+          ],
+          "sha256": "06d0547fb1171a435abd70d23eb33f0237dd6876feb1876a102aa96866542c32"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "6d0c14ed77c2cf50fe139d6f4d6aee026101a09e61a33a78f889af76ddc7927d",
+      "english": {
+        "bbox": [
+          40.82,
+          140.45,
+          274.69,
+          176.46
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 10835,
+          "cropBox": [
+            37.82,
+            137.45,
+            277.69,
+            179.46
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p47-T1-R03.png",
+          "pixels": [
+            479,
+            83
+          ],
+          "sha256": "b05f27c4661337710e2dd3d9115e0c53aaa78bc1c9ec08838adfd6e17e794396"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "0b16a40adab59069f17d30ab31a57bbd7cb97114441074f04235c6d2102c1cc8",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-47.png",
+        "sha256": "8fe1986853294583f92597e70afb5dd53a9ba040a8ace8cf3afcdf4635fd93f0"
+      },
+      "pageNumber": 47,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p47-T1-R03",
+      "pdfPageIndex": 46,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 3,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          140.45,
+          526.79,
+          176.46
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 8493,
+          "cropBox": [
+            271.68,
+            137.45,
+            529.79,
+            179.46
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p47-T1-R03.png",
+          "pixels": [
+            515,
+            83
+          ],
+          "sha256": "af4b8fffc9a7dc7dac20c3d8962941c84d5ab87f49d3c1f7838f45fdc9cb46c4"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "7bdb5db3355f18ee83f930a87754696f70fb9cc95f4b337eceed71496c322805",
+      "english": {
+        "bbox": [
+          40.83,
+          62.66,
+          274.69,
+          165.66
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 41702,
+          "cropBox": [
+            37.83,
+            62.3,
+            277.69,
+            168.66
+          ],
+          "marginClipped": true,
+          "path": "crops/en/087290-00035-20220824-p48-T1-R01.png",
+          "pixels": [
+            479,
+            212
+          ],
+          "sha256": "66ca375de823c60f38f3a568de33ae00ac03297ff7c9512b8bdd70c1aabe670c"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "a199fed6f8cd53f38cb00de440afdfe606f20c2876d833125b24b8dc75559eec",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-48.png",
+        "sha256": "60ecda8f632182a185ef3ee1f19f35d38c025f48b0a8b37cc934a6ec9386fc03"
+      },
+      "pageNumber": 48,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p48-T1-R01",
+      "pdfPageIndex": 47,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 1,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          62.66,
+          508.53,
+          165.66
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 41381,
+          "cropBox": [
+            271.68,
+            59.66,
+            511.53,
+            168.66
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p48-T1-R01.png",
+          "pixels": [
+            479,
+            217
+          ],
+          "sha256": "c13a38d6b38d876e03b79a860ad3185ba7b5339ccb084514b47aab2b2163d1a6"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "5bd75418612e20f5ff552de11edc7eff6f3a96132c6acfdb551a04149e94b9b5",
+      "english": {
+        "bbox": [
+          40.83,
+          165.65,
+          274.69,
+          201.68
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 8897,
+          "cropBox": [
+            37.83,
+            162.65,
+            277.69,
+            204.68
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p48-T1-R02.png",
+          "pixels": [
+            479,
+            83
+          ],
+          "sha256": "5ee67bfc8624557a467f54c1602cb8ae7303cdcdb8781d0e91a49826cbe17be1"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "c66e1cb69d24d73e185df57994fc916f944cb85c2731618b5e755ff075586390",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-48.png",
+        "sha256": "60ecda8f632182a185ef3ee1f19f35d38c025f48b0a8b37cc934a6ec9386fc03"
+      },
+      "pageNumber": 48,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p48-T1-R02",
+      "pdfPageIndex": 47,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 2,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          165.65,
+          508.53,
+          201.68
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 9288,
+          "cropBox": [
+            271.68,
+            162.65,
+            511.53,
+            204.68
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p48-T1-R02.png",
+          "pixels": [
+            479,
+            83
+          ],
+          "sha256": "608b695ed9f006fcbcdc917ae0164cfbfaefeb3d62229bfa6e9615de778a974f"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "248d2b1071cb72e6a79a264aaa9fb68676856c7e70742ae41aac0d2d53872d81",
+      "english": {
+        "bbox": [
+          40.83,
+          201.67,
+          274.69,
+          237.68
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 8598,
+          "cropBox": [
+            37.83,
+            198.67,
+            277.69,
+            240.68
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p48-T1-R03.png",
+          "pixels": [
+            479,
+            83
+          ],
+          "sha256": "f5a8c8dde49f57298116fbca85133952e0bbb894a6bc4a4f560b6be67da1e64f"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "23e4238418f276ebd416fd71e4f69f8d96f4a2b8205e9e3cecef4b5bec21b3b5",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-48.png",
+        "sha256": "60ecda8f632182a185ef3ee1f19f35d38c025f48b0a8b37cc934a6ec9386fc03"
+      },
+      "pageNumber": 48,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p48-T1-R03",
+      "pdfPageIndex": 47,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 3,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          201.67,
+          508.53,
+          237.68
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 8949,
+          "cropBox": [
+            271.68,
+            198.67,
+            511.53,
+            240.68
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p48-T1-R03.png",
+          "pixels": [
+            479,
+            83
+          ],
+          "sha256": "7539569cf59b151a2f872ad4cb381879380c181d6d3fc161c31915db1481c32b"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "e6179ffd20869efc182e7f20cdc39c4ad9eff6d844f2c89b428c504fb0bd0ce9",
+      "english": {
+        "bbox": [
+          40.83,
+          237.67,
+          274.69,
+          340.81
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 40449,
+          "cropBox": [
+            37.83,
+            234.67,
+            277.69,
+            343.81
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p48-T1-R04.png",
+          "pixels": [
+            479,
+            217
+          ],
+          "sha256": "741d6cf45410ac9c8f9472deceedc7604a2084582f57578ad0ba350e503da2fa"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "b3f4222c9aec2e739254faade68f43a18abda091a5b4e4af6db2cceb53c0bd7c",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-48.png",
+        "sha256": "60ecda8f632182a185ef3ee1f19f35d38c025f48b0a8b37cc934a6ec9386fc03"
+      },
+      "pageNumber": 48,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p48-T1-R04",
+      "pdfPageIndex": 47,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 4,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          237.67,
+          508.53,
+          340.81
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 44462,
+          "cropBox": [
+            271.68,
+            234.67,
+            511.53,
+            343.81
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p48-T1-R04.png",
+          "pixels": [
+            479,
+            217
+          ],
+          "sha256": "63ed0d4aef5dbf5358f017f87ca6b735d701bdd0f024d1ceca1155b94a3a1989"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "ffa9bf417b5504d1601dc5fc6c640e6c957342d04c225f7b8a716bf1a095691f",
+      "english": {
+        "bbox": [
+          46.1,
+          340.8,
+          269.17,
+          362.41
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 2222,
+          "cropBox": [
+            43.1,
+            337.8,
+            272.17,
+            365.41
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p48-T1-R05.png",
+          "pixels": [
+            457,
+            54
+          ],
+          "sha256": "651e4bfeaacbe78fd49292eaafeb6870ef4ede0312b4357c7c843c102c90cbf3"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "c9761ff9144a4ed6f5dde88244745df23cfa237c28e15507b83f67da3b188a75",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-48.png",
+        "sha256": "60ecda8f632182a185ef3ee1f19f35d38c025f48b0a8b37cc934a6ec9386fc03"
+      },
+      "pageNumber": 48,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p48-T1-R05",
+      "pdfPageIndex": 47,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 5,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          279.96,
+          340.8,
+          503.03,
+          362.41
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 4675,
+          "cropBox": [
+            276.96,
+            337.8,
+            506.03,
+            365.41
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p48-T1-R05.png",
+          "pixels": [
+            458,
+            54
+          ],
+          "sha256": "9c9cb6685345b74d6ace7fee7cf0d7d45fd9ba975822455d482168650f6a9fc1"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "a024ca1fe1effa7e49ca4643dab6ab41d95e595cabe25f0b5f9871e7b6ea1c86",
+      "english": {
+        "bbox": [
+          40.83,
+          362.4,
+          274.69,
+          537.54
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 65711,
+          "cropBox": [
+            37.83,
+            359.4,
+            277.69,
+            540.54
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p48-T1-R06.png",
+          "pixels": [
+            479,
+            362
+          ],
+          "sha256": "8204834cdc0d5731c5ab7a15780850947495a4932b86350d1ccbd1465cd5adb6"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "5b8918ac7ffb726ecb519e1a3b0b01a917ae57b6282c2fcf4cec0761d9847cf2",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-48.png",
+        "sha256": "60ecda8f632182a185ef3ee1f19f35d38c025f48b0a8b37cc934a6ec9386fc03"
+      },
+      "pageNumber": 48,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p48-T1-R06",
+      "pdfPageIndex": 47,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 6,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          362.4,
+          508.53,
+          537.54
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 75981,
+          "cropBox": [
+            271.68,
+            359.4,
+            511.53,
+            540.54
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p48-T1-R06.png",
+          "pixels": [
+            479,
+            362
+          ],
+          "sha256": "7593d9327f73f64f03db7fcabc5e30d36ab54a14aa16b1eef672fe41542f9138"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "ebf787c44637abf3966014507df151648375570f2808c8689e2c5f48f65d644a",
+      "english": {
+        "bbox": [
+          40.83,
+          537.53,
+          274.69,
+          648.71
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 36740,
+          "cropBox": [
+            37.83,
+            534.53,
+            277.69,
+            651.71
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p48-T1-R07.png",
+          "pixels": [
+            479,
+            233
+          ],
+          "sha256": "5b26947ae2777275f0b2ef52b8371e578facdf103b7712befd13cb17fd8316fa"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "181982ed7b0850e84a80a67ee63be3425ed6a2346c300b8d5c00c8c88eb02f8b",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-48.png",
+        "sha256": "60ecda8f632182a185ef3ee1f19f35d38c025f48b0a8b37cc934a6ec9386fc03"
+      },
+      "pageNumber": 48,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p48-T1-R07",
+      "pdfPageIndex": 47,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 7,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          537.53,
+          508.53,
+          648.71
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 45504,
+          "cropBox": [
+            271.68,
+            534.53,
+            511.53,
+            651.71
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p48-T1-R07.png",
+          "pixels": [
+            479,
+            233
+          ],
+          "sha256": "9808b395606f9a6598f08213d8f056f96efbc95fb3633580767c0f576464956b"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "98d1efcd424c2263510ca249a66af19c9ba0c3f38646a704e8e993eac4334af9",
+      "english": {
+        "bbox": [
+          40.83,
+          648.7,
+          274.69,
+          756.01
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 35358,
+          "cropBox": [
+            37.83,
+            645.7,
+            277.69,
+            759.01
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p48-T1-R08.png",
+          "pixels": [
+            479,
+            226
+          ],
+          "sha256": "d37d9cb1f58751803cd8efb207795490e17efe727bc5563926bd432d6a6c9a48"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "64d64ed44b00c9326e3a6379920fb381495583a73a57340070dd898ea13706ac",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-48.png",
+        "sha256": "60ecda8f632182a185ef3ee1f19f35d38c025f48b0a8b37cc934a6ec9386fc03"
+      },
+      "pageNumber": 48,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p48-T1-R08",
+      "pdfPageIndex": 47,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 8,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          648.7,
+          508.53,
+          756.01
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 48228,
+          "cropBox": [
+            271.68,
+            645.7,
+            511.53,
+            759.01
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p48-T1-R08.png",
+          "pixels": [
+            479,
+            226
+          ],
+          "sha256": "6cef012cb09173157359be5e7138d25aada3800354906424a665b075360e4d7a"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "6acad1fd390f46039128226bf92a1aff3e8eea62bed9248b72e9a4e9dfb535f3",
+      "english": {
+        "bbox": [
+          40.82,
+          92.65,
+          274.69,
+          254.72
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 58871,
+          "cropBox": [
+            37.82,
+            89.65,
+            277.69,
+            257.72
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p49-T1-R02.png",
+          "pixels": [
+            479,
+            335
+          ],
+          "sha256": "05164d22f3faab9e50014e32f067b43afb095e66d97e55f6d45bfe6c77dd2f5f"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "23be39eecc510fa8fe4fb1feae28b492e209c6359bbd98783f1c8573e245224d",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-49.png",
+        "sha256": "b5101b95b7cbec9107d10eb0e9650c5d0c323aef20c9175e0b191d4bdbe5102b"
+      },
+      "pageNumber": 49,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p49-T1-R02",
+      "pdfPageIndex": 48,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 2,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          92.65,
+          508.55,
+          254.72
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 69480,
+          "cropBox": [
+            271.68,
+            89.65,
+            511.55,
+            257.72
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p49-T1-R02.png",
+          "pixels": [
+            479,
+            335
+          ],
+          "sha256": "4adcbe2c7b33acbc9aaa21da3601c15a483636dcf9d0aa658c75556c7f2da9b4"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "b3824d54e33c380b54ad830b9561e0acc9846e23e1a5728cdfe1f62b74d65f82",
+      "english": {
+        "bbox": [
+          40.82,
+          254.71,
+          274.69,
+          314.99
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 18540,
+          "cropBox": [
+            37.82,
+            251.71,
+            277.69,
+            317.99
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p49-T1-R03.png",
+          "pixels": [
+            479,
+            131
+          ],
+          "sha256": "f7e87d00165d96c0c879ab137e1d0f9575e5c952aca1cbb0fd9e6f1f5b909f05"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "4bd022bb663d7f59b18443d27d41fe610a6de6b153b20d3d86b4c7ca97dc2aef",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-49.png",
+        "sha256": "b5101b95b7cbec9107d10eb0e9650c5d0c323aef20c9175e0b191d4bdbe5102b"
+      },
+      "pageNumber": 49,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p49-T1-R03",
+      "pdfPageIndex": 48,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 3,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          254.71,
+          508.55,
+          314.99
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 20095,
+          "cropBox": [
+            271.68,
+            251.71,
+            511.55,
+            317.99
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p49-T1-R03.png",
+          "pixels": [
+            479,
+            131
+          ],
+          "sha256": "34a7f59e9f73bde9812294f17a0957b7464cbc1596fc1e2df7faf015fddb3d0f"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "3b2492ecb49011c5794c3c8bf1dee01859b0b1a89b67e03d4d7c717ab6173e1f",
+      "english": {
+        "bbox": [
+          40.82,
+          314.98,
+          274.69,
+          349.09
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 8676,
+          "cropBox": [
+            37.82,
+            311.98,
+            277.69,
+            352.09
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p49-T1-R04.png",
+          "pixels": [
+            479,
+            80
+          ],
+          "sha256": "65c81720268973b0a0cce51d9d5814e1d5f3b92e1fefe05b0edf29ea6ed5dc7f"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "3694a2ce8a00e489add43d7525bb12d377b0039ffbb813645043540986d4f692",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-49.png",
+        "sha256": "b5101b95b7cbec9107d10eb0e9650c5d0c323aef20c9175e0b191d4bdbe5102b"
+      },
+      "pageNumber": 49,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p49-T1-R04",
+      "pdfPageIndex": 48,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 4,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          314.98,
+          508.55,
+          349.09
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 10263,
+          "cropBox": [
+            271.68,
+            311.98,
+            511.55,
+            352.09
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p49-T1-R04.png",
+          "pixels": [
+            479,
+            80
+          ],
+          "sha256": "1d42f4b8919ad957124aac0da9ac3657a94f2c734bc0881ca4bbc13fb27aa766"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "84dcccc60b40a33dafcf342cd470eac1a46c3614e7fb34c295c41020ed1506b9",
+      "english": {
+        "bbox": [
+          40.82,
+          349.08,
+          274.69,
+          424.71
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 29388,
+          "cropBox": [
+            37.82,
+            346.08,
+            277.69,
+            427.71
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p49-T1-R05.png",
+          "pixels": [
+            479,
+            162
+          ],
+          "sha256": "bcf604d1f50e1467496b2cb238e1165b7526da06a082b66f0161e80133dee784"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "fb81540d4d731ac6dd33745941a3f8f43d21c06c37bada0589bc2faf6e86ff15",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-49.png",
+        "sha256": "b5101b95b7cbec9107d10eb0e9650c5d0c323aef20c9175e0b191d4bdbe5102b"
+      },
+      "pageNumber": 49,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p49-T1-R05",
+      "pdfPageIndex": 48,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 5,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          349.08,
+          508.55,
+          424.71
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 32859,
+          "cropBox": [
+            271.68,
+            346.08,
+            511.55,
+            427.71
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p49-T1-R05.png",
+          "pixels": [
+            479,
+            162
+          ],
+          "sha256": "35cc636552db2c1a04ec25ff49e3cdc30205de8e3eac521e866ec551dc3b4063"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    },
+    {
+      "containerFileSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "enSha256": "796232da97b1ebe55cb20981bbf54cb0078c4e20b91c628116fb131f22e3d584",
+      "english": {
+        "bbox": [
+          40.82,
+          424.7,
+          274.69,
+          477.51
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 9745,
+          "cropBox": [
+            37.82,
+            421.7,
+            277.69,
+            480.51
+          ],
+          "marginClipped": false,
+          "path": "crops/en/087290-00035-20220824-p49-T1-R06.png",
+          "pixels": [
+            479,
+            117
+          ],
+          "sha256": "753c2103f5c52450655cde897e957929170b79d34c578a6f1ff603d114d1def1"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": true
+      },
+      "esSha256": "e4be301e807f4f8a4d0ece9b1a6dca590931594618724015da06f44f5f7b9861",
+      "labelFileId": "087290-00035-20220824",
+      "pageImage": {
+        "path": "pages/page-49.png",
+        "sha256": "b5101b95b7cbec9107d10eb0e9650c5d0c323aef20c9175e0b191d4bdbe5102b"
+      },
+      "pageNumber": 49,
+      "pageSize": [
+        612.0,
+        792.0
+      ],
+      "pairId": "087290-00035-20220824-p49-T1-R06",
+      "pdfPageIndex": 48,
+      "printedPage": null,
+      "printedPageStatus": "NOT_DETECTED",
+      "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+      "row": 6,
+      "sourceDocumentId": "087290-00035-20220824-supplement-2018-08-31",
+      "sourceDocumentKind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+      "spanish": {
+        "bbox": [
+          274.68,
+          424.7,
+          508.55,
+          477.51
+        ],
+        "bboxStatus": "OK",
+        "crop": {
+          "bytes": 13195,
+          "cropBox": [
+            271.68,
+            421.7,
+            511.55,
+            480.51
+          ],
+          "marginClipped": false,
+          "path": "crops/es/087290-00035-20220824-p49-T1-R06.png",
+          "pixels": [
+            479,
+            117
+          ],
+          "sha256": "97285bd27cc6b2d2c5dee72c05008532c8c23104c1f6cd3ed7c55a7b33c76ae1"
+        },
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "reason": null,
+        "workerPublishable": false
+      },
+      "table": 1
+    }
+  ],
+  "pages": [
+    {
+      "bytes": 424832,
+      "pageNumber": 42,
+      "path": "pages/page-42.png",
+      "pixels": [
+        1224,
+        1584
+      ],
+      "sha256": "cb45aff9764179e57c050c1681a03e9e2974093c8f0b1a9b18305371b4cd9d5e"
+    },
+    {
+      "bytes": 105905,
+      "pageNumber": 43,
+      "path": "pages/page-43.png",
+      "pixels": [
+        1224,
+        1584
+      ],
+      "sha256": "21cb1a380c8ad13c9376c29a1e81b1bc2ee5940ca38020c541650c6574e72bae"
+    },
+    {
+      "bytes": 381680,
+      "pageNumber": 44,
+      "path": "pages/page-44.png",
+      "pixels": [
+        1224,
+        1584
+      ],
+      "sha256": "b64631b7f40d6d6fb5b797bb25dfb1d397da127f2406396ff14141afb0b372bf"
+    },
+    {
+      "bytes": 371886,
+      "pageNumber": 45,
+      "path": "pages/page-45.png",
+      "pixels": [
+        1224,
+        1584
+      ],
+      "sha256": "2886f8bf49b3bfaa6fc1a9883454781f70fe9e313e0ba956849dc34fcc656dbc"
+    },
+    {
+      "bytes": 618568,
+      "pageNumber": 46,
+      "path": "pages/page-46.png",
+      "pixels": [
+        1224,
+        1584
+      ],
+      "sha256": "5588ec6e0ef5a8f7d5ff382bb1d49d87fd38065d66f652cb6f307e1b286443c2"
+    },
+    {
+      "bytes": 116737,
+      "pageNumber": 47,
+      "path": "pages/page-47.png",
+      "pixels": [
+        1224,
+        1584
+      ],
+      "sha256": "8fe1986853294583f92597e70afb5dd53a9ba040a8ace8cf3afcdf4635fd93f0"
+    },
+    {
+      "bytes": 486494,
+      "pageNumber": 48,
+      "path": "pages/page-48.png",
+      "pixels": [
+        1224,
+        1584
+      ],
+      "sha256": "60ecda8f632182a185ef3ee1f19f35d38c025f48b0a8b37cc934a6ec9386fc03"
+    },
+    {
+      "bytes": 284055,
+      "pageNumber": 49,
+      "path": "pages/page-49.png",
+      "pixels": [
+        1224,
+        1584
+      ],
+      "sha256": "b5101b95b7cbec9107d10eb0e9650c5d0c323aef20c9175e0b191d4bdbe5102b"
+    }
+  ],
+  "render": {
+    "cropMarginPt": 3.0,
+    "format": "PNG",
+    "marginRule": "margin clipped on any side where it would include a word outside the statement box",
+    "scalePxPerPt": 2.0
+  },
+  "schemaVersion": "1.0.0",
+  "tools": {
+    "pdfminer.six": "20260107",
+    "pdfplumber": "0.11.11",
+    "pillow": "13.0.0",
+    "pypdfium2": "5.15.2"
+  }
+}

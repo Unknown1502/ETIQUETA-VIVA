@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0.0",
+  "labelFileId": "061842-00055-20250729",
+  "queryRegNo": "352-384",
+  "productId": "61842-55",
+  "labelRegNo": "61842-55",
+  "productName": "Lannate® LV INSECTICIDE",
+  "registrant": "TESSENDERLO KERLEY, INC.",
+  "acceptedDate": "2025-07-29",
+  "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/061842-00055-20250729.pdf",
+  "pdfPath": "data/source-documents/061842-00055-20250729/061842-00055-20250729.pdf",
+  "pplsSnapshotPath": "data/source-documents/061842-00055-20250729/ppls-352-384.json",
+  "bytes": 1457894,
+  "sha256": "e059bec7e83132eade0ed768e1ef76083ec5ee07b470b01e5aa3bc8fd8880add",
+  "pplsSnapshotSha256": "4b79b9bbcfe06d1b3d322552f869611e0e4be50c12067cb68f91ec0be0e62596",
+  "retrievedAt": "2026-11-27T06:32:18+00:00",
+  "contentType": "application/pdf",
+  "pageCount": 33,
+  "textLayer": {
+    "TEXT": 2,
+    "NO_TEXT": 2,
+    "GLYPH_IDS": 29,
+    "ocrRequiredPages": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33]
+  },
+  "spanishCandidateCount": 0,
+  "reviewStatus": "OCR_OR_PAGE_IMAGE_REVIEW_REQUIRED",
+  "provenanceNote": "Copied byte-for-byte from the immutable snapshot recorded by LabelService on 2026-11-27. The evidence packet states that this label has no product-specific Spanish safety sections suitable for import. No Spanish safety content is inferred."
+}

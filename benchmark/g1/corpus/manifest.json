@@ -1,0 +1,442 @@
+{
+  "constraints": {
+    ">= 10 DANGER/WARNING on label": true,
+    ">= 2 booklet-style labels": true,
+    ">= 2 labels with first-aid tables": true,
+    ">= 3 formulation types": true,
+    ">= 8 registrants": true,
+    "count == 20": true,
+    "includes 000100-01295-20250703": true,
+    "includes 089432-00001-20250821": true
+  },
+  "createdAt": "2026-11-26T12:29:09+00:00",
+  "labels": [
+    {
+      "acceptedDate": "2025-07-03",
+      "bookletStyle": true,
+      "bytes": 498418,
+      "firstAidTable": true,
+      "forced": true,
+      "formulations": [
+        "Emulsifiable Concentrate"
+      ],
+      "labelFileId": "000100-01295-20250703",
+      "labelRegNo": "100-1295",
+      "pages": 61,
+      "pplsRawSha256": "12cdf71b8fbdf2ef60bea6cb845a61836189110e381a2ece19cf8b25a9e9417f",
+      "productId": "100-1295",
+      "productName": "WARRIOR II WITH ZEON TECHNOLOGY",
+      "queryRegNo": "100-1295",
+      "registrant": "SYNGENTA CROP PROTECTION, LLC",
+      "registrySignalWord": "Warning",
+      "sha256": "dcb3decf4e9f62ecf9455c8bc375bcfe0bf09d9802ae987acaa3f27ce3301420",
+      "signalWordOnLabel": "WARNING"
+    },
+    {
+      "acceptedDate": "2022-12-14",
+      "bookletStyle": true,
+      "bytes": 727183,
+      "firstAidTable": true,
+      "forced": false,
+      "formulations": [
+        "Pressurized Liquid"
+      ],
+      "labelFileId": "000100-01442-20221214",
+      "labelRegNo": "100-1442",
+      "pages": 38,
+      "pplsRawSha256": "61350e418bacf733574a6519594d22c398c08cfcc4cc6de84a1e0644421f115a",
+      "productId": "100-1442",
+      "productName": "Lumax® EZ Herbicide",
+      "queryRegNo": "100-1442",
+      "registrant": "SYNGENTA CROP PROTECTION, LLC",
+      "registrySignalWord": "Caution",
+      "sha256": "966ed8c18bcdd0bb230be82e6c56b7c42991f1593470e34175a84c6f0aafd4a8",
+      "signalWordOnLabel": "CAUTION"
+    },
+    {
+      "acceptedDate": "2022-04-01",
+      "bookletStyle": true,
+      "bytes": 369271,
+      "firstAidTable": false,
+      "forced": false,
+      "formulations": [
+        "Soluble Concentrate"
+      ],
+      "labelFileId": "000100-01615-20220401",
+      "labelRegNo": "100-1615",
+      "pages": 18,
+      "pplsRawSha256": "fae95be8d7302f6c23ecaa923b15fdda8c6d1767026540c798a334931341063c",
+      "productId": "100-1615",
+      "productName": "Force 10G HL Insecticide",
+      "queryRegNo": "100-1615",
+      "registrant": "SYNGENTA CROP PROTECTION, LLC",
+      "registrySignalWord": "Warning",
+      "sha256": "a8e91bb7cf968cc2e844355e9e913e2f32d43878a1a8b0bab717b24d61cb5fb8",
+      "signalWordOnLabel": "WARNING"
+    },
+    {
+      "acceptedDate": "2019-10-07",
+      "bookletStyle": true,
+      "bytes": 311299,
+      "firstAidTable": true,
+      "forced": false,
+      "formulations": [
+        "Emulsifiable Concentrate"
+      ],
+      "labelFileId": "000264-00840-20191007",
+      "labelRegNo": "264-840",
+      "pages": 34,
+      "pplsRawSha256": "847b9a3dc86582fd455537aad6a1430e3c66d6e1e1a2146459931c8dd3e422fb",
+      "productId": "264-840",
+      "productName": "BAYTHROID XL",
+      "queryRegNo": "264-840",
+      "registrant": "BAYER CROPSCIENCE, LLC",
+      "registrySignalWord": "Warning",
+      "sha256": "24ebcbeb35e6b4cdf7e246ebedd2b436d593d735c011829423bda90dd24074c2",
+      "signalWordOnLabel": "WARNING"
+    },
+    {
+      "acceptedDate": "2021-11-19",
+      "bookletStyle": true,
+      "bytes": 963404,
+      "firstAidTable": true,
+      "forced": false,
+      "formulations": [
+        "Emulsifiable Concentrate"
+      ],
+      "labelFileId": "000279-03315-20211119",
+      "labelRegNo": "279-3315",
+      "pages": 41,
+      "pplsRawSha256": "f0ff213b58e1a5d935694ddefb1f0b9eb5f4de1e34e2bc47cf93631022265d63",
+      "productId": "279-3315",
+      "productName": "HERO INSECTICIDE",
+      "queryRegNo": "279-3315",
+      "registrant": "FMC CORPORATION",
+      "registrySignalWord": "Caution",
+      "sha256": "c5a1e8ad0d4f61f00f543ffd25a7b21e3e7e100961af4ad1420bc7b2705b3545",
+      "signalWordOnLabel": "CAUTION"
+    },
+    {
+      "acceptedDate": "2021-11-19",
+      "bookletStyle": true,
+      "bytes": 904392,
+      "firstAidTable": true,
+      "forced": false,
+      "formulations": [
+        "Emulsifiable Concentrate"
+      ],
+      "labelFileId": "000279-03329-20211119",
+      "labelRegNo": "279-3329",
+      "pages": 44,
+      "pplsRawSha256": "d17350c550ad2890a59b405b3e55312e45a47fffbf28f5487a5740f3fae8bea4",
+      "productId": "279-3329",
+      "productName": "F6126 EW INSECTICIDE",
+      "queryRegNo": "279-3329",
+      "registrant": "FMC CORPORATION",
+      "registrySignalWord": "Warning",
+      "sha256": "7b37b8cb4539b60cdb695a005036278e49c7e7e7f9dc70992807d5dc194192bd",
+      "signalWordOnLabel": "WARNING"
+    },
+    {
+      "acceptedDate": "2026-06-29",
+      "bookletStyle": true,
+      "bytes": 527796,
+      "firstAidTable": true,
+      "forced": false,
+      "formulations": [
+        "Emulsifiable Concentrate"
+      ],
+      "labelFileId": "000279-03380-20260629",
+      "labelRegNo": "279-3380",
+      "pages": 33,
+      "pplsRawSha256": "c3d9b091689e7505f2767d38b546f2bb7aa7908b48c3a904b890772a5e7b9218",
+      "productId": "279-3380",
+      "productName": "F9043 EC INSECTICIDE",
+      "queryRegNo": "279-3380",
+      "registrant": "FMC CORPORATION",
+      "registrySignalWord": "Warning",
+      "sha256": "18a1926ad15d8c339ce0012a61a7a35d51218b3423c09ecd1b80ba0da17b9166",
+      "signalWordOnLabel": "WARNING"
+    },
+    {
+      "acceptedDate": "2017-08-01",
+      "bookletStyle": false,
+      "bytes": 172468,
+      "firstAidTable": true,
+      "forced": false,
+      "formulations": [
+        "Granular"
+      ],
+      "labelFileId": "005481-00577-20170801",
+      "labelRegNo": "5481-577",
+      "pages": 8,
+      "pplsRawSha256": "4ff95a047226c44931d0196706c43bf4121eeb6a899964092d1390cea98325da",
+      "productId": "5481-577",
+      "productName": "AMV1091 9.34G GRANULAR INSECTICIDE",
+      "queryRegNo": "5481-577",
+      "registrant": "AMVAC CHEMICAL CORPORATION",
+      "registrySignalWord": "Warning",
+      "sha256": "290f6656941ca967014f93ddc9f40257191cabb2df31ac23edc702f6fb326da0",
+      "signalWordOnLabel": "WARNING"
+    },
+    {
+      "acceptedDate": "2026-08-17",
+      "bookletStyle": true,
+      "bytes": 626875,
+      "firstAidTable": true,
+      "forced": false,
+      "formulations": [
+        "Pressurized Gas"
+      ],
+      "labelFileId": "005785-00022-20260817",
+      "labelRegNo": "5785-22",
+      "pages": 43,
+      "pplsRawSha256": "b009fb0271488b093bafe7bfe70d99bfa442994bd76b11949690ce673e5eec51",
+      "productId": "5785-22",
+      "productName": "TERR-O-GAS 98",
+      "queryRegNo": "5785-22",
+      "registrant": "LANXESS CORPORATION",
+      "registrySignalWord": "Danger",
+      "sha256": "8fe632a1414810b12b1047c2a79b5c7d30f8f304b6d60ad4b8d495c43f612d46",
+      "signalWordOnLabel": "DANGER"
+    },
+    {
+      "acceptedDate": "2022-12-02",
+      "bookletStyle": true,
+      "bytes": 737205,
+      "firstAidTable": true,
+      "forced": false,
+      "formulations": [
+        "Pressurized Liquid"
+      ],
+      "labelFileId": "011220-00039-20221202",
+      "labelRegNo": "11220-39",
+      "pages": 48,
+      "pplsRawSha256": "c735c6ed53dd513b14564c6915664fc48a15382a91fa1d26c822405effd8fabb",
+      "productId": "11220-39",
+      "productName": "TRI-FORM 70",
+      "queryRegNo": "11220-39",
+      "registrant": "TRICAL, INC.",
+      "registrySignalWord": "Danger",
+      "sha256": "924d97de6cc2dc4dee4e9f9d474ee910e6125cd9ab68cfd4345483fd62998154",
+      "signalWordOnLabel": "DANGER"
+    },
+    {
+      "acceptedDate": "2021-05-21",
+      "bookletStyle": true,
+      "bytes": 363916,
+      "firstAidTable": true,
+      "forced": false,
+      "formulations": [
+        "Granular",
+        "Wettable Powder"
+      ],
+      "labelFileId": "019713-00568-20210521",
+      "labelRegNo": "19713-568",
+      "pages": 15,
+      "pplsRawSha256": "6ae93b2c4dc2c418604450ae1c836300f1fc109544d5729368bc8fba7b97500f",
+      "productId": "19713-568",
+      "productName": "DREXEL POWER PLAY HERBICIDE",
+      "queryRegNo": "19713-568",
+      "registrant": "DREXEL CHEMICAL COMPANY",
+      "registrySignalWord": "Warning",
+      "sha256": "4e4b81fe49d2fbaa87a3697b82d8ec8d112b31b4938bb66a7c92cf6d98c20d8a",
+      "signalWordOnLabel": "WARNING"
+    },
+    {
+      "acceptedDate": "2025-07-09",
+      "bookletStyle": true,
+      "bytes": 405935,
+      "firstAidTable": true,
+      "forced": false,
+      "formulations": [
+        "Emulsifiable Concentrate"
+      ],
+      "labelFileId": "034704-01078-20250709",
+      "labelRegNo": "34704-1078",
+      "pages": 29,
+      "pplsRawSha256": "84a2b728f0856e9a034c40c8b5d04a64297096ca32013ae7a6b1fda022469985",
+      "productId": "34704-1078",
+      "productName": "Reaper® ClearForm®",
+      "queryRegNo": "34704-1078",
+      "registrant": "LOVELAND PRODUCTS, INC.",
+      "registrySignalWord": "Warning",
+      "sha256": "58bf18208ad2c3940cf046774938bad23c4c9e734c3b6e326edd9edd7e08b0d9",
+      "signalWordOnLabel": "WARNING"
+    },
+    {
+      "acceptedDate": "2005-06-30",
+      "bookletStyle": true,
+      "bytes": 1198123,
+      "firstAidTable": true,
+      "forced": false,
+      "formulations": [
+        "Emulsifiable Concentrate"
+      ],
+      "labelFileId": "042750-00101-20050630",
+      "labelRegNo": "42750-101",
+      "pages": 37,
+      "pplsRawSha256": "165d279dabd1d90b2333f97fcc84e15d09bbe2d9ad9f60541c7f7243bbf82413",
+      "productId": "42750-101",
+      "productName": "ACEOTOCHLOR 7.0 EC",
+      "queryRegNo": "42750-101",
+      "registrant": "ALBAUGH, LLC",
+      "registrySignalWord": "Warning",
+      "sha256": "a08cebadb4b8c3ad8b822dc6231b6fc00192d2bae151ff365f899396f2372db3",
+      "signalWordOnLabel": null
+    },
+    {
+      "acceptedDate": "2025-03-03",
+      "bookletStyle": true,
+      "bytes": 315253,
+      "firstAidTable": true,
+      "forced": false,
+      "formulations": [
+        "Granular"
+      ],
+      "labelFileId": "042750-00157-20250303",
+      "labelRegNo": "42750-157",
+      "pages": 12,
+      "pplsRawSha256": "a1d346d9362c0ebc26827bbd71b73d6218ead18232accc76f83dce37d0987a2b",
+      "productId": "42750-157",
+      "productName": "IMID-BIFEN 0.15 GC + FERTILIZER",
+      "queryRegNo": "42750-157",
+      "registrant": "ALBAUGH, LLC",
+      "registrySignalWord": "Caution",
+      "sha256": "f5562ffa9454f8c34aa15f2e9ef2c45c756d269e8cb2efc9cf431f01f7522a95",
+      "signalWordOnLabel": "CAUTION"
+    },
+    {
+      "acceptedDate": "2003-03-13",
+      "bookletStyle": true,
+      "bytes": 554160,
+      "firstAidTable": false,
+      "forced": false,
+      "formulations": [
+        "Granular"
+      ],
+      "labelFileId": "062719-00370-20030313",
+      "labelRegNo": "62719-370",
+      "pages": 18,
+      "pplsRawSha256": "bff17de594f973f44d33e1838708e2552d41346aa8d4ab6cf13e4b653f2dcac3",
+      "productId": "62719-370",
+      "productName": "SURPASS 20-G GRANULAR HERBICIDE",
+      "queryRegNo": "62719-370",
+      "registrant": "CORTEVA AGRISCIENCE, LLC",
+      "registrySignalWord": "Warning",
+      "sha256": "227242de78cca889fd418aa570cad57b7f7081e53d224c636ef0a2f7b1a75cfc",
+      "signalWordOnLabel": "WARNING"
+    },
+    {
+      "acceptedDate": "2024-02-28",
+      "bookletStyle": true,
+      "bytes": 723350,
+      "firstAidTable": true,
+      "forced": false,
+      "formulations": [
+        "Emulsifiable Concentrate"
+      ],
+      "labelFileId": "070506-00346-20240228",
+      "labelRegNo": "70506-346",
+      "pages": 29,
+      "pplsRawSha256": "1612784d9c165836162626f47fefa8d89dd724cff1310dfc14742d69ff4c765e",
+      "productId": "70506-346",
+      "productName": "ARGYLE INSECTICIDE",
+      "queryRegNo": "70506-346",
+      "registrant": "UPL NA, INC.",
+      "registrySignalWord": "Warning",
+      "sha256": "d2e320a969537182536c05ca8c9468189c3e4b9c7da7f64d9161e6a5959b8dcd",
+      "signalWordOnLabel": "WARNING"
+    },
+    {
+      "acceptedDate": "2017-10-19",
+      "bookletStyle": true,
+      "bytes": 375291,
+      "firstAidTable": true,
+      "forced": false,
+      "formulations": [
+        "Emulsifiable Concentrate"
+      ],
+      "labelFileId": "081927-00064-20171019",
+      "labelRegNo": "81927-64",
+      "pages": 18,
+      "pplsRawSha256": "53d44272f57570fe6661460f64891e5f080fe88261d147425f600f08c7b534f6",
+      "productId": "81927-64",
+      "productName": "Alligare Picloram + Fluroxypyr",
+      "queryRegNo": "81927-64",
+      "registrant": "ALLIGARE, LLC",
+      "registrySignalWord": "Caution",
+      "sha256": "300f1fdafb081d85f84e96534370a00a754707b4e5e4647eb9471db009276601",
+      "signalWordOnLabel": "CAUTION"
+    },
+    {
+      "acceptedDate": "2022-08-24",
+      "bookletStyle": true,
+      "bytes": 995406,
+      "firstAidTable": true,
+      "forced": false,
+      "formulations": [
+        "Soluble Concentrate"
+      ],
+      "labelFileId": "087290-00035-20220824",
+      "labelRegNo": "87290-35",
+      "pages": 49,
+      "pplsRawSha256": "7d4f051c4e2f28d4348e75530d404744eab17896b6a8ba4000938d026875b6e5",
+      "productId": "87290-35",
+      "productName": "WILLOWOOD PARAQUAT CONCENTRATE",
+      "queryRegNo": "87290-35",
+      "registrant": "GENERIC CROP SCIENCE, LCC",
+      "registrySignalWord": "Danger",
+      "sha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "signalWordOnLabel": "DANGER"
+    },
+    {
+      "acceptedDate": "2021-08-02",
+      "bookletStyle": true,
+      "bytes": 623151,
+      "firstAidTable": true,
+      "forced": false,
+      "formulations": [],
+      "labelFileId": "089167-00098-20210802",
+      "labelRegNo": "89167-98",
+      "pages": 21,
+      "pplsRawSha256": "cb8d6ab73b33cf1b397e5eea1ae512f2ff79dbe70e0a85ec86d11b0383fbcd47",
+      "productId": "89167-98",
+      "productName": "AX PY-BIF",
+      "queryRegNo": "89167-98",
+      "registrant": "AXION AG PRODUCTS, LLC",
+      "registrySignalWord": "Warning",
+      "sha256": "8db4b651ba8c29670488e6c6bcbb0c1eb90ea173ce873fe9f24bdd4a36f49be9",
+      "signalWordOnLabel": "WARNING"
+    },
+    {
+      "acceptedDate": "2025-08-21",
+      "bookletStyle": true,
+      "bytes": 1253867,
+      "firstAidTable": true,
+      "forced": true,
+      "formulations": [
+        "Soluble Concentrate"
+      ],
+      "labelFileId": "089432-00001-20250821",
+      "labelRegNo": "89432-1",
+      "pages": 50,
+      "pplsRawSha256": "bf436c9a2948a58e0b0e9e402e8c10b9eda40c700c2dd37cff399057d02f42c2",
+      "productId": "89432-1",
+      "productName": "PARAZONE® 3SL HERBICIDE",
+      "queryRegNo": "89432-1",
+      "registrant": "NANJING RED SUN BIOCHEMISTRY CO., LTD.",
+      "registrySignalWord": "Danger",
+      "sha256": "6dae5abecae9ebc0e217fa4ba4d7ba1ea2e0f3a6e0e1eae95fa239911d4cb8da",
+      "signalWordOnLabel": "DANGER"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "seed": 20261126,
+  "sourceList": {
+    "candidates": 927,
+    "file": "sources/rups-rpt-2025-03.pdf",
+    "sha256": "eb336b4ce6898ab441705304243c34f8c269523d1abc71baaca76559affcf3a2",
+    "url": "https://www.epa.gov/system/files/documents/2025-03/rups-rpt.pdf"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "1.0.0",
+  "templates": [
+    {
+      "entryId": "STGPL2-6.5.1-001",
+      "slotTypes": "PROPOSED_NOT_APPROVED",
+      "templateId": "TPL-STGPL2-6.5.1-001",
+      "templateVerified": false
+    }
+  ]
+}

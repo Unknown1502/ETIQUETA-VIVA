@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "mode": "headless",
+  "epaBlocked": [],
+  "downloads": [],
+  "consoleErrors": [
+    "The Content Security Policy directive 'frame-ancestors' is ignored when delivered via a <meta> element.",
+    "The Content Security Policy directive 'frame-ancestors' is ignored when delivered via a <meta> element.",
+    "The Content Security Policy directive 'frame-ancestors' is ignored when delivered via a <meta> element."
+  ],
+  "expectedDocumentSha256": "b9cd360ca20cb5c4417264f2be7dd2ab44f215c277f6f3340917a99d745d012f",
+  "browser": "Chrome 158.0.8127.88",
+  "tabOpened": true,
+  "tab": {
+    "scheme": "blob:",
+    "contentType": "application/pdf",
+    "embed": null
+  },
+  "screenshot": {
+    "path": "docs/submission/screens/n5-pdf-viewer-derived-extract.png",
+    "bytes": 73023,
+    "sha256": "f4bd5024f1c6608c77a6a6dbeb1ba7eca05e51c6b8e18d2db5f664bf13658c6e",
+    "size": [
+      412,
+      915
+    ],
+    "distinctGreyLevels": 217,
+    "darkPixelShare": 0.1836
+  },
+  "status": "RENDERED_PENDING_VISUAL_CONFIRMATION"
+}

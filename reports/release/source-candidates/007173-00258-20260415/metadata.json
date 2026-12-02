@@ -1,0 +1,43 @@
+{
+ "candidate": "Mandate candidate 1 (NOT crop use)",
+ "productNameOnEpaLetter": "DIFETHIALONE SOFT BAIT",
+ "brandNameAsGivenInMandate": "FIRST STRIKE 40 SOFT BAIT (not yet confirmed against PPLS; PPLS API unreachable 2026-11-27)",
+ "eparegNo": "7173-258",
+ "registrant": "LIPHATECH, INC. (from the EPA letter on page 1)",
+ "labelDate": "2026-04-15 (file name); EPA receipt date 04/01/2026",
+ "epaAction": "Labeling Notification per PRN 98-10: addition of optional referral statement. Label stamped Notification.",
+ "useSites": "Rodenticide bait for indoor and outdoor use in and around buildings (including agricultural buildings). The label states: Do not apply directly to food or feed crops. Not a crop-handler label.",
+ "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/007173-00258-20260415.pdf",
+ "retrievedAt": "2026-11-27 (HTTP 200, application/pdf)",
+ "spanishLocation": "Spanish sections on page 3 (directions, first aid, hazards) and page 5 (application, storage and disposal); English sections on page 4 and page 6.",
+ "provenanceStatement": "Spanish text present in an EPA-hosted PPLS document stamped as a PRN 98-10 notification. Notifications are not the same as EPA-reviewed translations; this packet does not establish EPA approval of the Spanish wording.",
+ "reviewStatus": "HUMAN_REVIEW_REQUIRED",
+ "labelFileId": "007173-00258-20260415",
+ "bytes": 197321,
+ "sha256": "fe7ba1779f94bdbd2c50ee248af2c8e579269ef502d070e5fd853976328bcd29",
+ "pagesReviewed": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "columnSplitPages": [
+  3,
+  4,
+  5
+ ],
+ "extraction": "pdfplumber extract_words; lines grouped by y; paragraphs split on >6pt gaps; column split at page mid-x where listed; language guessed from function words",
+ "pageCount": 6,
+ "paragraphCounts": {
+  "UNDETERMINED": 14,
+  "en": 14,
+  "es": 8
+ },
+ "paragraphsWithUnmappedGlyphs": 0,
+ "headingCandidates": {
+  "en": 7,
+  "es": 5
+ }
+}

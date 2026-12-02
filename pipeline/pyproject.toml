@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ev_pipeline"
+version = "0.1.0"
+description = "Etiqueta Viva build-time pipeline (G1 coverage gate)"
+requires-python = ">=3.11"
+dependencies = [
+    "pdfplumber>=0.11",
+    "httpx>=0.27",
+    "pydantic>=2",
+    "jsonschema>=4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "hypothesis>=6", "mypy>=1", "ruff>=0.5"]
+
+[project.scripts]
+ev = "ev_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ev_pipeline*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+# The global Python env has web3's pytest_ethereum plugin, which fails to import (eth_typing mismatch)
+# and crashes every pytest run. Disabled here; a project venv would make this unnecessary.
+addopts = "-p no:pytest_ethereum -p no:cacheprovider"
+markers = [
+    "negation: tests that verify negation is preserved or that a negation change rejects a match (run by the negation hook; invariant I4)",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[[tool.mypy.overrides]]
+# pypdfium2 ships no type stubs or py.typed marker; it is used only to render review-console page images.
+module = ["pypdfium2", "pypdfium2.*"]
+ignore_missing_imports = true

@@ -1,0 +1,31 @@
+{
+  "complete": true,
+  "counts": {
+    "AMBIGUOUS_LAYOUT": 25,
+    "EXTRACTED": 129,
+    "NON_SAFETY": 30,
+    "OCR_REQUIRED": 0,
+    "SUSPECTED_INCOMPLETE": 1,
+    "UNRESOLVED": 15
+  },
+  "labelFileId": "089167-00098-20210802",
+  "matchableStatements": 116,
+  "pageKinds": {
+    "GLYPH_IDS": 0,
+    "NO_TEXT": 0,
+    "TEXT": 21
+  },
+  "pages": 21,
+  "reasonCounts": {
+    "ends with the connecting word 'of'": 1,
+    "paragraph boundary was inferred from layout, not punctuation": 25,
+    "running header, footer or page number": 30,
+    "section AG_USE is outside the EPA Guide scope": 10,
+    "section DIRECTIONS is outside the EPA Guide scope": 5,
+    "text continues across pages [3, 4]": 6,
+    "text continues across pages [4, 5]": 16
+  },
+  "sha256": "8db4b651ba8c29670488e6c6bcbb0c1eb90ea173ce873fe9f24bdd4a36f49be9",
+  "signalWord": "WARNING",
+  "unreadablePages": []
+}

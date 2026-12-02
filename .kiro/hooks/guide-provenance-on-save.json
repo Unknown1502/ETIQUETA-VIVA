@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "guide-provenance-on-save",
+      "description": "When guide corpus files change, recompute entry hashes and check that VERIFIED entries carry verifiedBy/verifiedAt and templates are not verified without approval.",
+      "trigger": "PostFileSave",
+      "matcher": "data[\\\\/]guide[\\\\/].*\\.(json|pdf)$",
+      "action": { "type": "command", "command": "python scripts/kiro_hook.py provenance" },
+      "timeout": 60,
+      "enabled": true
+    }
+  ]
+}

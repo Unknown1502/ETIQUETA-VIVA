@@ -1,0 +1,1265 @@
+{
+  "effortEstimate": {
+    "assumptionsAreProposalsNotMeasurements": true,
+    "fullAnnotationHoursEstimate": [
+      34.0,
+      48.6
+    ],
+    "fullGuideVerificationHours": [
+      4.4,
+      8.8
+    ],
+    "independentLabelHours": [
+      0.8,
+      1.1
+    ],
+    "pilotAnnotationHours": [
+      4.0,
+      5.8
+    ],
+    "pilotGuideVerificationHours": [
+      0.9,
+      1.8
+    ],
+    "pilotStatementsParserEstimate": 405,
+    "statementsPerHour": [
+      70,
+      100
+    ],
+    "verifyMinutesPerEntry": [
+      1.0,
+      2.0
+    ]
+  },
+  "exports": {
+    "goldRowsExported": 0,
+    "guideCandidateRows": 54
+  },
+  "g1Unchanged": {
+    "criticalNegationErrors": 0,
+    "falseAcceptedTranslations": 0,
+    "invalidTemplateSubstitutions": 0,
+    "labels": 20,
+    "minCoverage": 0.6
+  },
+  "guideVerification": {
+    "entriesTotal": 264,
+    "needsManual": 264,
+    "pilotCandidateEntries": 54,
+    "pilotCandidateEntriesWithUsablePairing": 47,
+    "rejected": 0,
+    "status": "PENDING: no entry is human-verified, so strict coverage on any label is 0 by construction",
+    "verified": 0
+  },
+  "humanDependent": {
+    "F_G_H_note": "Negation, number/unit and template errors can only be judged by a human audit of accepted matches. Templates are disabled, so no template substitution is attempted.",
+    "goldProblems": [],
+    "independentReviewAgreement": null,
+    "metrics": null,
+    "notComputed": [
+      "A pdfExtractionRecall",
+      "B statementSegmentationRecall",
+      "C guidePhraseAvailability (human)",
+      "D exactMatchingCoverage",
+      "E acceptedMatchPrecision",
+      "F negationErrors",
+      "G numberUnitErrors",
+      "H templateErrors",
+      "I perLabelPerSectionCoverage",
+      "agreement"
+    ],
+    "packages": {
+      "000100-01295-20250703": {
+        "A": "NOT_STARTED",
+        "pages": 61,
+        "pagesWithStatus": 0,
+        "rows": 0
+      },
+      "042750-00157-20250303": {
+        "A": "NOT_STARTED",
+        "B": "NOT_STARTED",
+        "pages": 12,
+        "pagesWithStatus": 0,
+        "rows": 0
+      },
+      "089432-00001-20250821": {
+        "A": "NOT_STARTED",
+        "pages": 50,
+        "pagesWithStatus": 0,
+        "rows": 0
+      }
+    },
+    "reasons": [
+      "reviewer A has not submitted 000100-01295-20250703 (status NOT_STARTED)",
+      "reviewer A has not submitted 089432-00001-20250821 (status NOT_STARTED)",
+      "reviewer A has not submitted 042750-00157-20250303 (status NOT_STARTED)",
+      "independent reviewer B has not submitted 042750-00157-20250303 (status NOT_STARTED)"
+    ],
+    "status": "PENDING"
+  },
+  "isG1Benchmark": false,
+  "kind": "g1-feasibility-pilot",
+  "machineMeasurements": {
+    "coreSectionsDefinition": [
+      "SIGNAL",
+      "KOOROC",
+      "FIRST_AID",
+      "PRECAUTIONARY",
+      "PPE"
+    ],
+    "perLabel": {
+      "000100-01295-20250703": {
+        "bySection": {
+          "ENV": {
+            "byCategory": {
+              "EXACT": 0,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 2,
+              "NO_COUNTERPART": 2,
+              "PARTIAL": 0,
+              "RELATED": 2,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 0.0,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.0,
+              "B_plusSegmentationFixable": 0.0,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.3333333333333333
+            },
+            "engineWouldMatchIfVerified": 0.0,
+            "exactButEngineRejects": 0,
+            "statements": 6,
+            "tokenShareByCategory": {
+              "EXACT": 0.0,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.5421686746987951,
+              "NO_COUNTERPART": 0.1566265060240964,
+              "PARTIAL": 0.0,
+              "RELATED": 0.30120481927710846,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 0.0,
+            "tokens": 83
+          },
+          "FIRST_AID": {
+            "byCategory": {
+              "EXACT": 12,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 4,
+              "NO_COUNTERPART": 3,
+              "PARTIAL": 0,
+              "RELATED": 0,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 0.631578947368421,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.631578947368421,
+              "B_plusSegmentationFixable": 0.631578947368421,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.8421052631578947
+            },
+            "engineWouldMatchIfVerified": 0.5789473684210527,
+            "exactButEngineRejects": 1,
+            "statements": 19,
+            "tokenShareByCategory": {
+              "EXACT": 0.6224489795918368,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.25,
+              "NO_COUNTERPART": 0.12755102040816327,
+              "PARTIAL": 0.0,
+              "RELATED": 0.0,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 0.6122448979591837,
+            "tokens": 196
+          },
+          "KOOROC": {
+            "byCategory": {
+              "EXACT": 1,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 0,
+              "NO_COUNTERPART": 0,
+              "PARTIAL": 0,
+              "RELATED": 0,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 1.0,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 1.0,
+              "B_plusSegmentationFixable": 1.0,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 1.0
+            },
+            "engineWouldMatchIfVerified": 1.0,
+            "exactButEngineRejects": 0,
+            "statements": 1,
+            "tokenShareByCategory": {
+              "EXACT": 1.0,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.0,
+              "NO_COUNTERPART": 0.0,
+              "PARTIAL": 0.0,
+              "RELATED": 0.0,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 1.0,
+            "tokens": 6
+          },
+          "PPE": {
+            "byCategory": {
+              "EXACT": 6,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 0,
+              "NO_COUNTERPART": 8,
+              "PARTIAL": 2,
+              "RELATED": 3,
+              "STREAM_COVERED": 5
+            },
+            "ceilings": {
+              "A_exactOnly": 0.25,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.4583333333333333,
+              "B_plusSegmentationFixable": 0.4583333333333333,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.4583333333333333
+            },
+            "engineWouldMatchIfVerified": 0.3333333333333333,
+            "exactButEngineRejects": 0,
+            "statements": 24,
+            "tokenShareByCategory": {
+              "EXACT": 0.0777027027027027,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.0,
+              "NO_COUNTERPART": 0.36824324324324326,
+              "PARTIAL": 0.33783783783783783,
+              "RELATED": 0.08783783783783784,
+              "STREAM_COVERED": 0.12837837837837837
+            },
+            "tokenShareInsideExactGuidePhrases": 0.24662162162162163,
+            "tokens": 296
+          },
+          "PRECAUTIONARY": {
+            "byCategory": {
+              "EXACT": 2,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 2,
+              "NO_COUNTERPART": 7,
+              "PARTIAL": 0,
+              "RELATED": 2,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 0.15384615384615385,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.15384615384615385,
+              "B_plusSegmentationFixable": 0.15384615384615385,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.3076923076923077
+            },
+            "engineWouldMatchIfVerified": 0.15384615384615385,
+            "exactButEngineRejects": 0,
+            "statements": 13,
+            "tokenShareByCategory": {
+              "EXACT": 0.06451612903225806,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.2661290322580645,
+              "NO_COUNTERPART": 0.5725806451612904,
+              "PARTIAL": 0.0,
+              "RELATED": 0.0967741935483871,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 0.04838709677419355,
+            "tokens": 124
+          },
+          "RUP": {
+            "byCategory": {
+              "EXACT": 0,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 2,
+              "NO_COUNTERPART": 0,
+              "PARTIAL": 0,
+              "RELATED": 1,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 0.0,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.0,
+              "B_plusSegmentationFixable": 0.0,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.6666666666666666
+            },
+            "engineWouldMatchIfVerified": 0.0,
+            "exactButEngineRejects": 0,
+            "statements": 3,
+            "tokenShareByCategory": {
+              "EXACT": 0.0,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.11538461538461539,
+              "NO_COUNTERPART": 0.0,
+              "PARTIAL": 0.0,
+              "RELATED": 0.8846153846153846,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 0.0,
+            "tokens": 52
+          },
+          "SIGNAL": {
+            "byCategory": {
+              "EXACT": 0,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 0,
+              "NO_COUNTERPART": 1,
+              "PARTIAL": 0,
+              "RELATED": 1,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 0.0,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.0,
+              "B_plusSegmentationFixable": 0.0,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.0
+            },
+            "engineWouldMatchIfVerified": 0.0,
+            "exactButEngineRejects": 0,
+            "statements": 2,
+            "tokenShareByCategory": {
+              "EXACT": 0.0,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.0,
+              "NO_COUNTERPART": 0.3333333333333333,
+              "PARTIAL": 0.0,
+              "RELATED": 0.6666666666666666,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 0.0,
+            "tokens": 3
+          },
+          "STORAGE": {
+            "byCategory": {
+              "EXACT": 2,
+              "EXACT_UNUSABLE_PAIR": 2,
+              "NEAR_VARIANT": 3,
+              "NO_COUNTERPART": 27,
+              "PARTIAL": 0,
+              "RELATED": 6,
+              "STREAM_COVERED": 3
+            },
+            "ceilings": {
+              "A_exactOnly": 0.046511627906976744,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.16279069767441862,
+              "B_plusSegmentationFixable": 0.11627906976744186,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.23255813953488372
+            },
+            "engineWouldMatchIfVerified": 0.046511627906976744,
+            "exactButEngineRejects": 0,
+            "statements": 43,
+            "tokenShareByCategory": {
+              "EXACT": 0.04051172707889126,
+              "EXACT_UNUSABLE_PAIR": 0.019189765458422176,
+              "NEAR_VARIANT": 0.1535181236673774,
+              "NO_COUNTERPART": 0.5074626865671642,
+              "PARTIAL": 0.0,
+              "RELATED": 0.16417910447761194,
+              "STREAM_COVERED": 0.11513859275053305
+            },
+            "tokenShareInsideExactGuidePhrases": 0.15565031982942432,
+            "tokens": 469
+          }
+        },
+        "coreSections": {
+          "byCategory": {
+            "EXACT": 21,
+            "EXACT_UNUSABLE_PAIR": 0,
+            "NEAR_VARIANT": 6,
+            "NO_COUNTERPART": 19,
+            "PARTIAL": 2,
+            "RELATED": 6,
+            "STREAM_COVERED": 5
+          },
+          "ceilings": {
+            "A_exactOnly": 0.3559322033898305,
+            "B2_plusFlaggedPairsIfHumansResolveThem": 0.4406779661016949,
+            "B_plusSegmentationFixable": 0.4406779661016949,
+            "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.5423728813559322
+          },
+          "engineWouldMatchIfVerified": 0.3728813559322034,
+          "exactButEngineRejects": 1,
+          "statements": 59,
+          "tokenShareByCategory": {
+            "EXACT": 0.2544,
+            "EXACT_UNUSABLE_PAIR": 0.0,
+            "NEAR_VARIANT": 0.1312,
+            "NO_COUNTERPART": 0.3296,
+            "PARTIAL": 0.16,
+            "RELATED": 0.064,
+            "STREAM_COVERED": 0.0608
+          },
+          "tokenShareInsideExactGuidePhrases": 0.328,
+          "tokens": 625
+        },
+        "extraction": {
+          "longMergedTokens": 0,
+          "wordsExtracted": 14871,
+          "xToleranceByPage": {
+            "3.0": 61
+          }
+        },
+        "overall": {
+          "byCategory": {
+            "EXACT": 23,
+            "EXACT_UNUSABLE_PAIR": 2,
+            "NEAR_VARIANT": 13,
+            "NO_COUNTERPART": 48,
+            "PARTIAL": 2,
+            "RELATED": 15,
+            "STREAM_COVERED": 8
+          },
+          "ceilings": {
+            "A_exactOnly": 0.2072072072072072,
+            "B2_plusFlaggedPairsIfHumansResolveThem": 0.2972972972972973,
+            "B_plusSegmentationFixable": 0.27927927927927926,
+            "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.4144144144144144
+          },
+          "engineWouldMatchIfVerified": 0.21621621621621623,
+          "exactButEngineRejects": 1,
+          "statements": 111,
+          "tokenShareByCategory": {
+            "EXACT": 0.14483319772172498,
+            "EXACT_UNUSABLE_PAIR": 0.007323026851098454,
+            "NEAR_VARIANT": 0.16680227827502034,
+            "NO_COUNTERPART": 0.3718470301057771,
+            "PARTIAL": 0.08136696501220504,
+            "RELATED": 0.1529698942229455,
+            "STREAM_COVERED": 0.07485760781122865
+          },
+          "tokenShareInsideExactGuidePhrases": 0.22620016273393004,
+          "tokens": 1229
+        },
+        "pageClasses": {
+          "LABEL": 12,
+          "LETTER": 1,
+          "OTHER": 48
+        },
+        "pages": 61,
+        "sectionInstances": {
+          "AG_USE": 1,
+          "DIRECTIONS": 2,
+          "ENV": 1,
+          "FIRST_AID": 1,
+          "KOOROC": 1,
+          "PPE": 3,
+          "PRECAUTIONARY": 2,
+          "RUP": 2,
+          "SIGNAL": 2,
+          "STOP": 10,
+          "STORAGE": 5
+        }
+      },
+      "042750-00157-20250303": {
+        "bySection": {
+          "ENV": {
+            "byCategory": {
+              "EXACT": 0,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 2,
+              "NO_COUNTERPART": 2,
+              "PARTIAL": 0,
+              "RELATED": 2,
+              "STREAM_COVERED": 2
+            },
+            "ceilings": {
+              "A_exactOnly": 0.0,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.25,
+              "B_plusSegmentationFixable": 0.25,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.5
+            },
+            "engineWouldMatchIfVerified": 0.0,
+            "exactButEngineRejects": 0,
+            "statements": 8,
+            "tokenShareByCategory": {
+              "EXACT": 0.0,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.1513157894736842,
+              "NO_COUNTERPART": 0.1118421052631579,
+              "PARTIAL": 0.0,
+              "RELATED": 0.3684210526315789,
+              "STREAM_COVERED": 0.3684210526315789
+            },
+            "tokenShareInsideExactGuidePhrases": 0.3684210526315789,
+            "tokens": 152
+          },
+          "FIRST_AID": {
+            "byCategory": {
+              "EXACT": 5,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 2,
+              "NO_COUNTERPART": 9,
+              "PARTIAL": 0,
+              "RELATED": 1,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 0.29411764705882354,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.29411764705882354,
+              "B_plusSegmentationFixable": 0.29411764705882354,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.4117647058823529
+            },
+            "engineWouldMatchIfVerified": 0.29411764705882354,
+            "exactButEngineRejects": 0,
+            "statements": 17,
+            "tokenShareByCategory": {
+              "EXACT": 0.22330097087378642,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.1407766990291262,
+              "NO_COUNTERPART": 0.5776699029126213,
+              "PARTIAL": 0.0,
+              "RELATED": 0.05825242718446602,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 0.21359223300970873,
+            "tokens": 206
+          },
+          "KOOROC": {
+            "byCategory": {
+              "EXACT": 1,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 0,
+              "NO_COUNTERPART": 0,
+              "PARTIAL": 0,
+              "RELATED": 0,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 1.0,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 1.0,
+              "B_plusSegmentationFixable": 1.0,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 1.0
+            },
+            "engineWouldMatchIfVerified": 1.0,
+            "exactButEngineRejects": 0,
+            "statements": 1,
+            "tokenShareByCategory": {
+              "EXACT": 1.0,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.0,
+              "NO_COUNTERPART": 0.0,
+              "PARTIAL": 0.0,
+              "RELATED": 0.0,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 1.0,
+            "tokens": 6
+          },
+          "PPE": {
+            "byCategory": {
+              "EXACT": 3,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 0,
+              "NO_COUNTERPART": 8,
+              "PARTIAL": 0,
+              "RELATED": 8,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 0.15789473684210525,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.15789473684210525,
+              "B_plusSegmentationFixable": 0.15789473684210525,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.15789473684210525
+            },
+            "engineWouldMatchIfVerified": 0.15789473684210525,
+            "exactButEngineRejects": 0,
+            "statements": 19,
+            "tokenShareByCategory": {
+              "EXACT": 0.08609271523178808,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.0,
+              "NO_COUNTERPART": 0.3576158940397351,
+              "PARTIAL": 0.0,
+              "RELATED": 0.5562913907284768,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 0.08609271523178808,
+            "tokens": 151
+          },
+          "PRECAUTIONARY": {
+            "byCategory": {
+              "EXACT": 2,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 1,
+              "NO_COUNTERPART": 4,
+              "PARTIAL": 0,
+              "RELATED": 0,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 0.2857142857142857,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.2857142857142857,
+              "B_plusSegmentationFixable": 0.2857142857142857,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.42857142857142855
+            },
+            "engineWouldMatchIfVerified": 0.2857142857142857,
+            "exactButEngineRejects": 0,
+            "statements": 7,
+            "tokenShareByCategory": {
+              "EXACT": 0.17391304347826086,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.3695652173913043,
+              "NO_COUNTERPART": 0.45652173913043476,
+              "PARTIAL": 0.0,
+              "RELATED": 0.0,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 0.13043478260869565,
+            "tokens": 46
+          },
+          "RUP": {
+            "byCategory": {
+              "EXACT": 0,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 1,
+              "NO_COUNTERPART": 0,
+              "PARTIAL": 0,
+              "RELATED": 0,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 0.0,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.0,
+              "B_plusSegmentationFixable": 0.0,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 1.0
+            },
+            "engineWouldMatchIfVerified": 0.0,
+            "exactButEngineRejects": 0,
+            "statements": 1,
+            "tokenShareByCategory": {
+              "EXACT": 0.0,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 1.0,
+              "NO_COUNTERPART": 0.0,
+              "PARTIAL": 0.0,
+              "RELATED": 0.0,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 0.0,
+            "tokens": 3
+          },
+          "SIGNAL": {
+            "byCategory": {
+              "EXACT": 1,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 0,
+              "NO_COUNTERPART": 0,
+              "PARTIAL": 0,
+              "RELATED": 0,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 1.0,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 1.0,
+              "B_plusSegmentationFixable": 1.0,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 1.0
+            },
+            "engineWouldMatchIfVerified": 1.0,
+            "exactButEngineRejects": 0,
+            "statements": 1,
+            "tokenShareByCategory": {
+              "EXACT": 1.0,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.0,
+              "NO_COUNTERPART": 0.0,
+              "PARTIAL": 0.0,
+              "RELATED": 0.0,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 0.0,
+            "tokens": 1
+          },
+          "STORAGE": {
+            "byCategory": {
+              "EXACT": 1,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 1,
+              "NO_COUNTERPART": 23,
+              "PARTIAL": 0,
+              "RELATED": 1,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 0.038461538461538464,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.038461538461538464,
+              "B_plusSegmentationFixable": 0.038461538461538464,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.07692307692307693
+            },
+            "engineWouldMatchIfVerified": 0.038461538461538464,
+            "exactButEngineRejects": 0,
+            "statements": 26,
+            "tokenShareByCategory": {
+              "EXACT": 0.02386117136659436,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.049891540130151846,
+              "NO_COUNTERPART": 0.8806941431670282,
+              "PARTIAL": 0.0,
+              "RELATED": 0.0455531453362256,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 0.02386117136659436,
+            "tokens": 461
+          }
+        },
+        "coreSections": {
+          "byCategory": {
+            "EXACT": 12,
+            "EXACT_UNUSABLE_PAIR": 0,
+            "NEAR_VARIANT": 3,
+            "NO_COUNTERPART": 21,
+            "PARTIAL": 0,
+            "RELATED": 9,
+            "STREAM_COVERED": 0
+          },
+          "ceilings": {
+            "A_exactOnly": 0.26666666666666666,
+            "B2_plusFlaggedPairsIfHumansResolveThem": 0.26666666666666666,
+            "B_plusSegmentationFixable": 0.26666666666666666,
+            "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.3333333333333333
+          },
+          "engineWouldMatchIfVerified": 0.26666666666666666,
+          "exactButEngineRejects": 0,
+          "statements": 45,
+          "tokenShareByCategory": {
+            "EXACT": 0.18048780487804877,
+            "EXACT_UNUSABLE_PAIR": 0.0,
+            "NEAR_VARIANT": 0.11219512195121951,
+            "NO_COUNTERPART": 0.47317073170731705,
+            "PARTIAL": 0.0,
+            "RELATED": 0.23414634146341465,
+            "STREAM_COVERED": 0.0
+          },
+          "tokenShareInsideExactGuidePhrases": 0.16829268292682928,
+          "tokens": 410
+        },
+        "extraction": {
+          "longMergedTokens": 0,
+          "wordsExtracted": 3981,
+          "xToleranceByPage": {
+            "3.0": 12
+          }
+        },
+        "overall": {
+          "byCategory": {
+            "EXACT": 13,
+            "EXACT_UNUSABLE_PAIR": 0,
+            "NEAR_VARIANT": 7,
+            "NO_COUNTERPART": 46,
+            "PARTIAL": 0,
+            "RELATED": 12,
+            "STREAM_COVERED": 2
+          },
+          "ceilings": {
+            "A_exactOnly": 0.1625,
+            "B2_plusFlaggedPairsIfHumansResolveThem": 0.1875,
+            "B_plusSegmentationFixable": 0.1875,
+            "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.275
+          },
+          "engineWouldMatchIfVerified": 0.1625,
+          "exactButEngineRejects": 0,
+          "statements": 80,
+          "tokenShareByCategory": {
+            "EXACT": 0.08284600389863547,
+            "EXACT_UNUSABLE_PAIR": 0.0,
+            "NEAR_VARIANT": 0.09259259259259259,
+            "NO_COUNTERPART": 0.601364522417154,
+            "PARTIAL": 0.0,
+            "RELATED": 0.16861598440545808,
+            "STREAM_COVERED": 0.05458089668615984
+          },
+          "tokenShareInsideExactGuidePhrases": 0.13255360623781676,
+          "tokens": 1026
+        },
+        "pageClasses": {
+          "LABEL": 6,
+          "LETTER": 1,
+          "OTHER": 5
+        },
+        "pages": 12,
+        "sectionInstances": {
+          "AG_USE": 1,
+          "DIRECTIONS": 1,
+          "ENV": 1,
+          "FIRST_AID": 1,
+          "KOOROC": 1,
+          "PPE": 1,
+          "PRECAUTIONARY": 2,
+          "RUP": 1,
+          "SIGNAL": 1,
+          "STOP": 3,
+          "STORAGE": 1
+        }
+      },
+      "089432-00001-20250821": {
+        "bySection": {
+          "ENV": {
+            "byCategory": {
+              "EXACT": 0,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 0,
+              "NO_COUNTERPART": 3,
+              "PARTIAL": 0,
+              "RELATED": 2,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 0.0,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.0,
+              "B_plusSegmentationFixable": 0.0,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.0
+            },
+            "engineWouldMatchIfVerified": 0.0,
+            "exactButEngineRejects": 0,
+            "statements": 5,
+            "tokenShareByCategory": {
+              "EXACT": 0.0,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.0,
+              "NO_COUNTERPART": 0.2553191489361702,
+              "PARTIAL": 0.0,
+              "RELATED": 0.7446808510638298,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 0.0,
+            "tokens": 47
+          },
+          "FIRST_AID": {
+            "byCategory": {
+              "EXACT": 11,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 4,
+              "NO_COUNTERPART": 43,
+              "PARTIAL": 0,
+              "RELATED": 0,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 0.1896551724137931,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.1896551724137931,
+              "B_plusSegmentationFixable": 0.1896551724137931,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.25862068965517243
+            },
+            "engineWouldMatchIfVerified": 0.1724137931034483,
+            "exactButEngineRejects": 1,
+            "statements": 58,
+            "tokenShareByCategory": {
+              "EXACT": 0.15091863517060367,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.06561679790026247,
+              "NO_COUNTERPART": 0.7834645669291339,
+              "PARTIAL": 0.0,
+              "RELATED": 0.0,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 0.14829396325459318,
+            "tokens": 762
+          },
+          "KOOROC": {
+            "byCategory": {
+              "EXACT": 1,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 0,
+              "NO_COUNTERPART": 0,
+              "PARTIAL": 0,
+              "RELATED": 0,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 1.0,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 1.0,
+              "B_plusSegmentationFixable": 1.0,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 1.0
+            },
+            "engineWouldMatchIfVerified": 1.0,
+            "exactButEngineRejects": 0,
+            "statements": 1,
+            "tokenShareByCategory": {
+              "EXACT": 1.0,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.0,
+              "NO_COUNTERPART": 0.0,
+              "PARTIAL": 0.0,
+              "RELATED": 0.0,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 1.0,
+            "tokens": 6
+          },
+          "PHYSCHEM": {
+            "byCategory": {
+              "EXACT": 0,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 0,
+              "NO_COUNTERPART": 8,
+              "PARTIAL": 0,
+              "RELATED": 0,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 0.0,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.0,
+              "B_plusSegmentationFixable": 0.0,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.0
+            },
+            "engineWouldMatchIfVerified": 0.0,
+            "exactButEngineRejects": 0,
+            "statements": 8,
+            "tokenShareByCategory": {
+              "EXACT": 0.0,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.0,
+              "NO_COUNTERPART": 1.0,
+              "PARTIAL": 0.0,
+              "RELATED": 0.0,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 0.0,
+            "tokens": 84
+          },
+          "PPE": {
+            "byCategory": {
+              "EXACT": 8,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 1,
+              "NO_COUNTERPART": 14,
+              "PARTIAL": 3,
+              "RELATED": 7,
+              "STREAM_COVERED": 2
+            },
+            "ceilings": {
+              "A_exactOnly": 0.22857142857142856,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.2857142857142857,
+              "B_plusSegmentationFixable": 0.2857142857142857,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.3142857142857143
+            },
+            "engineWouldMatchIfVerified": 0.2857142857142857,
+            "exactButEngineRejects": 0,
+            "statements": 35,
+            "tokenShareByCategory": {
+              "EXACT": 0.07268722466960352,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.04405286343612335,
+              "NO_COUNTERPART": 0.44933920704845814,
+              "PARTIAL": 0.2841409691629956,
+              "RELATED": 0.10352422907488987,
+              "STREAM_COVERED": 0.046255506607929514
+            },
+            "tokenShareInsideExactGuidePhrases": 0.15638766519823788,
+            "tokens": 454
+          },
+          "PRECAUTIONARY": {
+            "byCategory": {
+              "EXACT": 3,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 1,
+              "NO_COUNTERPART": 5,
+              "PARTIAL": 0,
+              "RELATED": 4,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 0.23076923076923078,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.23076923076923078,
+              "B_plusSegmentationFixable": 0.23076923076923078,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.3076923076923077
+            },
+            "engineWouldMatchIfVerified": 0.23076923076923078,
+            "exactButEngineRejects": 0,
+            "statements": 13,
+            "tokenShareByCategory": {
+              "EXACT": 0.08653846153846154,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.19230769230769232,
+              "NO_COUNTERPART": 0.4807692307692308,
+              "PARTIAL": 0.0,
+              "RELATED": 0.2403846153846154,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 0.057692307692307696,
+            "tokens": 104
+          },
+          "RUP": {
+            "byCategory": {
+              "EXACT": 0,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 2,
+              "NO_COUNTERPART": 1,
+              "PARTIAL": 0,
+              "RELATED": 0,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 0.0,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.0,
+              "B_plusSegmentationFixable": 0.0,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.6666666666666666
+            },
+            "engineWouldMatchIfVerified": 0.0,
+            "exactButEngineRejects": 0,
+            "statements": 3,
+            "tokenShareByCategory": {
+              "EXACT": 0.0,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.12,
+              "NO_COUNTERPART": 0.88,
+              "PARTIAL": 0.0,
+              "RELATED": 0.0,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 0.0,
+            "tokens": 50
+          },
+          "SIGNAL": {
+            "byCategory": {
+              "EXACT": 1,
+              "EXACT_UNUSABLE_PAIR": 0,
+              "NEAR_VARIANT": 0,
+              "NO_COUNTERPART": 1,
+              "PARTIAL": 0,
+              "RELATED": 0,
+              "STREAM_COVERED": 0
+            },
+            "ceilings": {
+              "A_exactOnly": 0.5,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.5,
+              "B_plusSegmentationFixable": 0.5,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.5
+            },
+            "engineWouldMatchIfVerified": 0.5,
+            "exactButEngineRejects": 0,
+            "statements": 2,
+            "tokenShareByCategory": {
+              "EXACT": 0.5,
+              "EXACT_UNUSABLE_PAIR": 0.0,
+              "NEAR_VARIANT": 0.0,
+              "NO_COUNTERPART": 0.5,
+              "PARTIAL": 0.0,
+              "RELATED": 0.0,
+              "STREAM_COVERED": 0.0
+            },
+            "tokenShareInsideExactGuidePhrases": 0.0,
+            "tokens": 2
+          },
+          "STORAGE": {
+            "byCategory": {
+              "EXACT": 3,
+              "EXACT_UNUSABLE_PAIR": 5,
+              "NEAR_VARIANT": 7,
+              "NO_COUNTERPART": 66,
+              "PARTIAL": 0,
+              "RELATED": 4,
+              "STREAM_COVERED": 4
+            },
+            "ceilings": {
+              "A_exactOnly": 0.033707865168539325,
+              "B2_plusFlaggedPairsIfHumansResolveThem": 0.1348314606741573,
+              "B_plusSegmentationFixable": 0.07865168539325842,
+              "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.21348314606741572
+            },
+            "engineWouldMatchIfVerified": 0.12359550561797752,
+            "exactButEngineRejects": 0,
+            "statements": 89,
+            "tokenShareByCategory": {
+              "EXACT": 0.03592314118629908,
+              "EXACT_UNUSABLE_PAIR": 0.01670843776106934,
+              "NEAR_VARIANT": 0.17376775271512113,
+              "NO_COUNTERPART": 0.6967418546365914,
+              "PARTIAL": 0.0,
+              "RELATED": 0.034252297410192145,
+              "STREAM_COVERED": 0.042606516290726815
+            },
+            "tokenShareInsideExactGuidePhrases": 0.0935672514619883,
+            "tokens": 1197
+          }
+        },
+        "coreSections": {
+          "byCategory": {
+            "EXACT": 24,
+            "EXACT_UNUSABLE_PAIR": 0,
+            "NEAR_VARIANT": 6,
+            "NO_COUNTERPART": 63,
+            "PARTIAL": 3,
+            "RELATED": 11,
+            "STREAM_COVERED": 2
+          },
+          "ceilings": {
+            "A_exactOnly": 0.22018348623853212,
+            "B2_plusFlaggedPairsIfHumansResolveThem": 0.23853211009174313,
+            "B_plusSegmentationFixable": 0.23853211009174313,
+            "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.29357798165137616
+          },
+          "engineWouldMatchIfVerified": 0.22935779816513763,
+          "exactButEngineRejects": 1,
+          "statements": 109,
+          "tokenShareByCategory": {
+            "EXACT": 0.12349397590361445,
+            "EXACT_UNUSABLE_PAIR": 0.0,
+            "NEAR_VARIANT": 0.0677710843373494,
+            "NO_COUNTERPART": 0.641566265060241,
+            "PARTIAL": 0.09713855421686747,
+            "RELATED": 0.05421686746987952,
+            "STREAM_COVERED": 0.01581325301204819
+          },
+          "tokenShareInsideExactGuidePhrases": 0.14759036144578314,
+          "tokens": 1328
+        },
+        "extraction": {
+          "longMergedTokens": 23,
+          "wordsExtracted": 21519,
+          "xToleranceByPage": {
+            "1.5": 28,
+            "3.0": 22
+          }
+        },
+        "overall": {
+          "byCategory": {
+            "EXACT": 27,
+            "EXACT_UNUSABLE_PAIR": 5,
+            "NEAR_VARIANT": 15,
+            "NO_COUNTERPART": 141,
+            "PARTIAL": 3,
+            "RELATED": 17,
+            "STREAM_COVERED": 6
+          },
+          "ceilings": {
+            "A_exactOnly": 0.1261682242990654,
+            "B2_plusFlaggedPairsIfHumansResolveThem": 0.17757009345794392,
+            "B_plusSegmentationFixable": 0.1542056074766355,
+            "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.24766355140186916
+          },
+          "engineWouldMatchIfVerified": 0.16822429906542055,
+          "exactButEngineRejects": 1,
+          "statements": 214,
+          "tokenShareByCategory": {
+            "EXACT": 0.07649667405764966,
+            "EXACT_UNUSABLE_PAIR": 0.007390983000739098,
+            "NEAR_VARIANT": 0.1123429416112343,
+            "NO_COUNTERPART": 0.6747967479674797,
+            "PARTIAL": 0.04767184035476718,
+            "RELATED": 0.05469327420546933,
+            "STREAM_COVERED": 0.026607538802660754
+          },
+          "tokenShareInsideExactGuidePhrases": 0.11382113821138211,
+          "tokens": 2706
+        },
+        "pageClasses": {
+          "LABEL": 40,
+          "LETTER": 1,
+          "OTHER": 9
+        },
+        "pages": 50,
+        "sectionInstances": {
+          "AG_USE": 1,
+          "DIRECTIONS": 1,
+          "ENV": 1,
+          "FIRST_AID": 1,
+          "KOOROC": 1,
+          "PHYSCHEM": 1,
+          "PPE": 3,
+          "PRECAUTIONARY": 2,
+          "RUP": 2,
+          "SIGNAL": 2,
+          "STOP": 113,
+          "STORAGE": 4
+        }
+      }
+    },
+    "pooledAllCoveredSections": {
+      "byCategory": {
+        "EXACT": 63,
+        "EXACT_UNUSABLE_PAIR": 7,
+        "NEAR_VARIANT": 35,
+        "NO_COUNTERPART": 235,
+        "PARTIAL": 5,
+        "RELATED": 44,
+        "STREAM_COVERED": 16
+      },
+      "ceilings": {
+        "A_exactOnly": 0.15555555555555556,
+        "B2_plusFlaggedPairsIfHumansResolveThem": 0.2123456790123457,
+        "B_plusSegmentationFixable": 0.19506172839506172,
+        "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.29876543209876544
+      },
+      "engineWouldMatchIfVerified": 0.18024691358024691,
+      "exactButEngineRejects": 2,
+      "statements": 405,
+      "tokenShareByCategory": {
+        "EXACT": 0.0947389639185648,
+        "EXACT_UNUSABLE_PAIR": 0.005845595646039105,
+        "NEAR_VARIANT": 0.1217496472485386,
+        "NO_COUNTERPART": 0.5845595646039105,
+        "PARTIAL": 0.04616004837734328,
+        "RELATED": 0.10260028220116912,
+        "STREAM_COVERED": 0.04434589800443459
+      },
+      "tokenShareInsideExactGuidePhrases": 0.14553517436000807,
+      "tokens": 4961
+    },
+    "pooledCoreSections": {
+      "byCategory": {
+        "EXACT": 57,
+        "EXACT_UNUSABLE_PAIR": 0,
+        "NEAR_VARIANT": 15,
+        "NO_COUNTERPART": 103,
+        "PARTIAL": 5,
+        "RELATED": 26,
+        "STREAM_COVERED": 7
+      },
+      "ceilings": {
+        "A_exactOnly": 0.2676056338028169,
+        "B2_plusFlaggedPairsIfHumansResolveThem": 0.3004694835680751,
+        "B_plusSegmentationFixable": 0.3004694835680751,
+        "C_plusNearVariants_NOT_ACHIEVABLE_WITHOUT_FUZZY": 0.37089201877934275
+      },
+      "engineWouldMatchIfVerified": 0.27699530516431925,
+      "exactButEngineRejects": 2,
+      "statements": 213,
+      "tokenShareByCategory": {
+        "EXACT": 0.16800677105374523,
+        "EXACT_UNUSABLE_PAIR": 0.0,
+        "NEAR_VARIANT": 0.09225560727888278,
+        "NO_COUNTERPART": 0.5298349555649597,
+        "PARTIAL": 0.09691070672873466,
+        "RELATED": 0.08802369868810833,
+        "STREAM_COVERED": 0.02496826068556919
+      },
+      "tokenShareInsideExactGuidePhrases": 0.19889970376639865,
+      "tokens": 2363
+    },
+    "provenance": "Computed by the pipeline from the frozen PDFs and the extracted guide English. No human gold is used. Denominators are the PARSER's statements inside guide-covered sections, so parser misses are not counted and swept-in non-safety text may inflate the denominator. These are diagnostics, not gate values."
+  },
+  "machineVerdict": {
+    "best": 0.3004694835680751,
+    "bestScope": "pooled, core sections, ceiling B2",
+    "candidates": {
+      "pooled, all covered sections, ceiling B2": 0.2123456790123457,
+      "pooled, core sections, ceiling B2": 0.3004694835680751
+    },
+    "guideGapShareCore": 0.6995305164319249,
+    "indicator": "NOT_SUPPORTIVE",
+    "mainLimitation": "genuine guide coverage and wording",
+    "nearVariantShareCore": 0.07042253521126761,
+    "segmentationShareCore": 0.04225352112676056,
+    "sensitivity": {
+      "all": 0.5058823529411764,
+      "core": 0.5818181818181818
+    }
+  },
+  "selection": {
+    "fixed": [
+      "000100-01295-20250703",
+      "089432-00001-20250821"
+    ],
+    "independentLabel": "042750-00157-20250303",
+    "labels": [
+      "000100-01295-20250703",
+      "089432-00001-20250821",
+      "042750-00157-20250303"
+    ],
+    "pages": {
+      "000100-01295-20250703": 61,
+      "042750-00157-20250303": 12,
+      "089432-00001-20250821": 50
+    },
+    "seed": 20261126,
+    "third": "042750-00157-20250303"
+  }
+}

@@ -1,0 +1,33 @@
+{"exit": 0, "hook": "kiro-config", "result": "pass", "ts": "2026-11-25T19:59:21+00:00"}
+{"exit": 1, "hook": "spanish-literal-guard", "result": "fail", "ts": "2026-11-25T19:59:21+00:00"}
+{"exit": 0, "hook": "guide-provenance", "result": "skipped", "ts": "2026-11-25T19:59:21+00:00"}
+{"exit": 0, "hook": "g1-results-integrity", "result": "skipped", "ts": "2026-11-25T19:59:22+00:00"}
+{"exit": 0, "hook": "g1-regression", "result": "skipped", "ts": "2026-11-25T19:59:22+00:00"}
+{"exit": 0, "hook": "tests-engine", "result": "skipped", "ts": "2026-11-25T19:59:22+00:00"}
+{"exit": 1, "hook": "negation-check", "result": "fail", "ts": "2026-11-25T19:59:22+00:00"}
+{"exit": 1, "hook": "task-completion-checks", "result": "fail", "ts": "2026-11-25T19:59:22+00:00"}
+{"exit": 0, "hook": "stop-safety-scan", "result": "fail", "ts": "2026-11-25T19:59:23+00:00"}
+{"exit": 0, "hook": "gate", "result": "skipped", "ts": "2026-11-25T19:59:23+00:00"}
+{"exit": 0, "hook": "kiro-config", "result": "pass", "stdin": false, "ts": "2026-11-25T20:02:39+00:00"}
+{"exit": 0, "hook": "spanish-literal-guard", "result": "pass", "stdin": false, "ts": "2026-11-25T20:02:39+00:00"}
+{"exit": 0, "hook": "guide-provenance", "result": "skipped", "stdin": false, "ts": "2026-11-25T20:02:40+00:00"}
+{"exit": 0, "hook": "g1-results-integrity", "result": "skipped", "stdin": false, "ts": "2026-11-25T20:02:40+00:00"}
+{"exit": 0, "hook": "g1-regression", "result": "skipped", "stdin": false, "ts": "2026-11-25T20:02:40+00:00"}
+{"exit": 0, "hook": "tests-engine", "result": "skipped", "stdin": false, "ts": "2026-11-25T20:02:40+00:00"}
+{"exit": 1, "hook": "negation-check", "result": "fail", "stdin": false, "ts": "2026-11-25T20:02:40+00:00"}
+{"exit": 0, "hook": "task-completion-checks", "result": "pass", "stdin": false, "ts": "2026-11-25T20:02:40+00:00"}
+{"exit": 0, "hook": "stop-safety-scan", "result": "pass", "stdin": false, "ts": "2026-11-25T20:02:40+00:00"}
+{"exit": 0, "hook": "gate", "result": "skipped", "stdin": false, "ts": "2026-11-25T20:02:41+00:00"}
+{"exit": 0, "hook": "kiro-config", "result": "pass", "stdin": false, "ts": "2026-11-25T20:02:58+00:00"}
+{"exit": 0, "hook": "spanish-literal-guard", "result": "pass", "stdin": false, "ts": "2026-11-25T20:02:58+00:00"}
+{"exit": 0, "hook": "guide-provenance", "result": "skipped", "stdin": false, "ts": "2026-11-25T20:02:58+00:00"}
+{"exit": 0, "hook": "g1-results-integrity", "result": "skipped", "stdin": false, "ts": "2026-11-25T20:02:58+00:00"}
+{"exit": 0, "hook": "g1-regression", "result": "skipped", "stdin": false, "ts": "2026-11-25T20:02:58+00:00"}
+{"exit": 0, "hook": "tests-engine", "result": "skipped", "stdin": false, "ts": "2026-11-25T20:02:58+00:00"}
+{"exit": 1, "hook": "negation-check", "result": "fail", "stdin": false, "ts": "2026-11-25T20:02:58+00:00"}
+{"exit": 0, "hook": "task-completion-checks", "result": "pass", "stdin": false, "ts": "2026-11-25T20:02:58+00:00"}
+{"exit": 0, "hook": "stop-safety-scan", "result": "pass", "stdin": false, "ts": "2026-11-25T20:02:59+00:00"}
+{"exit": 0, "hook": "gate", "result": "skipped", "stdin": false, "ts": "2026-11-25T20:02:59+00:00"}
+{"exit": 2, "hook": "gate", "result": "blocked", "stdin": true, "ts": "2026-11-25T20:02:59+00:00"}
+{"exit": 0, "hook": "gate", "result": "pass", "stdin": true, "ts": "2026-11-25T20:02:59+00:00"}
+{"exit": 2, "hook": "gate", "result": "blocked", "stdin": true, "ts": "2026-11-25T20:02:59+00:00"}

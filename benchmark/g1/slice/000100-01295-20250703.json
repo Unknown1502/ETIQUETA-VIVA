@@ -1,0 +1,6506 @@
+{
+  "bytes": 498418,
+  "hypothetical": {
+    "indexEntries": 208,
+    "results": [
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p3:s1"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p3:s2"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.1-001"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p3:s3"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p3:s4"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.5.3-001"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p4:s5"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.5.3-003"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p4:s6"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s7"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s8"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.5.3-007"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p4:s9"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.5.6-002"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p4:s10"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s11"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.5.4-004",
+          "STGPL2-6.5.5-004",
+          "STGPL2-6.5.6-004"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p4:s12"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.5.4-002"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p4:s13"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.5.4-003"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p4:s14"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.5.4-004",
+          "STGPL2-6.5.5-004",
+          "STGPL2-6.5.6-004"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p4:s15"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.5.5-002"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p4:s16"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.5.5-003"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p4:s17"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s18"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s19"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s20"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.5.2-001"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p4:s21"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s22"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s23"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.6.1-001"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p4:s24"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.6.1-002"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p4:s25"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s26"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s27"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s28"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s29"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s30"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s31"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s32"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s33"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s34"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s35"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s36"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s37"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.7.1-001"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p5:s38"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.7.1-003"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p5:s39"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.7.1-030"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p5:s40"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s41"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.7.1-031"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p5:s42"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.7.1-036"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p5:s43"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s44"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s45"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": "contains STGPL2-6.7.1-045",
+        "statementIds": [
+          "000100-01295-20250703:p5:s46"
+        ],
+        "status": "UNMATCHED_PARTIAL"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": "contains STGPL2-6.7.1-045",
+        "statementIds": [
+          "000100-01295-20250703:p5:s47"
+        ],
+        "status": "UNMATCHED_PARTIAL"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.7.1-062"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p5:s48",
+          "000100-01295-20250703:p5:s49"
+        ],
+        "status": "HYPOTHETICAL_EXACT_SPAN"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s50"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s51"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s52"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s53"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s54"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.7.3-005"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p6:s55"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s56"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s57"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s58"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s59"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s60"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s61"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s62"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s63"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s64"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s65"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s66"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s67"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s68"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s69"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s70"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s71"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s72"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s73"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s74"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s75"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s76"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s77"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s78"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s79"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s80"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s81"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s82"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s83"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p9:s84"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p9:s85"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p9:s86"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p9:s87"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p9:s88"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p9:s89"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p9:s90"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p9:s91"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s92"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.10.1-001"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p60:s93"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s94"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s95"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s96"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s97"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s98"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s99"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s100"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s101"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s102"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s103"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s104"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s105"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s106"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s107"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [
+          "STGPL2-6.10.2-006"
+        ],
+        "esSha256": null,
+        "esText": null,
+        "guards": {
+          "G-AMB": "pass",
+          "G-NEG": "pass",
+          "G-NUM": "pass",
+          "G-PPE": "n/a",
+          "G-ROUTE": "n/a",
+          "G-SCOPE": "pass",
+          "G-SLOT": "n/a",
+          "G-UNIT": "pass",
+          "G-VER": "n/a (hypothetical)"
+        },
+        "reason": "hypothetical: entry not verified",
+        "statementIds": [
+          "000100-01295-20250703:p60:s108"
+        ],
+        "status": "HYPOTHETICAL_EXACT"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s109"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s110"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s111"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s112"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s113"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s114"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s115"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s116"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s117"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s118"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s119"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s120"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s121"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s122"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s123"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s124"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s125"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s126"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s127"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s128"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s129"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s130"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s131"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s132"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s133"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s134"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      }
+    ]
+  },
+  "labelFileId": "000100-01295-20250703",
+  "labelSha256": "dcb3decf4e9f62ecf9455c8bc375bcfe0bf09d9802ae987acaa3f27ce3301420",
+  "pageClasses": {
+    "1": "LETTER",
+    "10": "OTHER",
+    "11": "LABEL",
+    "12": "LABEL",
+    "13": "OTHER",
+    "14": "OTHER",
+    "15": "LABEL",
+    "16": "OTHER",
+    "17": "OTHER",
+    "18": "OTHER",
+    "19": "OTHER",
+    "2": "OTHER",
+    "20": "OTHER",
+    "21": "OTHER",
+    "22": "OTHER",
+    "23": "OTHER",
+    "24": "OTHER",
+    "25": "OTHER",
+    "26": "OTHER",
+    "27": "OTHER",
+    "28": "OTHER",
+    "29": "OTHER",
+    "3": "LABEL",
+    "30": "OTHER",
+    "31": "OTHER",
+    "32": "OTHER",
+    "33": "OTHER",
+    "34": "OTHER",
+    "35": "OTHER",
+    "36": "OTHER",
+    "37": "OTHER",
+    "38": "OTHER",
+    "39": "OTHER",
+    "4": "LABEL",
+    "40": "OTHER",
+    "41": "OTHER",
+    "42": "OTHER",
+    "43": "OTHER",
+    "44": "OTHER",
+    "45": "OTHER",
+    "46": "OTHER",
+    "47": "OTHER",
+    "48": "OTHER",
+    "49": "OTHER",
+    "5": "LABEL",
+    "50": "OTHER",
+    "51": "OTHER",
+    "52": "OTHER",
+    "53": "OTHER",
+    "54": "OTHER",
+    "55": "OTHER",
+    "56": "OTHER",
+    "57": "OTHER",
+    "58": "OTHER",
+    "59": "OTHER",
+    "6": "LABEL",
+    "60": "LABEL",
+    "61": "LABEL",
+    "7": "LABEL",
+    "8": "LABEL",
+    "9": "LABEL"
+  },
+  "pages": 61,
+  "product": {
+    "acceptedDate": "2025-07-03",
+    "labelRegNo": "100-1295",
+    "productId": "100-1295",
+    "productName": "WARRIOR II WITH ZEON TECHNOLOGY",
+    "queryRegNo": "100-1295",
+    "registrant": "SYNGENTA CROP PROTECTION, LLC",
+    "registrySignalWord": "Warning",
+    "status": "Active"
+  },
+  "sectionInstances": [
+    {
+      "instance": 1,
+      "page": 3,
+      "sectionId": "RUP"
+    },
+    {
+      "instance": 2,
+      "page": 3,
+      "sectionId": "KOOROC"
+    },
+    {
+      "instance": 3,
+      "page": 3,
+      "sectionId": "SIGNAL"
+    },
+    {
+      "instance": 4,
+      "page": 4,
+      "sectionId": "FIRST_AID"
+    },
+    {
+      "instance": 5,
+      "page": 4,
+      "sectionId": "PRECAUTIONARY"
+    },
+    {
+      "instance": 6,
+      "page": 4,
+      "sectionId": "PRECAUTIONARY"
+    },
+    {
+      "instance": 7,
+      "page": 4,
+      "sectionId": "SIGNAL"
+    },
+    {
+      "instance": 8,
+      "page": 5,
+      "sectionId": "PPE"
+    },
+    {
+      "instance": 9,
+      "page": 5,
+      "sectionId": "PPE"
+    },
+    {
+      "instance": 10,
+      "page": 6,
+      "sectionId": "PPE"
+    },
+    {
+      "instance": 11,
+      "page": 6,
+      "sectionId": "ENV"
+    },
+    {
+      "instance": 12,
+      "page": 6,
+      "sectionId": "STOP"
+    },
+    {
+      "instance": 13,
+      "page": 7,
+      "sectionId": "STOP"
+    },
+    {
+      "instance": 14,
+      "page": 7,
+      "sectionId": "STOP"
+    },
+    {
+      "instance": 15,
+      "page": 7,
+      "sectionId": "STOP"
+    },
+    {
+      "instance": 16,
+      "page": 8,
+      "sectionId": "DIRECTIONS"
+    },
+    {
+      "instance": 17,
+      "page": 8,
+      "sectionId": "RUP"
+    },
+    {
+      "instance": 18,
+      "page": 8,
+      "sectionId": "AG_USE"
+    },
+    {
+      "instance": 19,
+      "page": 9,
+      "sectionId": "DIRECTIONS"
+    },
+    {
+      "instance": 20,
+      "page": 9,
+      "sectionId": "STOP"
+    },
+    {
+      "instance": 21,
+      "page": 11,
+      "sectionId": "STOP"
+    },
+    {
+      "instance": 22,
+      "page": 12,
+      "sectionId": "STOP"
+    },
+    {
+      "instance": 23,
+      "page": 12,
+      "sectionId": "STOP"
+    },
+    {
+      "instance": 24,
+      "page": 15,
+      "sectionId": "STOP"
+    },
+    {
+      "instance": 25,
+      "page": 15,
+      "sectionId": "STOP"
+    },
+    {
+      "instance": 26,
+      "page": 60,
+      "sectionId": "STORAGE"
+    },
+    {
+      "instance": 27,
+      "page": 60,
+      "sectionId": "STORAGE"
+    },
+    {
+      "instance": 28,
+      "page": 60,
+      "sectionId": "STORAGE"
+    },
+    {
+      "instance": 29,
+      "page": 60,
+      "sectionId": "STORAGE"
+    },
+    {
+      "instance": 30,
+      "page": 61,
+      "sectionId": "STORAGE"
+    }
+  ],
+  "signalWordOnLabel": "WARNING",
+  "statements": [
+    {
+      "bbox": [
+        177.5,
+        90.0,
+        434.4,
+        108.0
+      ],
+      "block_id": 1,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 3,
+      "raw_text": "RESTRICTED USE PESTICIDE",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "RUP",
+      "section_instance": 1,
+      "statement_id": "000100-01295-20250703:p3:s1"
+    },
+    {
+      "bbox": [
+        76.8,
+        109.8,
+        535.2,
+        163.2
+      ],
+      "block_id": 2,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 3,
+      "raw_text": "D UE TO T OXICITY TO F ISH AND A QUATIC O RGANISMS F OR RETAIL SALE TO AND USE ONLY BY C ERTIFIED A PPLICATORS , OR PERSONS UNDER THEIR DIRECT SUPERVISION , AND ONLY FOR THOSE USES COVERED BY THE C ERTIFIED A PPLICATOR ' S CERTIFICATION .",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "RUP",
+      "section_instance": 1,
+      "statement_id": "000100-01295-20250703:p3:s2"
+    },
+    {
+      "bbox": [
+        72.0,
+        418.9,
+        288.1,
+        430.9
+      ],
+      "block_id": 3,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 3,
+      "raw_text": "KEEP OUT OF REACH OF CHILDREN.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "KOOROC",
+      "section_instance": 2,
+      "statement_id": "000100-01295-20250703:p3:s3"
+    },
+    {
+      "bbox": [
+        72.0,
+        447.3,
+        231.0,
+        465.3
+      ],
+      "block_id": 4,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 3,
+      "raw_text": "WARNING / AVISO",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "SIGNAL",
+      "section_instance": 3,
+      "statement_id": "000100-01295-20250703:p3:s4"
+    },
+    {
+      "bbox": [
+        282.7,
+        76.0,
+        341.4,
+        88.0
+      ],
+      "block_id": 5,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "FIRST AID",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s5"
+    },
+    {
+      "bbox": [
+        78.5,
+        92.1,
+        526.9,
+        117.9
+      ],
+      "block_id": 6,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 4,
+      "raw_text": "Call a poison control center or doctor immediately for treatment advice.",
+      "role": "STATEMENT",
+      "route": "SWALLOWED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s6"
+    },
+    {
+      "bbox": [
+        173.9,
+        119.7,
+        384.8,
+        131.7
+      ],
+      "block_id": 7,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 4,
+      "raw_text": "Do not give any liquid to the person.",
+      "role": "STATEMENT",
+      "route": "SWALLOWED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s7"
+    },
+    {
+      "bbox": [
+        173.9,
+        133.5,
+        535.0,
+        159.3
+      ],
+      "block_id": 8,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 4,
+      "raw_text": "Do not induce vomiting unless told to do so by the poison control center or doctor.",
+      "role": "STATEMENT",
+      "route": "SWALLOWED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s8"
+    },
+    {
+      "bbox": [
+        173.9,
+        161.1,
+        497.5,
+        173.1
+      ],
+      "block_id": 9,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 4,
+      "raw_text": "Do not give anything by mouth to an unconscious person.",
+      "role": "STATEMENT",
+      "route": "SWALLOWED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s9"
+    },
+    {
+      "bbox": [
+        78.5,
+        177.1,
+        525.6,
+        202.9
+      ],
+      "block_id": 10,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 4,
+      "raw_text": "Hold eye open and rinse slowly and gently with water for 15-20 minutes.",
+      "role": "STATEMENT",
+      "route": "EYES",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s10"
+    },
+    {
+      "bbox": [
+        173.9,
+        204.7,
+        531.5,
+        230.5
+      ],
+      "block_id": 11,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 4,
+      "raw_text": "Remove contact lenses, if present, after the first 5 minutes, then continue rinsing eye.",
+      "role": "STATEMENT",
+      "route": "EYES",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s11"
+    },
+    {
+      "bbox": [
+        173.9,
+        232.3,
+        500.9,
+        244.3
+      ],
+      "block_id": 12,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 4,
+      "raw_text": "Call a poison control center or doctor for treatment advice.",
+      "role": "STATEMENT",
+      "route": "EYES",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s12"
+    },
+    {
+      "bbox": [
+        78.5,
+        248.4,
+        358.8,
+        260.4
+      ],
+      "block_id": 13,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 4,
+      "raw_text": "Take off contaminated clothing.",
+      "role": "STATEMENT",
+      "route": "SKIN",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s13"
+    },
+    {
+      "bbox": [
+        78.5,
+        262.2,
+        520.8,
+        274.2
+      ],
+      "block_id": 14,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 4,
+      "raw_text": "Rinse skin immediately with plenty of water for 15-20 minutes.",
+      "role": "STATEMENT",
+      "route": "SKIN",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s14"
+    },
+    {
+      "bbox": [
+        173.9,
+        276.0,
+        500.9,
+        288.0
+      ],
+      "block_id": 15,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 4,
+      "raw_text": "Call a poison control center or doctor for treatment advice.",
+      "role": "STATEMENT",
+      "route": "SKIN",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s15"
+    },
+    {
+      "bbox": [
+        78.5,
+        292.0,
+        324.7,
+        304.0
+      ],
+      "block_id": 16,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 4,
+      "raw_text": "Move person to fresh air.",
+      "role": "STATEMENT",
+      "route": "INHALED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s16"
+    },
+    {
+      "bbox": [
+        173.9,
+        305.8,
+        520.3,
+        331.6
+      ],
+      "block_id": 17,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 4,
+      "raw_text": "If person is not breathing, call 911 or an ambulance, then give artificial respiration, preferably by mouth-to-mouth, if possible.",
+      "role": "STATEMENT",
+      "route": "INHALED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s17"
+    },
+    {
+      "bbox": [
+        173.9,
+        333.4,
+        538.9,
+        345.4
+      ],
+      "block_id": 18,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 4,
+      "raw_text": "Call a poison control center or doctor for further treatment advice.",
+      "role": "STATEMENT",
+      "route": "INHALED",
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s18"
+    },
+    {
+      "bbox": [
+        251.1,
+        349.5,
+        373.1,
+        361.5
+      ],
+      "block_id": 19,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "NOTE TO PHYSICIAN",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s19"
+    },
+    {
+      "bbox": [
+        78.5,
+        363.3,
+        466.6,
+        375.3
+      ],
+      "block_id": 20,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Contains petroleum distillate – vomiting may cause aspiration pneumonia",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s20"
+    },
+    {
+      "bbox": [
+        78.5,
+        379.3,
+        520.6,
+        405.1
+      ],
+      "block_id": 21,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Have the product container or label with you when calling a poison control center or doctor or going for treatment.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s21"
+    },
+    {
+      "bbox": [
+        222.8,
+        409.2,
+        401.4,
+        421.2
+      ],
+      "block_id": 22,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "SYNGENTA HOTLINE NUMBER",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s22"
+    },
+    {
+      "bbox": [
+        137.3,
+        423.0,
+        486.9,
+        476.4
+      ],
+      "block_id": 23,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "For 24-Hour Medical Emergency Assistance (Human or Animal) Or Chemical Emergency Assistance (Spill, Leak, Fire or Accident) Call 1-800-888-8372",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "FIRST_AID",
+      "section_instance": 4,
+      "statement_id": "000100-01295-20250703:p4:s23"
+    },
+    {
+      "bbox": [
+        72.0,
+        495.7,
+        261.4,
+        507.7
+      ],
+      "block_id": 24,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "PRECAUTIONARY STATEMENTS",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "PRECAUTIONARY",
+      "section_instance": 5,
+      "statement_id": "000100-01295-20250703:p4:s24"
+    },
+    {
+      "bbox": [
+        72.0,
+        524.8,
+        316.0,
+        536.8
+      ],
+      "block_id": 25,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Hazards to Humans and Domestic Animals",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "PRECAUTIONARY",
+      "section_instance": 6,
+      "statement_id": "000100-01295-20250703:p4:s25"
+    },
+    {
+      "bbox": [
+        72.0,
+        552.4,
+        171.4,
+        564.4
+      ],
+      "block_id": 26,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "WARNING/AVISO",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "SIGNAL",
+      "section_instance": 7,
+      "statement_id": "000100-01295-20250703:p4:s26"
+    },
+    {
+      "bbox": [
+        72.0,
+        73.8,
+        540.0,
+        647.2
+      ],
+      "block_id": 27,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "May be fatal if swallowed.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PRECAUTIONARY",
+      "section_instance": 6,
+      "statement_id": "000100-01295-20250703:p4:s27"
+    },
+    {
+      "bbox": [
+        72.0,
+        73.8,
+        540.0,
+        647.2
+      ],
+      "block_id": 27,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Causes moderate eye irritation.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PRECAUTIONARY",
+      "section_instance": 6,
+      "statement_id": "000100-01295-20250703:p4:s28"
+    },
+    {
+      "bbox": [
+        72.0,
+        73.8,
+        540.0,
+        647.2
+      ],
+      "block_id": 27,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Harmful if absorbed through skin.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PRECAUTIONARY",
+      "section_instance": 6,
+      "statement_id": "000100-01295-20250703:p4:s29"
+    },
+    {
+      "bbox": [
+        72.0,
+        73.8,
+        540.0,
+        647.2
+      ],
+      "block_id": 27,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Avoid contact with eyes, skin, or clothing.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PRECAUTIONARY",
+      "section_instance": 6,
+      "statement_id": "000100-01295-20250703:p4:s30"
+    },
+    {
+      "bbox": [
+        72.0,
+        73.8,
+        540.0,
+        647.2
+      ],
+      "block_id": 27,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Prolonged or frequently repeated skin contact may cause allergic reaction in some individuals.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PRECAUTIONARY",
+      "section_instance": 6,
+      "statement_id": "000100-01295-20250703:p4:s31"
+    },
+    {
+      "bbox": [
+        72.0,
+        73.8,
+        540.0,
+        647.2
+      ],
+      "block_id": 27,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Wash thoroughly with soap and water after handling and before eating, drinking, chewing gum, using tobacco, or using the toilet.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PRECAUTIONARY",
+      "section_instance": 6,
+      "statement_id": "000100-01295-20250703:p4:s32"
+    },
+    {
+      "bbox": [
+        72.0,
+        73.8,
+        540.0,
+        647.2
+      ],
+      "block_id": 27,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Remove and wash contaminated clothing before reuse.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PRECAUTIONARY",
+      "section_instance": 6,
+      "statement_id": "000100-01295-20250703:p4:s33"
+    },
+    {
+      "bbox": [
+        72.0,
+        73.8,
+        540.0,
+        647.2
+      ],
+      "block_id": 27,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Skin exposure may also result in a sensation described as a tingling, itching, burning, or prickly feeling.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PRECAUTIONARY",
+      "section_instance": 6,
+      "statement_id": "000100-01295-20250703:p4:s34"
+    },
+    {
+      "bbox": [
+        72.0,
+        73.8,
+        540.0,
+        647.2
+      ],
+      "block_id": 27,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Onset may occur immediately to 4 hrs. after exposure and may last 2 – 30 hrs., without damage.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PRECAUTIONARY",
+      "section_instance": 6,
+      "statement_id": "000100-01295-20250703:p4:s35"
+    },
+    {
+      "bbox": [
+        72.0,
+        73.8,
+        540.0,
+        647.2
+      ],
+      "block_id": 27,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Wash exposed areas once with soap and water.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PRECAUTIONARY",
+      "section_instance": 6,
+      "statement_id": "000100-01295-20250703:p4:s36"
+    },
+    {
+      "bbox": [
+        72.0,
+        73.8,
+        540.0,
+        647.2
+      ],
+      "block_id": 27,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 4,
+      "raw_text": "Relief from the skin sensation may be obtained by applying an oil-based cream.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PRECAUTIONARY",
+      "section_instance": 6,
+      "statement_id": "000100-01295-20250703:p4:s37"
+    },
+    {
+      "bbox": [
+        72.0,
+        142.8,
+        284.8,
+        154.8
+      ],
+      "block_id": 28,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 5,
+      "raw_text": "Personal Protective Equipment (PPE)",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "000100-01295-20250703:p5:s38"
+    },
+    {
+      "bbox": [
+        72.0,
+        184.2,
+        316.1,
+        196.2
+      ],
+      "block_id": 29,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 5,
+      "raw_text": "Applicators and other handlers must wear:",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "000100-01295-20250703:p5:s39"
+    },
+    {
+      "bbox": [
+        90.0,
+        198.0,
+        288.1,
+        210.0
+      ],
+      "block_id": 30,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p5:s39",
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 5,
+      "raw_text": "Long-sleeved shirt and long pants",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "000100-01295-20250703:p5:s40"
+    },
+    {
+      "bbox": [
+        90.0,
+        212.6,
+        486.7,
+        224.7
+      ],
+      "block_id": 31,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p5:s39",
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 5,
+      "raw_text": "Chemical-resistant gloves made of barrier laminate or Viton™ (cid:116) 14 mils",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "000100-01295-20250703:p5:s41"
+    },
+    {
+      "bbox": [
+        90.0,
+        226.5,
+        201.5,
+        238.5
+      ],
+      "block_id": 32,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p5:s39",
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 5,
+      "raw_text": "Shoes plus socks",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "000100-01295-20250703:p5:s42"
+    },
+    {
+      "bbox": [
+        90.0,
+        240.3,
+        210.0,
+        252.3
+      ],
+      "block_id": 33,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p5:s39",
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 5,
+      "raw_text": "Protective eyewear",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "000100-01295-20250703:p5:s43"
+    },
+    {
+      "bbox": [
+        72.0,
+        267.9,
+        539.8,
+        293.7
+      ],
+      "block_id": 34,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p5:s39",
+      "ops": [],
+      "page": 5,
+      "raw_text": "In addition to the above, for foliar broadcast spray treatment using a mechanically pressurized handgun in nurseries (conifer and deciduous trees), mixers, loaders, and",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "000100-01295-20250703:p5:s44"
+    },
+    {
+      "bbox": [
+        72.0,
+        295.5,
+        217.4,
+        307.5
+      ],
+      "block_id": 35,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p5:s39",
+      "ops": [],
+      "page": 5,
+      "raw_text": "applicators must also wear:",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "000100-01295-20250703:p5:s45"
+    },
+    {
+      "bbox": [
+        90.0,
+        309.3,
+        539.9,
+        348.9
+      ],
+      "block_id": 36,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p5:s45",
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 5,
+      "raw_text": "a minimum of a NIOSH-approved particulate filtering facepiece respirator with any R or P filter; OR a NIOSH-approved elastomeric particulate respirator with any R or P filter; OR a NIOSH-approved powered air purifying respirator with HE filters.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "000100-01295-20250703:p5:s46"
+    },
+    {
+      "bbox": [
+        72.0,
+        364.5,
+        540.0,
+        514.5
+      ],
+      "block_id": 37,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p5:s45",
+      "ops": [],
+      "page": 5,
+      "raw_text": "Mixers/loaders supporting aerial applications to wild rice at a rate of 0.04 lb ai per acre, and treating 1200 acres (or more) per day, must wear a minimum of a NIOSH-approved particulate filtering facepiece respirator with any R or P filter; OR a NIOSH-approved elastomeric particulate respirator with any R or P filter; OR a NIOSH-approved powered air purifying respirator with HE filters.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "000100-01295-20250703:p5:s47"
+    },
+    {
+      "bbox": [
+        72.0,
+        364.5,
+        540.0,
+        514.5
+      ],
+      "block_id": 37,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p5:s45",
+      "ops": [],
+      "page": 5,
+      "raw_text": "Discard clothing and other absorbent materials that have been drenched or heavily contaminated with this product's concentrate.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "000100-01295-20250703:p5:s48"
+    },
+    {
+      "bbox": [
+        72.0,
+        364.5,
+        540.0,
+        514.5
+      ],
+      "block_id": 37,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p5:s45",
+      "ops": [],
+      "page": 5,
+      "raw_text": "DO NOT reuse them.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "000100-01295-20250703:p5:s49"
+    },
+    {
+      "bbox": [
+        72.0,
+        364.5,
+        540.0,
+        514.5
+      ],
+      "block_id": 37,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p5:s45",
+      "ops": [],
+      "page": 5,
+      "raw_text": "Follow manufacturer's instructions for cleaning/maintaining PPE.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "000100-01295-20250703:p5:s50"
+    },
+    {
+      "bbox": [
+        72.0,
+        364.5,
+        540.0,
+        514.5
+      ],
+      "block_id": 37,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p5:s45",
+      "ops": [],
+      "page": 5,
+      "raw_text": "If no such instructions for washables, use detergent and hot water.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "000100-01295-20250703:p5:s51"
+    },
+    {
+      "bbox": [
+        72.0,
+        364.5,
+        540.0,
+        514.5
+      ],
+      "block_id": 37,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p5:s45",
+      "ops": [],
+      "page": 5,
+      "raw_text": "Keep and wash PPE separately from other laundry.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 8,
+      "statement_id": "000100-01295-20250703:p5:s52"
+    },
+    {
+      "bbox": [
+        72.0,
+        530.1,
+        194.0,
+        542.1
+      ],
+      "block_id": 38,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 5,
+      "raw_text": "Engineering Controls",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 9,
+      "statement_id": "000100-01295-20250703:p5:s53"
+    },
+    {
+      "bbox": [
+        72.0,
+        557.7,
+        540.0,
+        611.1
+      ],
+      "block_id": 39,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 5,
+      "raw_text": "When handlers use closed systems, enclosed cabs, or aircraft in a manner that meets the requirements listed in the Worker Protection Standard (WPS) for agricultural pesticides (40 CFR 170.240(d)(4-6)), the handler PPE requirements may be reduced or modified as specified in the WPS.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 9,
+      "statement_id": "000100-01295-20250703:p5:s54"
+    },
+    {
+      "bbox": [
+        77.6,
+        88.1,
+        254.3,
+        100.1
+      ],
+      "block_id": 40,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 6,
+      "raw_text": "User Safety Recommendations",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 10,
+      "statement_id": "000100-01295-20250703:p6:s55"
+    },
+    {
+      "bbox": [
+        77.6,
+        115.7,
+        157.6,
+        127.7
+      ],
+      "block_id": 41,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 6,
+      "raw_text": "Users should:",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 10,
+      "statement_id": "000100-01295-20250703:p6:s56"
+    },
+    {
+      "bbox": [
+        95.6,
+        130.3,
+        552.7,
+        156.1
+      ],
+      "block_id": 42,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p6:s56",
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 6,
+      "raw_text": "Remove clothing/PPE immediately if pesticide gets inside.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 10,
+      "statement_id": "000100-01295-20250703:p6:s57"
+    },
+    {
+      "bbox": [
+        95.6,
+        130.3,
+        552.7,
+        156.1
+      ],
+      "block_id": 42,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p6:s56",
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 6,
+      "raw_text": "Then wash thoroughly and put on clean clothing.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 10,
+      "statement_id": "000100-01295-20250703:p6:s58"
+    },
+    {
+      "bbox": [
+        95.6,
+        158.7,
+        552.8,
+        198.3
+      ],
+      "block_id": 43,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p6:s56",
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 6,
+      "raw_text": "Remove PPE immediately after handling this product.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 10,
+      "statement_id": "000100-01295-20250703:p6:s59"
+    },
+    {
+      "bbox": [
+        95.6,
+        158.7,
+        552.8,
+        198.3
+      ],
+      "block_id": 43,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p6:s56",
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 6,
+      "raw_text": "Wash the outside of gloves before removing.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 10,
+      "statement_id": "000100-01295-20250703:p6:s60"
+    },
+    {
+      "bbox": [
+        95.6,
+        158.7,
+        552.8,
+        198.3
+      ],
+      "block_id": 43,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p6:s56",
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 6,
+      "raw_text": "As soon as possible, wash thoroughly and change into clean clothing.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "PPE",
+      "section_instance": 10,
+      "statement_id": "000100-01295-20250703:p6:s61"
+    },
+    {
+      "bbox": [
+        72.0,
+        228.2,
+        205.3,
+        240.2
+      ],
+      "block_id": 44,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 6,
+      "raw_text": "Environmental Hazards",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "ENV",
+      "section_instance": 11,
+      "statement_id": "000100-01295-20250703:p6:s62"
+    },
+    {
+      "bbox": [
+        72.0,
+        255.8,
+        508.0,
+        267.8
+      ],
+      "block_id": 45,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 6,
+      "raw_text": "This pesticide is extremely toxic to fish and aquatic organisms and toxic to wildlife.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "ENV",
+      "section_instance": 11,
+      "statement_id": "000100-01295-20250703:p6:s63"
+    },
+    {
+      "bbox": [
+        72.0,
+        283.4,
+        540.0,
+        350.6
+      ],
+      "block_id": 46,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 6,
+      "raw_text": "For terrestrial uses: Do not apply directly to water or to areas where surface water is present or to intertidal areas below the mean high water mark.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "ENV",
+      "section_instance": 11,
+      "statement_id": "000100-01295-20250703:p6:s64"
+    },
+    {
+      "bbox": [
+        72.0,
+        283.4,
+        540.0,
+        350.6
+      ],
+      "block_id": 46,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 6,
+      "raw_text": "Do not apply when weather conditions favor drift from treated areas.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "ENV",
+      "section_instance": 11,
+      "statement_id": "000100-01295-20250703:p6:s65"
+    },
+    {
+      "bbox": [
+        72.0,
+        283.4,
+        540.0,
+        350.6
+      ],
+      "block_id": 46,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 6,
+      "raw_text": "Drift and runoff from treated areas may be hazardous to aquatic organisms in water adjacent to treated areas.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "ENV",
+      "section_instance": 11,
+      "statement_id": "000100-01295-20250703:p6:s66"
+    },
+    {
+      "bbox": [
+        72.0,
+        283.4,
+        540.0,
+        350.6
+      ],
+      "block_id": 46,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 6,
+      "raw_text": "Do not contaminate water when disposing of equipment washwater or rinsate.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "ENV",
+      "section_instance": 11,
+      "statement_id": "000100-01295-20250703:p6:s67"
+    },
+    {
+      "bbox": [
+        229.8,
+        74.1,
+        382.2,
+        88.1
+      ],
+      "block_id": 47,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 8,
+      "raw_text": "DIRECTIONS FOR USE",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "DIRECTIONS",
+      "section_instance": 16,
+      "statement_id": "000100-01295-20250703:p8:s68"
+    },
+    {
+      "bbox": [
+        220.3,
+        106.0,
+        391.7,
+        118.0
+      ],
+      "block_id": 48,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 8,
+      "raw_text": "RESTRICTED USE PESTICIDE",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "RUP",
+      "section_instance": 17,
+      "statement_id": "000100-01295-20250703:p8:s69"
+    },
+    {
+      "bbox": [
+        194.3,
+        287.1,
+        417.7,
+        299.1
+      ],
+      "block_id": 49,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 8,
+      "raw_text": "AGRICULTURAL USE REQUIREMENTS",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 18,
+      "statement_id": "000100-01295-20250703:p8:s70"
+    },
+    {
+      "bbox": [
+        72.0,
+        314.7,
+        540.4,
+        561.3
+      ],
+      "block_id": 50,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 8,
+      "raw_text": "Use this product only in accordance with its labeling and with the Worker Protection Standard, 40 CFR part 170.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 18,
+      "statement_id": "000100-01295-20250703:p8:s71"
+    },
+    {
+      "bbox": [
+        72.0,
+        314.7,
+        540.4,
+        561.3
+      ],
+      "block_id": 50,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 8,
+      "raw_text": "This Standard contains requirements for the protection of agricultural workers on farms, forests, nurseries, and greenhouses, and handlers of agricultural pesticides.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 18,
+      "statement_id": "000100-01295-20250703:p8:s72"
+    },
+    {
+      "bbox": [
+        72.0,
+        314.7,
+        540.4,
+        561.3
+      ],
+      "block_id": 50,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 8,
+      "raw_text": "It contains requirements for training, decontamination, notification, and emergency assistance.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 18,
+      "statement_id": "000100-01295-20250703:p8:s73"
+    },
+    {
+      "bbox": [
+        72.0,
+        314.7,
+        540.4,
+        561.3
+      ],
+      "block_id": 50,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 8,
+      "raw_text": "It also contains specific instructions and exceptions pertaining to the statements on this label about personal protective equipment (PPE) and restricted-entry interval.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 18,
+      "statement_id": "000100-01295-20250703:p8:s74"
+    },
+    {
+      "bbox": [
+        72.0,
+        314.7,
+        540.4,
+        561.3
+      ],
+      "block_id": 50,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 8,
+      "raw_text": "The requirements in this box only apply to uses of this product that are covered by the Worker Protection Standard.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 18,
+      "statement_id": "000100-01295-20250703:p8:s75"
+    },
+    {
+      "bbox": [
+        72.0,
+        314.7,
+        540.4,
+        561.3
+      ],
+      "block_id": 50,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 8,
+      "raw_text": "Do not enter or allow worker entry into treated areas during the restricted-entry interval (REI) of 24 hours.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 18,
+      "statement_id": "000100-01295-20250703:p8:s76"
+    },
+    {
+      "bbox": [
+        72.0,
+        314.7,
+        540.4,
+        561.3
+      ],
+      "block_id": 50,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 8,
+      "raw_text": "For hand detasseling or mechanically assisted detasseling of corn (field, pop, and sweet) grown for seed, and for hand harvesting of sweet corn, a 48-hour REI is required.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 18,
+      "statement_id": "000100-01295-20250703:p8:s77"
+    },
+    {
+      "bbox": [
+        72.0,
+        314.7,
+        540.4,
+        561.3
+      ],
+      "block_id": 50,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 8,
+      "raw_text": "PPE required for early entry to treated areas that is permitted under the Worker Protection Standard and that involves contact with anything that has been treated, such as plants,",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 18,
+      "statement_id": "000100-01295-20250703:p8:s78"
+    },
+    {
+      "bbox": [
+        72.0,
+        563.1,
+        155.5,
+        575.1
+      ],
+      "block_id": 51,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 8,
+      "raw_text": "soil, or water is:",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 18,
+      "statement_id": "000100-01295-20250703:p8:s79"
+    },
+    {
+      "bbox": [
+        72.0,
+        590.7,
+        139.9,
+        602.7
+      ],
+      "block_id": 52,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p8:s79",
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 8,
+      "raw_text": "Coveralls",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 18,
+      "statement_id": "000100-01295-20250703:p8:s80"
+    },
+    {
+      "bbox": [
+        72.0,
+        604.5,
+        456.8,
+        616.5
+      ],
+      "block_id": 53,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p8:s79",
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 8,
+      "raw_text": "Chemical-resistant gloves made of barrier laminate or Viton (cid:149) 14 mils",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 18,
+      "statement_id": "000100-01295-20250703:p8:s81"
+    },
+    {
+      "bbox": [
+        72.0,
+        618.3,
+        183.5,
+        630.3
+      ],
+      "block_id": 54,
+      "confidence": "MEDIUM",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p8:s79",
+      "ops": [
+        "bullet-stripped"
+      ],
+      "page": 8,
+      "raw_text": "Shoes plus socks",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 18,
+      "statement_id": "000100-01295-20250703:p8:s82"
+    },
+    {
+      "bbox": [
+        72.0,
+        661.5,
+        540.1,
+        701.1
+      ],
+      "block_id": 55,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p8:s79",
+      "ops": [],
+      "page": 8,
+      "raw_text": "FAILURE TO FOLLOW THE DIRECTIONS FOR USE AND PRECAUTIONS ON THIS LABEL MAY RESULT IN POOR INSECT CONTROL, CROP INJURY, OR ILLEGAL RESIDUES.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "AG_USE",
+      "section_instance": 18,
+      "statement_id": "000100-01295-20250703:p8:s83"
+    },
+    {
+      "bbox": [
+        72.0,
+        75.3,
+        264.8,
+        87.3
+      ],
+      "block_id": 56,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 9,
+      "raw_text": "GENERAL DIRECTIONS FOR USE",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "DIRECTIONS",
+      "section_instance": 19,
+      "statement_id": "000100-01295-20250703:p9:s84"
+    },
+    {
+      "bbox": [
+        72.0,
+        104.4,
+        540.0,
+        268.2
+      ],
+      "block_id": 57,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 9,
+      "raw_text": "Initial and residual control are contingent upon thorough crop coverage.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "DIRECTIONS",
+      "section_instance": 19,
+      "statement_id": "000100-01295-20250703:p9:s85"
+    },
+    {
+      "bbox": [
+        72.0,
+        104.4,
+        540.0,
+        268.2
+      ],
+      "block_id": 57,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 9,
+      "raw_text": "Apply with ground or aerial equipment using sufficient water to obtain full coverage of foliage.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "DIRECTIONS",
+      "section_instance": 19,
+      "statement_id": "000100-01295-20250703:p9:s86"
+    },
+    {
+      "bbox": [
+        72.0,
+        104.4,
+        540.0,
+        268.2
+      ],
+      "block_id": 57,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 9,
+      "raw_text": "Apply in a minimum of 2 gal per acre by air or 10 gal per acre by ground unless otherwise specified in this label.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "DIRECTIONS",
+      "section_instance": 19,
+      "statement_id": "000100-01295-20250703:p9:s87"
+    },
+    {
+      "bbox": [
+        72.0,
+        104.4,
+        540.0,
+        268.2
+      ],
+      "block_id": 57,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 9,
+      "raw_text": "When foliage is dense or pest pressure is high (heavier insect or egg pressure, larger larval stages), use of higher application volumes and/or higher use rates may improve initial and residual control.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "DIRECTIONS",
+      "section_instance": 19,
+      "statement_id": "000100-01295-20250703:p9:s88"
+    },
+    {
+      "bbox": [
+        72.0,
+        104.4,
+        540.0,
+        268.2
+      ],
+      "block_id": 57,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 9,
+      "raw_text": "Removable chemical extraction probes (also known as “stingers”) used in suction/extraction systems must be rinsed within the pesticide container prior to removal.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "DIRECTIONS",
+      "section_instance": 19,
+      "statement_id": "000100-01295-20250703:p9:s89"
+    },
+    {
+      "bbox": [
+        72.0,
+        104.4,
+        540.0,
+        268.2
+      ],
+      "block_id": 57,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 9,
+      "raw_text": "For cutworm control, Warrior II with Zeon Technology may be applied before, during, or after planting.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "DIRECTIONS",
+      "section_instance": 19,
+      "statement_id": "000100-01295-20250703:p9:s90"
+    },
+    {
+      "bbox": [
+        72.0,
+        104.4,
+        540.0,
+        268.2
+      ],
+      "block_id": 57,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 9,
+      "raw_text": "For soil-incorporated applications, use higher rates for improved control.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "DIRECTIONS",
+      "section_instance": 19,
+      "statement_id": "000100-01295-20250703:p9:s91"
+    },
+    {
+      "bbox": [
+        72.0,
+        264.5,
+        225.3,
+        276.5
+      ],
+      "block_id": 58,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "STORAGE AND DISPOSAL",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 26,
+      "statement_id": "000100-01295-20250703:p60:s92"
+    },
+    {
+      "bbox": [
+        72.0,
+        293.6,
+        407.0,
+        305.6
+      ],
+      "block_id": 59,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Do not contaminate water, food, or feed by storage or disposal.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 26,
+      "statement_id": "000100-01295-20250703:p60:s93"
+    },
+    {
+      "bbox": [
+        72.0,
+        321.2,
+        172.8,
+        333.2
+      ],
+      "block_id": 60,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Pesticide Storage",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 27,
+      "statement_id": "000100-01295-20250703:p60:s94"
+    },
+    {
+      "bbox": [
+        72.0,
+        335.0,
+        533.9,
+        388.4
+      ],
+      "block_id": 61,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Store in original containers only.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 27,
+      "statement_id": "000100-01295-20250703:p60:s95"
+    },
+    {
+      "bbox": [
+        72.0,
+        335.0,
+        533.9,
+        388.4
+      ],
+      "block_id": 61,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Keep container closed when not in use.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 27,
+      "statement_id": "000100-01295-20250703:p60:s96"
+    },
+    {
+      "bbox": [
+        72.0,
+        335.0,
+        533.9,
+        388.4
+      ],
+      "block_id": 61,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Do not store near food or feed.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 27,
+      "statement_id": "000100-01295-20250703:p60:s97"
+    },
+    {
+      "bbox": [
+        72.0,
+        335.0,
+        533.9,
+        388.4
+      ],
+      "block_id": 61,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "In case of spill or leak on floor or paved surfaces, soak up with sand, earth, or synthetic absorbent.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 27,
+      "statement_id": "000100-01295-20250703:p60:s98"
+    },
+    {
+      "bbox": [
+        72.0,
+        335.0,
+        533.9,
+        388.4
+      ],
+      "block_id": 61,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Remove to chemical waste area.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 27,
+      "statement_id": "000100-01295-20250703:p60:s99"
+    },
+    {
+      "bbox": [
+        72.0,
+        335.0,
+        533.9,
+        388.4
+      ],
+      "block_id": 61,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "DO NOT ALLOW PRODUCT TO FREEZE.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 27,
+      "statement_id": "000100-01295-20250703:p60:s100"
+    },
+    {
+      "bbox": [
+        72.0,
+        404.0,
+        178.0,
+        416.0
+      ],
+      "block_id": 62,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Pesticide Disposal",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 28,
+      "statement_id": "000100-01295-20250703:p60:s101"
+    },
+    {
+      "bbox": [
+        72.0,
+        417.8,
+        537.0,
+        485.0
+      ],
+      "block_id": 63,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Pesticide wastes are acutely hazardous.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 28,
+      "statement_id": "000100-01295-20250703:p60:s102"
+    },
+    {
+      "bbox": [
+        72.0,
+        417.8,
+        537.0,
+        485.0
+      ],
+      "block_id": 63,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Improper disposal of excess pesticide, spray mixture, or rinsate is a violation of federal law.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 28,
+      "statement_id": "000100-01295-20250703:p60:s103"
+    },
+    {
+      "bbox": [
+        72.0,
+        417.8,
+        537.0,
+        485.0
+      ],
+      "block_id": 63,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "If these wastes cannot be disposed of by use according to label instructions, contact your state pesticide or environmental control agency, or the hazardous waste representative at the nearest EPA regional office for guidance.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 28,
+      "statement_id": "000100-01295-20250703:p60:s104"
+    },
+    {
+      "bbox": [
+        72.0,
+        500.6,
+        374.2,
+        512.6
+      ],
+      "block_id": 64,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Container Handling [(less than or equal to 5 gallons)]",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 29,
+      "statement_id": "000100-01295-20250703:p60:s105"
+    },
+    {
+      "bbox": [
+        72.0,
+        514.4,
+        539.7,
+        636.8
+      ],
+      "block_id": 65,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Non-refillable container.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 29,
+      "statement_id": "000100-01295-20250703:p60:s106"
+    },
+    {
+      "bbox": [
+        72.0,
+        514.4,
+        539.7,
+        636.8
+      ],
+      "block_id": 65,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Do not reuse or refill this container.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 29,
+      "statement_id": "000100-01295-20250703:p60:s107"
+    },
+    {
+      "bbox": [
+        72.0,
+        514.4,
+        539.7,
+        636.8
+      ],
+      "block_id": 65,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Triple rinse container (or equivalent) promptly after emptying.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 29,
+      "statement_id": "000100-01295-20250703:p60:s108"
+    },
+    {
+      "bbox": [
+        72.0,
+        514.4,
+        539.7,
+        636.8
+      ],
+      "block_id": 65,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Triple rinse as follows: Empty the remaining contents into application equipment or a mix tank and drain for 10 seconds after the flow begins to drip.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 29,
+      "statement_id": "000100-01295-20250703:p60:s109"
+    },
+    {
+      "bbox": [
+        72.0,
+        514.4,
+        539.7,
+        636.8
+      ],
+      "block_id": 65,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Fill the container ¼ full with water and recap.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 29,
+      "statement_id": "000100-01295-20250703:p60:s110"
+    },
+    {
+      "bbox": [
+        72.0,
+        514.4,
+        539.7,
+        636.8
+      ],
+      "block_id": 65,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Shake for 10 seconds.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 29,
+      "statement_id": "000100-01295-20250703:p60:s111"
+    },
+    {
+      "bbox": [
+        72.0,
+        514.4,
+        539.7,
+        636.8
+      ],
+      "block_id": 65,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Pour rinsate into application equipment or a mix tank or store rinsate for later use and disposal.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 29,
+      "statement_id": "000100-01295-20250703:p60:s112"
+    },
+    {
+      "bbox": [
+        72.0,
+        514.4,
+        539.7,
+        636.8
+      ],
+      "block_id": 65,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Drain for 10 seconds after the flow begins to drip.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 29,
+      "statement_id": "000100-01295-20250703:p60:s113"
+    },
+    {
+      "bbox": [
+        72.0,
+        514.4,
+        539.7,
+        636.8
+      ],
+      "block_id": 65,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Repeat this procedure two more times.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 29,
+      "statement_id": "000100-01295-20250703:p60:s114"
+    },
+    {
+      "bbox": [
+        72.0,
+        514.4,
+        539.7,
+        636.8
+      ],
+      "block_id": 65,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 60,
+      "raw_text": "Then offer for recycling if available or puncture and dispose of in a sanitary landfill, or by incineration, or by other procedures approved by state and local authorities.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 29,
+      "statement_id": "000100-01295-20250703:p60:s115"
+    },
+    {
+      "bbox": [
+        72.0,
+        102.5,
+        326.8,
+        114.5
+      ],
+      "block_id": 66,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 61,
+      "raw_text": "Container Handling [(greater than 5 gallons)]",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s116"
+    },
+    {
+      "bbox": [
+        72.0,
+        116.3,
+        540.0,
+        337.0
+      ],
+      "block_id": 67,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 61,
+      "raw_text": "Refillable container.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s117"
+    },
+    {
+      "bbox": [
+        72.0,
+        116.3,
+        540.0,
+        337.0
+      ],
+      "block_id": 67,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 61,
+      "raw_text": "Refill this container with pesticide only.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s118"
+    },
+    {
+      "bbox": [
+        72.0,
+        116.3,
+        540.0,
+        337.0
+      ],
+      "block_id": 67,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 61,
+      "raw_text": "Do not reuse this container for any other purpose.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s119"
+    },
+    {
+      "bbox": [
+        72.0,
+        116.3,
+        540.0,
+        337.0
+      ],
+      "block_id": 67,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 61,
+      "raw_text": "Cleaning the container before final disposal is the responsibility of the person disposing of the container.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s120"
+    },
+    {
+      "bbox": [
+        72.0,
+        116.3,
+        540.0,
+        337.0
+      ],
+      "block_id": 67,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 61,
+      "raw_text": "Cleaning before refilling is the responsibility of the person refilling.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s121"
+    },
+    {
+      "bbox": [
+        72.0,
+        116.3,
+        540.0,
+        337.0
+      ],
+      "block_id": 67,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 61,
+      "raw_text": "To clean container before final disposal, empty the remaining contents from this container into application equipment or mix tank.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s122"
+    },
+    {
+      "bbox": [
+        72.0,
+        116.3,
+        540.0,
+        337.0
+      ],
+      "block_id": 67,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 61,
+      "raw_text": "Fill the container about 10 percent full with water.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s123"
+    },
+    {
+      "bbox": [
+        72.0,
+        116.3,
+        540.0,
+        337.0
+      ],
+      "block_id": 67,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 61,
+      "raw_text": "Agitate vigorously or recirculate water with the pump for 2 minutes.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s124"
+    },
+    {
+      "bbox": [
+        72.0,
+        116.3,
+        540.0,
+        337.0
+      ],
+      "block_id": 67,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 61,
+      "raw_text": "Pour or pump rinsate into application equipment or rinsate collection system.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s125"
+    },
+    {
+      "bbox": [
+        72.0,
+        116.3,
+        540.0,
+        337.0
+      ],
+      "block_id": 67,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 61,
+      "raw_text": "Repeat this rinsing procedure two more times.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s126"
+    },
+    {
+      "bbox": [
+        72.0,
+        116.3,
+        540.0,
+        337.0
+      ],
+      "block_id": 67,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 61,
+      "raw_text": "Then offer for recycling if available or puncture and dispose of in a sanitary landfill, or by incineration, or by other procedures approved by state and local authorities.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s127"
+    },
+    {
+      "bbox": [
+        72.0,
+        116.3,
+        540.0,
+        337.0
+      ],
+      "block_id": 67,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 61,
+      "raw_text": "CONTAINER IS NOT SAFE FOR FOOD, FEED, OR DRINKING WATER!",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s128"
+    },
+    {
+      "bbox": [
+        72.0,
+        116.3,
+        540.0,
+        337.0
+      ],
+      "block_id": 67,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 61,
+      "raw_text": "Warrior II with Zeon Technology®, the ALLIANCE FRAME the SYNGENTA Logo and the PURPOSE ICON are Trademarks of a Syngenta Group Company",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s129"
+    },
+    {
+      "bbox": [
+        72.0,
+        352.6,
+        458.2,
+        435.4
+      ],
+      "block_id": 68,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 61,
+      "raw_text": "Viton™ is a trademark of The Chemours Company FC, LLC ©20XX Syngenta For non-emergency (e.g. current product information) call Syngenta Crop Protection at 1-866-796-4368.",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s130"
+    },
+    {
+      "bbox": [
+        72.0,
+        452.7,
+        166.0,
+        464.7
+      ],
+      "block_id": 69,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": null,
+      "ops": [],
+      "page": 61,
+      "raw_text": "Manufactured for:",
+      "role": "HEADER",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s131"
+    },
+    {
+      "bbox": [
+        72.0,
+        466.5,
+        238.1,
+        478.5
+      ],
+      "block_id": 70,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p61:s131",
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 61,
+      "raw_text": "Syngenta Crop Protection, LLC",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s132"
+    },
+    {
+      "bbox": [
+        72.0,
+        480.3,
+        160.2,
+        492.3
+      ],
+      "block_id": 71,
+      "confidence": "LOW",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p61:s131",
+      "ops": [
+        "heuristic-break"
+      ],
+      "page": 61,
+      "raw_text": "P. O. Box 18300",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s133"
+    },
+    {
+      "bbox": [
+        72.0,
+        494.1,
+        437.1,
+        537.1
+      ],
+      "block_id": 72,
+      "confidence": "HIGH",
+      "label_file_id": "000100-01295-20250703",
+      "list_header_id": "000100-01295-20250703:p61:s131",
+      "ops": [],
+      "page": 61,
+      "raw_text": "Greensboro, North Carolina 27419-8300 Warrior II with Zeon Technology 1295 MAS 1114 AMEND-D FEB2022-CL – jvb – 6/23/2025 000100-01295.20220204D.Warrior II with Zeon Technology-AMEND-FEB2022-CL.pdf",
+      "role": "STATEMENT",
+      "route": null,
+      "section_id": "STORAGE",
+      "section_instance": 30,
+      "statement_id": "000100-01295-20250703:p61:s134"
+    }
+  ],
+  "strict": {
+    "indexEntries": 0,
+    "results": [
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p3:s1"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p3:s2"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p3:s3"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p3:s4"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s5"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s6"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s7"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s8"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s9"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s10"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s11"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s12"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s13"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s14"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s15"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s16"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s17"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s18"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s19"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s20"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s21"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s22"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s23"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s24"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s25"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s26"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s27"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s28"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s29"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s30"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s31"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s32"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s33"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s34"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s35"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s36"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p4:s37"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s38"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s39"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s40"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s41"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s42"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s43"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s44"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s45"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s46"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s47"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s48"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s49"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s50"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s51"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s52"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s53"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p5:s54"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s55"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s56"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s57"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s58"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s59"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s60"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s61"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s62"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s63"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s64"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s65"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s66"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p6:s67"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s68"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s69"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s70"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s71"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s72"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s73"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s74"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s75"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s76"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s77"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s78"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s79"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s80"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s81"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s82"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p8:s83"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p9:s84"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p9:s85"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p9:s86"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p9:s87"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p9:s88"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p9:s89"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p9:s90"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p9:s91"
+        ],
+        "status": "OUT_OF_GUIDE_SCOPE"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s92"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s93"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s94"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s95"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s96"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s97"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s98"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s99"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s100"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s101"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s102"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s103"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s104"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s105"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s106"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s107"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s108"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s109"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s110"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s111"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s112"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s113"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s114"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p60:s115"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s116"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s117"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s118"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s119"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s120"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s121"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s122"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s123"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s124"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s125"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s126"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s127"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s128"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s129"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s130"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s131"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s132"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s133"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      },
+      {
+        "audit": null,
+        "entryRefs": [],
+        "esSha256": null,
+        "esText": null,
+        "guards": {},
+        "reason": null,
+        "statementIds": [
+          "000100-01295-20250703:p61:s134"
+        ],
+        "status": "UNMATCHED_NO_ENTRY"
+      }
+    ]
+  },
+  "summary": {
+    "coveredSectionStatements": 111,
+    "hypotheticalStatuses": {
+      "HYPOTHETICAL_EXACT": 22,
+      "HYPOTHETICAL_EXACT_SPAN": 1,
+      "OUT_OF_GUIDE_SCOPE": 23,
+      "UNMATCHED_NO_ENTRY": 85,
+      "UNMATCHED_PARTIAL": 2
+    },
+    "statements": 134,
+    "strictStatuses": {
+      "OUT_OF_GUIDE_SCOPE": 23,
+      "UNMATCHED_NO_ENTRY": 111
+    }
+  }
+}

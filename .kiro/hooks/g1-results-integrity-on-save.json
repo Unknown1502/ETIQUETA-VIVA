@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "g1-results-integrity-on-save",
+      "description": "When G1 result or audit files change, check the recorded decision is consistent with docs/16 section 8 (zero critical or negation errors, coverage threshold, audit and gold present for PASS).",
+      "trigger": "PostFileSave",
+      "matcher": "benchmark[\\\\/]g1[\\\\/](results|audit)[\\\\/].*\\.(json|jsonl)$",
+      "action": { "type": "command", "command": "python scripts/kiro_hook.py results-integrity" },
+      "timeout": 60,
+      "enabled": true
+    }
+  ]
+}

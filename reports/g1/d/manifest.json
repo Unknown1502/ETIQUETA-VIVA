@@ -1,0 +1,141 @@
+{
+  "corpusManifestSha256": "1246d237a14d4270a21c0d9ab601eda62faf985e681985af7ccfa87c39bad149",
+  "g1Decision": "INCOMPLETE",
+  "generatedBy": "reports/g1/d/generate_packets.py",
+  "guideContextCsvSha256": "e152cd1e40a96fc797ed4440e40888344e81b6f6447874d8fa87ca10e8fb2bb1",
+  "guideEntries": 264,
+  "guideEntriesSha256": "3fd63b2e38d86327704194b19e4f449940b85795c46410ebd5719c9db06c9906",
+  "guidePdfSha256": "03af262306614784e5a81f45cfd1e672994c2e0c229e7822da52f24183be3335",
+  "guideVerifiedEntries": 0,
+  "humanAnnotationsSubmitted": 0,
+  "humanGoldAnnotations": 0,
+  "labels": [
+    {
+      "labelFileId": "000100-01295-20250703",
+      "machineCandidatesCsvSha256": "ea52b5f02956a7b0c1c94e99dbeb1c8364b213f09f21d13e6aeecdcc455181bc",
+      "pdfSha256": "dcb3decf4e9f62ecf9455c8bc375bcfe0bf09d9802ae987acaa3f27ce3301420",
+      "proposedCandidates": 23
+    },
+    {
+      "labelFileId": "000100-01442-20221214",
+      "machineCandidatesCsvSha256": "40ee0c8f88cbd64e9b3b3fd61ccfb2cae0c9f090b6c9cbd6faf0e5fed920eb8e",
+      "pdfSha256": "966ed8c18bcdd0bb230be82e6c56b7c42991f1593470e34175a84c6f0aafd4a8",
+      "proposedCandidates": 24
+    },
+    {
+      "labelFileId": "000100-01615-20220401",
+      "machineCandidatesCsvSha256": "a3f6635c3f4dd8059ff4511691992f897099ae78dff248bdbe6f918ee9be82dd",
+      "pdfSha256": "a8e91bb7cf968cc2e844355e9e913e2f32d43878a1a8b0bab717b24d61cb5fb8",
+      "proposedCandidates": 6
+    },
+    {
+      "labelFileId": "000264-00840-20191007",
+      "machineCandidatesCsvSha256": "44ff950cde5fd929d40f83ea38c18d073119df9b732f166fbe60d5c31bb46a6e",
+      "pdfSha256": "24ebcbeb35e6b4cdf7e246ebedd2b436d593d735c011829423bda90dd24074c2",
+      "proposedCandidates": 17
+    },
+    {
+      "labelFileId": "000279-03315-20211119",
+      "machineCandidatesCsvSha256": "6aeb5a87a6a548681d0a7da498c17e1ca99c4b7da18022e4091179b1d4acaad2",
+      "pdfSha256": "c5a1e8ad0d4f61f00f543ffd25a7b21e3e7e100961af4ad1420bc7b2705b3545",
+      "proposedCandidates": 21
+    },
+    {
+      "labelFileId": "000279-03329-20211119",
+      "machineCandidatesCsvSha256": "a74f9b97b569e7cfc90328c692432bffcbe64397b713ce3bdd886780d2101ced",
+      "pdfSha256": "7b37b8cb4539b60cdb695a005036278e49c7e7e7f9dc70992807d5dc194192bd",
+      "proposedCandidates": 17
+    },
+    {
+      "labelFileId": "000279-03380-20260629",
+      "machineCandidatesCsvSha256": "59c896c0a9ecc5f52bb2ecd3554db9764e2f3265b492178492caf4a586f89301",
+      "pdfSha256": "18a1926ad15d8c339ce0012a61a7a35d51218b3423c09ecd1b80ba0da17b9166",
+      "proposedCandidates": 0
+    },
+    {
+      "labelFileId": "005481-00577-20170801",
+      "machineCandidatesCsvSha256": "5b6da280c0d889d19837e4b460208ce9329cfb4c58e77c643200b8a028c23c8c",
+      "pdfSha256": "290f6656941ca967014f93ddc9f40257191cabb2df31ac23edc702f6fb326da0",
+      "proposedCandidates": 22
+    },
+    {
+      "labelFileId": "005785-00022-20260817",
+      "machineCandidatesCsvSha256": "c88699c01ee26d77316538d5a1463960e9853b30e0cd7ed76b762e5ed875294e",
+      "pdfSha256": "8fe632a1414810b12b1047c2a79b5c7d30f8f304b6d60ad4b8d495c43f612d46",
+      "proposedCandidates": 27
+    },
+    {
+      "labelFileId": "011220-00039-20221202",
+      "machineCandidatesCsvSha256": "fc6dea1915f6179b36471eb46d472d5f16395b28070e0cf0addb9af471d99803",
+      "pdfSha256": "924d97de6cc2dc4dee4e9f9d474ee910e6125cd9ab68cfd4345483fd62998154",
+      "proposedCandidates": 22
+    },
+    {
+      "labelFileId": "019713-00568-20210521",
+      "machineCandidatesCsvSha256": "41fe0cc53d7c957ed15fc4c401b51eb49f8e8d2653784809706d1d948afbd374",
+      "pdfSha256": "4e4b81fe49d2fbaa87a3697b82d8ec8d112b31b4938bb66a7c92cf6d98c20d8a",
+      "proposedCandidates": 9
+    },
+    {
+      "labelFileId": "034704-01078-20250709",
+      "machineCandidatesCsvSha256": "51105f3acfa9dbde767279c623b8fcfedc1b14936dac9d0c29047279f00cbdaf",
+      "pdfSha256": "58bf18208ad2c3940cf046774938bad23c4c9e734c3b6e326edd9edd7e08b0d9",
+      "proposedCandidates": 15
+    },
+    {
+      "labelFileId": "042750-00101-20050630",
+      "machineCandidatesCsvSha256": "a6da7722f7f18f81d6cd4b14282eca943b52ae0e511a2b473a4d7e4427cce461",
+      "pdfSha256": "a08cebadb4b8c3ad8b822dc6231b6fc00192d2bae151ff365f899396f2372db3",
+      "proposedCandidates": 9
+    },
+    {
+      "labelFileId": "042750-00157-20250303",
+      "machineCandidatesCsvSha256": "c308c1208d3bb62ccda10acdef327b06dbffa69a3cba27414dd0ef610d964885",
+      "pdfSha256": "f5562ffa9454f8c34aa15f2e9ef2c45c756d269e8cb2efc9cf431f01f7522a95",
+      "proposedCandidates": 13
+    },
+    {
+      "labelFileId": "062719-00370-20030313",
+      "machineCandidatesCsvSha256": "436b0a37736b0aeb4d6ac787c46f4478215ed501298757fe74abb3d68ebfe06c",
+      "pdfSha256": "227242de78cca889fd418aa570cad57b7f7081e53d224c636ef0a2f7b1a75cfc",
+      "proposedCandidates": 49
+    },
+    {
+      "labelFileId": "070506-00346-20240228",
+      "machineCandidatesCsvSha256": "32f2b2e059027ffec90fc39d13489fe71b2b107f3be1dbd8d615e90e4ffb39ac",
+      "pdfSha256": "d2e320a969537182536c05ca8c9468189c3e4b9c7da7f64d9161e6a5959b8dcd",
+      "proposedCandidates": 14
+    },
+    {
+      "labelFileId": "081927-00064-20171019",
+      "machineCandidatesCsvSha256": "5e9c4cefe6b25e07e2c4b90d32fb0c68eaed8146535fcbc42f41a830e043b887",
+      "pdfSha256": "300f1fdafb081d85f84e96534370a00a754707b4e5e4647eb9471db009276601",
+      "proposedCandidates": 34
+    },
+    {
+      "labelFileId": "087290-00035-20220824",
+      "machineCandidatesCsvSha256": "a3a6742153901fc03e1c0ea04ba40366c6997c5bc1d55ba645d61a9401675696",
+      "pdfSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "proposedCandidates": 28
+    },
+    {
+      "labelFileId": "089167-00098-20210802",
+      "machineCandidatesCsvSha256": "df609866dbb3a66cb0a4c1334c46663cd2cabe9032abcf40a9c10d31c2e1eb0e",
+      "pdfSha256": "8db4b651ba8c29670488e6c6bcbb0c1eb90ea173ce873fe9f24bdd4a36f49be9",
+      "proposedCandidates": 24
+    },
+    {
+      "labelFileId": "089432-00001-20250821",
+      "machineCandidatesCsvSha256": "a219d6876143e852541310a52b8d549cbbdcdbf8853557ac70a53536c1c7559f",
+      "pdfSha256": "6dae5abecae9ebc0e217fa4ba4d7ba1ea2e0f3a6e0e1eae95fa239911d4cb8da",
+      "proposedCandidates": 31
+    }
+  ],
+  "manifestSha256": "e986807dadfb3755bd6a7a82258f6fad18ddf59191bfde8b0d311ee86de16083",
+  "note": "All proposed candidates have candidateStatus=PROPOSED_UNVERIFIED. No Spanish text is included in these packets. Reviewer decisions must come from reading the original PDF and Guide PDF directly.",
+  "proposedMatchResultObjects": 405,
+  "proposedMatchStatements": 430,
+  "purpose": "Human-review context aid. Machine output only. No reviewer decisions are pre-filled or suggested.",
+  "reviewerInstructionsSha256": "5249d67e8e5614035897d540d12adfcd1dddd006d8002200b2c15d720714ee7a",
+  "schemaVersion": "1.0.0"
+}

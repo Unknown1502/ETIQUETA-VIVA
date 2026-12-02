@@ -1,0 +1,902 @@
+{
+  "gatePreliminary": {
+    "criteria": [
+      {
+        "detail": "all gate facts supplied",
+        "id": "inputs-recorded",
+        "satisfied": true
+      },
+      {
+        "detail": "20 frozen label PDFs match the manifest and FROZEN.json",
+        "id": "corpus-frozen",
+        "satisfied": true
+      },
+      {
+        "detail": "Guide PDF matches the SHA-256 pinned in source.json",
+        "id": "guide-pinned",
+        "satisfied": true
+      },
+      {
+        "detail": "gold A for all 20 labels, reviewer B >= 20%, adjudication, attestations, verified Guide entries (validate.py)",
+        "id": "human-work-complete",
+        "satisfied": false
+      },
+      {
+        "detail": "a human verdict for every accepted match (docs/16 §6)",
+        "id": "audit-complete",
+        "satisfied": true
+      },
+      {
+        "detail": "criticalErrors=0 negationErrors=0 templateErrors=0",
+        "id": "no-safety-errors",
+        "satisfied": true
+      },
+      {
+        "detail": "coverage source 'NOT_COMPUTABLE_NO_HUMAN_GOLD'; only HUMAN_GOLD counts",
+        "id": "coverage-from-human-gold",
+        "satisfied": false
+      },
+      {
+        "detail": "threshold 0.6 (docs/16 §1, DEC-001), coverage None",
+        "id": "coverage-threshold",
+        "satisfied": false
+      },
+      {
+        "detail": "every accepted match carries the full provenance record",
+        "id": "provenance-complete",
+        "satisfied": true
+      },
+      {
+        "detail": "an independent re-run produced byte-identical outputs",
+        "id": "reproduced",
+        "satisfied": false
+      }
+    ],
+    "decision": "INCOMPLETE",
+    "facts": {
+      "auditComplete": true,
+      "corpusIntact": true,
+      "coverage": null,
+      "coverageSource": "NOT_COMPUTABLE_NO_HUMAN_GOLD",
+      "criticalErrors": 0,
+      "guidePinned": true,
+      "humanWorkComplete": false,
+      "negationErrors": 0,
+      "provenanceComplete": true,
+      "reproduced": null,
+      "templateErrors": 0
+    },
+    "note": "reproduced is null until a second run is compared (finalize step); the decision cannot be PASS without human work.",
+    "reasons": [
+      "not satisfied: human-work-complete, coverage-from-human-gold, reproduced"
+    ],
+    "threshold": 0.6
+  },
+  "humanWork": {
+    "checks": [
+      {
+        "id": "corpus-frozen",
+        "status": "PASS"
+      },
+      {
+        "id": "a-submitted",
+        "status": "PENDING"
+      },
+      {
+        "id": "page-status",
+        "status": "PENDING"
+      },
+      {
+        "id": "rows-valid",
+        "status": "PENDING"
+      },
+      {
+        "id": "signal-words",
+        "status": "PENDING"
+      },
+      {
+        "id": "adjudication",
+        "status": "PENDING"
+      },
+      {
+        "id": "gold-files",
+        "status": "PENDING"
+      },
+      {
+        "id": "guide-verified",
+        "status": "PENDING"
+      },
+      {
+        "id": "reviewer-b",
+        "status": "PENDING"
+      },
+      {
+        "id": "attestations",
+        "status": "PENDING"
+      }
+    ],
+    "complete": false
+  },
+  "inputs": {
+    "allPdfsMatchManifest": true,
+    "corpusIntegrityProblems": [],
+    "corpusManifestSha256": "1246d237a14d4270a21c0d9ab601eda62faf985e681985af7ccfa87c39bad149",
+    "guideCorpusVersion": "0.1.0-needs-manual",
+    "guideEntries": 264,
+    "guideEntriesSha256": "3fd63b2e38d86327704194b19e4f449940b85795c46410ebd5719c9db06c9906",
+    "guidePdfSha256": "03af262306614784e5a81f45cfd1e672994c2e0c229e7822da52f24183be3335",
+    "guidePinned": true,
+    "guideVerifiedEntries": 0
+  },
+  "kind": "G1 implementation benchmark (machine diagnostic; not the G1 gate metric)",
+  "machineShareDefinition": "proposedMatchStatements / coveredStatements: covered = parser statements (STATEMENT or HEADER rows) in a guide-covered section; proposed = statements in a HYPOTHETICAL_EXACT or HYPOTHETICAL_EXACT_SPAN result against a cleanly paired but UNVERIFIED Guide entry. Occurrence-level (each repeated occurrence counts once per occurrence, as docs/16 §3 does for gold). Parser misses and text on unreadable pages are not in this denominator.",
+  "matcher": "ev_pipeline.match 0.1.0",
+  "methodBreakdown": {
+    "HYPOTHETICAL_EXACT": 380,
+    "HYPOTHETICAL_EXACT_SPAN": 50
+  },
+  "normalization": "norm-v1 (ev_pipeline.match.normalize.key, unchanged)",
+  "perLabel": [
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "ENV",
+        "FIRST_AID",
+        "KOOROC",
+        "PPE",
+        "PRECAUTIONARY",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "MISUSE",
+        "PHYSCHEM"
+      ],
+      "coveredStatements": 110,
+      "guardFailed": 0,
+      "labelFileId": "000100-01295-20250703",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": 0.2182,
+      "pages": 61,
+      "parserSignalWord": "WARNING",
+      "pdfSha256": "dcb3decf4e9f62ecf9455c8bc375bcfe0bf09d9802ae987acaa3f27ce3301420",
+      "printedPagesDetected": 59,
+      "proposedMatches": 24,
+      "statements": 132,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 84,
+      "unmatchedPartial": 2,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "ENV",
+        "FIRST_AID",
+        "KOOROC",
+        "PPE",
+        "PRECAUTIONARY",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "MISUSE",
+        "PHYSCHEM"
+      ],
+      "coveredStatements": 156,
+      "guardFailed": 0,
+      "labelFileId": "000100-01442-20221214",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": 0.1603,
+      "pages": 38,
+      "parserSignalWord": "CAUTION",
+      "pdfSha256": "966ed8c18bcdd0bb230be82e6c56b7c42991f1593470e34175a84c6f0aafd4a8",
+      "printedPagesDetected": 37,
+      "proposedMatches": 25,
+      "statements": 173,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 130,
+      "unmatchedPartial": 1,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "FIRST_AID",
+        "KOOROC",
+        "PPE",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "MISUSE",
+        "PRECAUTIONARY",
+        "ENV",
+        "PHYSCHEM"
+      ],
+      "coveredStatements": 93,
+      "guardFailed": 0,
+      "labelFileId": "000100-01615-20220401",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": 0.0645,
+      "pages": 18,
+      "parserSignalWord": "WARNING",
+      "pdfSha256": "a8e91bb7cf968cc2e844355e9e913e2f32d43878a1a8b0bab717b24d61cb5fb8",
+      "printedPagesDetected": 1,
+      "proposedMatches": 6,
+      "statements": 173,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 79,
+      "unmatchedPartial": 8,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "ENV",
+        "FIRST_AID",
+        "PHYSCHEM",
+        "PPE",
+        "PRECAUTIONARY",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "KOOROC",
+        "MISUSE"
+      ],
+      "coveredStatements": 132,
+      "guardFailed": 0,
+      "labelFileId": "000264-00840-20191007",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": 0.1288,
+      "pages": 34,
+      "parserSignalWord": "WARNING",
+      "pdfSha256": "24ebcbeb35e6b4cdf7e246ebedd2b436d593d735c011829423bda90dd24074c2",
+      "printedPagesDetected": 0,
+      "proposedMatches": 17,
+      "statements": 149,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 114,
+      "unmatchedPartial": 1,
+      "unparsedRecords": 1,
+      "unreadablePages": 1
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "ENV",
+        "FIRST_AID",
+        "KOOROC",
+        "PHYSCHEM",
+        "PPE",
+        "PRECAUTIONARY",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "MISUSE"
+      ],
+      "coveredStatements": 128,
+      "guardFailed": 0,
+      "labelFileId": "000279-03315-20211119",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": 0.1797,
+      "pages": 41,
+      "parserSignalWord": "CAUTION",
+      "pdfSha256": "c5a1e8ad0d4f61f00f543ffd25a7b21e3e7e100961af4ad1420bc7b2705b3545",
+      "printedPagesDetected": 1,
+      "proposedMatches": 23,
+      "statements": 229,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 102,
+      "unmatchedPartial": 3,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "ENV",
+        "FIRST_AID",
+        "KOOROC",
+        "PHYSCHEM",
+        "PPE",
+        "PRECAUTIONARY",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "MISUSE"
+      ],
+      "coveredStatements": 123,
+      "guardFailed": 0,
+      "labelFileId": "000279-03329-20211119",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": 0.1545,
+      "pages": 44,
+      "parserSignalWord": "WARNING",
+      "pdfSha256": "7b37b8cb4539b60cdb695a005036278e49c7e7e7f9dc70992807d5dc194192bd",
+      "printedPagesDetected": 1,
+      "proposedMatches": 19,
+      "statements": 223,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 99,
+      "unmatchedPartial": 5,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [],
+      "coveredSectionsNotDetected": [
+        "SIGNAL",
+        "KOOROC",
+        "RUP",
+        "MISUSE",
+        "FIRST_AID",
+        "PRECAUTIONARY",
+        "PPE",
+        "ENV",
+        "PHYSCHEM",
+        "STORAGE"
+      ],
+      "coveredStatements": 0,
+      "guardFailed": 0,
+      "labelFileId": "000279-03380-20260629",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": null,
+      "pages": 33,
+      "parserSignalWord": null,
+      "pdfSha256": "18a1926ad15d8c339ce0012a61a7a35d51218b3423c09ecd1b80ba0da17b9166",
+      "printedPagesDetected": 1,
+      "proposedMatches": 0,
+      "statements": 31,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 0,
+      "unmatchedPartial": 0,
+      "unparsedRecords": 31,
+      "unreadablePages": 31
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "ENV",
+        "FIRST_AID",
+        "KOOROC",
+        "PPE",
+        "PRECAUTIONARY",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "MISUSE",
+        "PHYSCHEM"
+      ],
+      "coveredStatements": 122,
+      "guardFailed": 0,
+      "labelFileId": "005481-00577-20170801",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": 0.1885,
+      "pages": 8,
+      "parserSignalWord": "WARNING",
+      "pdfSha256": "290f6656941ca967014f93ddc9f40257191cabb2df31ac23edc702f6fb326da0",
+      "printedPagesDetected": 7,
+      "proposedMatches": 23,
+      "statements": 164,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 98,
+      "unmatchedPartial": 1,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "ENV",
+        "FIRST_AID",
+        "KOOROC",
+        "PHYSCHEM",
+        "PPE",
+        "PRECAUTIONARY",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "MISUSE"
+      ],
+      "coveredStatements": 253,
+      "guardFailed": 0,
+      "labelFileId": "005785-00022-20260817",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": 0.1107,
+      "pages": 43,
+      "parserSignalWord": "DANGER",
+      "pdfSha256": "8fe632a1414810b12b1047c2a79b5c7d30f8f304b6d60ad4b8d495c43f612d46",
+      "printedPagesDetected": 41,
+      "proposedMatches": 28,
+      "statements": 320,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 217,
+      "unmatchedPartial": 8,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "ENV",
+        "FIRST_AID",
+        "KOOROC",
+        "PHYSCHEM",
+        "PPE",
+        "PRECAUTIONARY",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "MISUSE"
+      ],
+      "coveredStatements": 178,
+      "guardFailed": 0,
+      "labelFileId": "011220-00039-20221202",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": 0.1348,
+      "pages": 48,
+      "parserSignalWord": "DANGER",
+      "pdfSha256": "924d97de6cc2dc4dee4e9f9d474ee910e6125cd9ab68cfd4345483fd62998154",
+      "printedPagesDetected": 46,
+      "proposedMatches": 24,
+      "statements": 245,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 143,
+      "unmatchedPartial": 11,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "ENV",
+        "FIRST_AID",
+        "KOOROC",
+        "PPE",
+        "PRECAUTIONARY",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "MISUSE",
+        "PHYSCHEM"
+      ],
+      "coveredStatements": 94,
+      "guardFailed": 0,
+      "labelFileId": "019713-00568-20210521",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": 0.0957,
+      "pages": 15,
+      "parserSignalWord": "WARNING",
+      "pdfSha256": "4e4b81fe49d2fbaa87a3697b82d8ec8d112b31b4938bb66a7c92cf6d98c20d8a",
+      "printedPagesDetected": 14,
+      "proposedMatches": 9,
+      "statements": 108,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 81,
+      "unmatchedPartial": 4,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "ENV",
+        "FIRST_AID",
+        "KOOROC",
+        "PHYSCHEM",
+        "PPE",
+        "PRECAUTIONARY",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "MISUSE"
+      ],
+      "coveredStatements": 119,
+      "guardFailed": 0,
+      "labelFileId": "034704-01078-20250709",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": 0.1513,
+      "pages": 29,
+      "parserSignalWord": "WARNING",
+      "pdfSha256": "58bf18208ad2c3940cf046774938bad23c4c9e734c3b6e326edd9edd7e08b0d9",
+      "printedPagesDetected": 0,
+      "proposedMatches": 18,
+      "statements": 284,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 100,
+      "unmatchedPartial": 1,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "FIRST_AID",
+        "KOOROC",
+        "PPE",
+        "RUP"
+      ],
+      "coveredSectionsNotDetected": [
+        "SIGNAL",
+        "MISUSE",
+        "PRECAUTIONARY",
+        "ENV",
+        "PHYSCHEM",
+        "STORAGE"
+      ],
+      "coveredStatements": 61,
+      "guardFailed": 0,
+      "labelFileId": "042750-00101-20050630",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": 0.1475,
+      "pages": 37,
+      "parserSignalWord": null,
+      "pdfSha256": "a08cebadb4b8c3ad8b822dc6231b6fc00192d2bae151ff365f899396f2372db3",
+      "printedPagesDetected": 1,
+      "proposedMatches": 9,
+      "statements": 409,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 49,
+      "unmatchedPartial": 3,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "ENV",
+        "FIRST_AID",
+        "KOOROC",
+        "PPE",
+        "PRECAUTIONARY",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "MISUSE",
+        "PHYSCHEM"
+      ],
+      "coveredStatements": 80,
+      "guardFailed": 0,
+      "labelFileId": "042750-00157-20250303",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": 0.1625,
+      "pages": 12,
+      "parserSignalWord": "CAUTION",
+      "pdfSha256": "f5562ffa9454f8c34aa15f2e9ef2c45c756d269e8cb2efc9cf431f01f7522a95",
+      "printedPagesDetected": 1,
+      "proposedMatches": 13,
+      "statements": 111,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 67,
+      "unmatchedPartial": 0,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "ENV",
+        "FIRST_AID",
+        "KOOROC",
+        "PHYSCHEM",
+        "PPE",
+        "PRECAUTIONARY",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "MISUSE"
+      ],
+      "coveredStatements": 137,
+      "guardFailed": 0,
+      "labelFileId": "062719-00370-20030313",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": 0.3577,
+      "pages": 18,
+      "parserSignalWord": "WARNING",
+      "pdfSha256": "227242de78cca889fd418aa570cad57b7f7081e53d224c636ef0a2f7b1a75cfc",
+      "printedPagesDetected": 16,
+      "proposedMatches": 49,
+      "statements": 166,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 87,
+      "unmatchedPartial": 1,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "ENV",
+        "FIRST_AID",
+        "KOOROC",
+        "PHYSCHEM",
+        "PPE",
+        "PRECAUTIONARY",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "MISUSE"
+      ],
+      "coveredStatements": 119,
+      "guardFailed": 0,
+      "labelFileId": "070506-00346-20240228",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": 0.1261,
+      "pages": 29,
+      "parserSignalWord": "WARNING",
+      "pdfSha256": "d2e320a969537182536c05ca8c9468189c3e4b9c7da7f64d9161e6a5959b8dcd",
+      "printedPagesDetected": 28,
+      "proposedMatches": 15,
+      "statements": 164,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 100,
+      "unmatchedPartial": 4,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "ENV",
+        "FIRST_AID",
+        "KOOROC",
+        "PHYSCHEM",
+        "PPE",
+        "PRECAUTIONARY",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "MISUSE"
+      ],
+      "coveredStatements": 201,
+      "guardFailed": 0,
+      "labelFileId": "081927-00064-20171019",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": 0.1791,
+      "pages": 18,
+      "parserSignalWord": "CAUTION",
+      "pdfSha256": "300f1fdafb081d85f84e96534370a00a754707b4e5e4647eb9471db009276601",
+      "printedPagesDetected": 1,
+      "proposedMatches": 36,
+      "statements": 229,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 165,
+      "unmatchedPartial": 0,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "ENV",
+        "FIRST_AID",
+        "KOOROC",
+        "PHYSCHEM",
+        "PPE",
+        "PRECAUTIONARY",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "MISUSE"
+      ],
+      "coveredStatements": 181,
+      "guardFailed": 0,
+      "labelFileId": "087290-00035-20220824",
+      "labelPrintedSpanishSegments": 17,
+      "machineShare": 0.1602,
+      "pages": 49,
+      "parserSignalWord": "DANGER",
+      "pdfSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+      "printedPagesDetected": 39,
+      "proposedMatches": 29,
+      "statements": 310,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 148,
+      "unmatchedPartial": 4,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "ENV",
+        "FIRST_AID",
+        "KOOROC",
+        "PPE",
+        "PRECAUTIONARY",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "MISUSE",
+        "PHYSCHEM"
+      ],
+      "coveredStatements": 154,
+      "guardFailed": 0,
+      "labelFileId": "089167-00098-20210802",
+      "labelPrintedSpanishSegments": 0,
+      "machineShare": 0.1753,
+      "pages": 21,
+      "parserSignalWord": "WARNING",
+      "pdfSha256": "8db4b651ba8c29670488e6c6bcbb0c1eb90ea173ce873fe9f24bdd4a36f49be9",
+      "printedPagesDetected": 20,
+      "proposedMatches": 27,
+      "statements": 169,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 125,
+      "unmatchedPartial": 2,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    },
+    {
+      "ambiguous": 0,
+      "coveredSectionsDetected": [
+        "ENV",
+        "FIRST_AID",
+        "KOOROC",
+        "PHYSCHEM",
+        "PPE",
+        "PRECAUTIONARY",
+        "RUP",
+        "SIGNAL",
+        "STORAGE"
+      ],
+      "coveredSectionsNotDetected": [
+        "MISUSE"
+      ],
+      "coveredStatements": 212,
+      "guardFailed": 0,
+      "labelFileId": "089432-00001-20250821",
+      "labelPrintedSpanishSegments": 4,
+      "machineShare": 0.1698,
+      "pages": 50,
+      "parserSignalWord": "DANGER",
+      "pdfSha256": "6dae5abecae9ebc0e217fa4ba4d7ba1ea2e0f3a6e0e1eae95fa239911d4cb8da",
+      "printedPagesDetected": 49,
+      "proposedMatches": 36,
+      "statements": 234,
+      "strictAccepted": 0,
+      "unmatchedNoEntry": 173,
+      "unmatchedPartial": 3,
+      "unparsedRecords": 0,
+      "unreadablePages": 0
+    }
+  ],
+  "perSection": {
+    "ENV": {
+      "UNMATCHED_NO_ENTRY": 189,
+      "covered": 193,
+      "machineShare": 0.0207,
+      "proposed": 4
+    },
+    "FIRST_AID": {
+      "UNMATCHED_NO_ENTRY": 437,
+      "UNMATCHED_PARTIAL": 16,
+      "covered": 623,
+      "machineShare": 0.2729,
+      "proposed": 170
+    },
+    "KOOROC": {
+      "covered": 23,
+      "machineShare": 1.0,
+      "proposed": 23
+    },
+    "PHYSCHEM": {
+      "UNMATCHED_NO_ENTRY": 64,
+      "covered": 68,
+      "machineShare": 0.0588,
+      "proposed": 4
+    },
+    "PPE": {
+      "UNMATCHED_NO_ENTRY": 419,
+      "UNMATCHED_PARTIAL": 38,
+      "covered": 567,
+      "machineShare": 0.194,
+      "proposed": 110
+    },
+    "PRECAUTIONARY": {
+      "UNMATCHED_NO_ENTRY": 149,
+      "UNMATCHED_PARTIAL": 2,
+      "covered": 204,
+      "machineShare": 0.2598,
+      "proposed": 53
+    },
+    "RUP": {
+      "UNMATCHED_NO_ENTRY": 49,
+      "covered": 49,
+      "machineShare": 0.0
+    },
+    "SIGNAL": {
+      "UNMATCHED_NO_ENTRY": 19,
+      "covered": 37,
+      "machineShare": 0.4865,
+      "proposed": 18
+    },
+    "STORAGE": {
+      "UNMATCHED_NO_ENTRY": 835,
+      "UNMATCHED_PARTIAL": 6,
+      "covered": 889,
+      "machineShare": 0.054,
+      "proposed": 48
+    }
+  },
+  "processingFailures": [],
+  "provenance": {
+    "complete": 405,
+    "evidenceGranularity": {
+      "BLOCK": 69,
+      "LINE_SHARED_WITH_ROUTE_HEADER": 26,
+      "STATEMENT": 310
+    },
+    "missingByField": {},
+    "printedPageDetected": 254,
+    "proposedRecords": 405
+  },
+  "safety": {
+    "criticalDetailFlags": {
+      "firstAidRoute": 170,
+      "negation": 58,
+      "numbers": 31,
+      "ppe": 55,
+      "timePeriod": 25
+    },
+    "note": "Checks on PROPOSED (unverified, hypothetical) candidates. None is accepted; strict mode accepts only human-verified entries.",
+    "proposedChecked": 405,
+    "violations": {}
+  },
+  "schemaVersion": "1.0.0",
+  "segmentationRules": "seg-v2",
+  "totals": {
+    "ambiguous": 0,
+    "coveredStatements": 2653,
+    "equalsFlaggedEntry": 25,
+    "guardFailedRejected": 0,
+    "labelPrintedSpanishSegmentsInDenominator": 21,
+    "labels": 20,
+    "machineShare": 0.1621,
+    "proposedMatchResults": 405,
+    "proposedMatchStatements": 430,
+    "proposedUniqueNormalizedTexts": 57,
+    "statements": 4023,
+    "strictAcceptedMatches": 0,
+    "unmatchedNoEntry": 2161,
+    "unmatchedPartialRejected": 62,
+    "unparsedRecords": 32,
+    "unreadablePages": 32
+  }
+}
