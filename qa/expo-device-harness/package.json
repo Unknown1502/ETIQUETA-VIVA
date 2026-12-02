@@ -1,0 +1,30 @@
+{
+  "name": "expo-device-harness",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "expo": "~58.1.0",
+    "expo-status-bar": "~58.0.5",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-webview": "14.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --no-warnings --test tests/*.test.ts",
+    "start:clear": "expo start --clear",
+    "start:tunnel-not-used": "echo 'tunnels are not authorized for this project; use LAN'"
+  },
+  "private": true,
+  "description": "Etiqueta Viva Expo Go WebView device-test harness (QA only; not the product)"
+}
